@@ -2,11 +2,15 @@ name: ChipWatch — סריקת משרות שבבים
 
 on:
   schedule:
-    # כל 6 שעות (UTC). ישראל = UTC+3/+2, אז 05,11,17,23 UTC ≈ 08,14,20,02 שעון ישראל
+    # כל 6 שעות (UTC). שעון ישראל = UTC+3, כלומר ~08:17, 14:17, 20:17, 02:17
     - cron: '17 */6 * * *'
-  workflow_dispatch:      # אפשרות להרצה ידנית מתוך GitHub
+  workflow_dispatch:      # הרצה ידנית מתוך GitHub
   push:
     branches: [ main ]
+    paths-ignore:         # לא להריץ מחדש כשהבוט עצמו עושה קומיט
+      - 'data/**'
+      - 'report.html'
+      - 'LATEST.md'
 
 jobs:
   scan:
@@ -15,14 +19,23 @@ jobs:
       contents: write      # נדרש כדי לשמור את ה-DB בחזרה ל-repo
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # נדרש ל-rebase
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
+      # קריטי: בהרצה חוזרת (Re-run) GitHub עושה checkout לקומיט הישן,
+      # ואז ה-DB שנשמר בריצה הקודמת לא נמצא — וכל המשרות נראות "חדשות".
+      # השלב הזה מושך תמיד את main העדכני לפני הסריקה.
+      - name: סנכרון עם main העדכני
+        run: |
+          git fetch origin main
+          git checkout -B main origin/main
+
       - name: הרצת הסריקה
         env:
-          # אופציונלי — אפשר להגדיר את הערוצים דרך Secrets במקום ב-config.json
           CHIPWATCH_NTFY: ${{ secrets.NTFY_TOPIC }}
         run: |
           cd chipwatch 2>/dev/null || cd .
@@ -33,5 +46,11 @@ jobs:
           git config user.name  "chipwatch-bot"
           git config user.email "chipwatch@users.noreply.github.com"
           git add -A
-          git diff --quiet --cached || git commit -m "chipwatch: סריקה $(date +'%d.%m.%Y %H:%M')"
-          git push
+          if git diff --quiet --cached; then
+            echo "אין שינויים במצב — מדלגים על קומיט."
+            exit 0
+          fi
+          git commit -m "chipwatch: סריקה $(date +'%d.%m.%Y %H:%M')"
+          # rebase לפני push — מונע את השגיאה non-fast-forward שנופלת בהרצה חוזרת
+          git pull --rebase origin main
+          git push origin HEAD:main

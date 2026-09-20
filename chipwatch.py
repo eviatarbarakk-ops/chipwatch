@@ -523,6 +523,13 @@ def main():
             j["pipeline"] = safe(mark_pipeline, j)
 
     db = load_db()
+    # A missing/empty DB means this is the very first run (e.g. a fresh clone on
+    # GitHub Actions where data/jobs_db.json wasn't committed). Without this guard
+    # every single job would look "new" and the user would get blasted with a dozen
+    # alerts on run #1. Treat it as a silent baseline build instead.
+    first_run = (not os.path.exists(DB_PATH)) or (not db)
+    if first_run:
+        print("  🌱 הרצה ראשונה — נבנה baseline, לא נשלחות התראות.")
     new, closed = [], []
     for j in jobs:
         if j["tier"] == "D":
@@ -575,14 +582,14 @@ def main():
     with open(DIGEST_PATH, "w", encoding="utf-8") as f:
         f.write(digest)
     with open(REPORT_PATH, "w", encoding="utf-8") as f:
-        f.write(render_html(jobs, {j["key"] for j in new}, now))
+        f.write(render_html(jobs, set() if first_run else {j["key"] for j in new}, now))
     print(f"\n  דוח: {REPORT_PATH}\n  סיכום: {DIGEST_PATH}")
 
     if not args.dry_run:
         save_db(db)
         log(f"scan: {len(jobs)} jobs, {len(new)} new, {len(closed)} closed")
 
-    if relevant_new and not args.init and not args.dry_run:
+    if relevant_new and not args.init and not args.dry_run and not first_run:
         subject = f"🔔 {len(relevant_new)} משרות סטודנט חדשות בשבבים!"
         body = "\n".join(
             f"• [{j['company']}] {j['title']}\n  {j.get('location','')} · {j['tier_label']}"
