@@ -1,6 +1,12 @@
 {
   "_comment": "ChipWatch — הגדרות. ההתראות כולן אופציונליות: מלא רק את הערוץ שאתה רוצה.",
 
+  "report": {
+    "_howto": "הקישור שנשלח בהתראה. Pages עדיף (מגיש HTML אמיתי); raw.githubusercontent מגיש text/plain ולכן לא שמיש. אם Pages לא פעיל, הסורק נופל אוטומטית ל-htmlpreview.",
+    "pages_url": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
+    "preview_url": "https://htmlpreview.github.io/?https://github.com/eviatarbarakk-ops/chipwatch/blob/main/report.html"
+  },
+
   "notify": {
     "_howto": "ntfy: התקן אפליקציית ntfy באנדרואיד/iOS, הירשם ל-topic (בחר מחרוזת סודית אקראית), וכתוב אותה כאן. הקישור: https://ntfy.sh/<topic>",
     "ntfy_topic": "chipwatch-israel-8f3a21",

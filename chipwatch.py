@@ -28,6 +28,10 @@ LOG_PATH     = os.path.join(HERE, "data", "history.log")
 REPORT_PATH  = os.path.join(HERE, "report.html")
 DIGEST_PATH  = os.path.join(HERE, "LATEST.md")
 CONFIG_PATH  = os.path.join(HERE, "config.json")
+# The pending push, written by the scan and sent by --notify-only once GitHub
+# Pages is confirmed to be serving THIS report. Without the hand-off the link in
+# the alert would open the previous scan's page for a minute or two.
+LAST_DIGEST_PATH = os.path.join(HERE, "data", "last_digest.json")
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/129.0 Safari/537.36")
@@ -39,15 +43,155 @@ IL_CITIES = (r"(\bisrael\b|\bhaifa\b|\btel[- ]aviv\b|\byokneam\b|\byoqneam\b|\bj
              r"\bkesariya\b|\bkfar\b|\bnetanya\b|\bherzliyya\b|\bherzliya\b|\bramat[- ]gan\b|"
              r"\bgivatayim\b|\bmigdal\b|\brehovot\b|\blod\b|\bomer\b|\btefen\b|\bnetter\b)")
 
-STUDENT_RE = re.compile(r"\b(student|intern|internship|co-?op|trainee|graduate program|" \
-                        r"university|סטודנט|התמחות)\b", re.I)
+# Part-time-compatible markers ONLY. Deliberately excludes junior/graduate/new-grad:
+# those are full-time post-degree roles and the user can only work part-time.
+STUDENT_RE = re.compile(r"\b(student|students|intern|interns|internship|co-?op|trainee|" \
+                        r"university|campus)\b|" \
+                        r"סטודנט|התמחות|משרת סטודנט", re.I)
+# Full-time but entry-level: worth showing, worth alerting separately, but the
+# user asked to keep "needs a completed degree / full-time" roles OUT of Tier A.
+JUNIOR_RE = re.compile(r"\b(junior|jr\.?|graduate|graduates|new[- ]grad|entry[- ]level|" \
+                       r"associate engineer|academia|outstanding graduate)\b|" \
+                       r"בוגר|הנדסאי", re.I)
 CHIP_RE = re.compile(r"(vlsi|chip|silicon|asic|soc\b|rtl|verilog|systemverilog|" \
                      r"verification|physical design|layout|analog|mixed[- ]signal|dft|" \
-                     r"fpga|backend|sta\b|timing|pdk|serdes|emulation|post[- ]silicon|" \
+                     r"fpga|back[- ]end design|design back[- ]end|physical back[- ]end|" \
+                     r"sta\b|timing|pdk|serdes|emulation|post[- ]silicon|" \
                      r"post[- ]si\b|pre[- ]silicon|cpu core|pd\b|eda|process node|" \
-                     r"rfic|photonic|semiconductor|fabric|tapeout|tape-out)", re.I)
+                     r"rfic|photonic|semiconductor|fabric|tapeout|tape-out|" \
+                     # --- added 20.09.2026 after the LinkedIn coverage audit ---
+                     r"signal integrity|power integrity|\bsi/pi\b|ic design|circuit design|" \
+                     r"chip design|ic package|package design|\bpcb\b|\bcad\b|network[- ]on[- ]chip|" \
+                     r"characterization|\bhw\b|hardware validation|" \
+                     r"device engineer|process integration|wafer|\bic\b|silicon design|" \
+                     r"design engineer|validation engineer|dft engineer|test program|" \
+                     r"optical|photon|quantum|electro[- ]optic|rf design|board design)", re.I)
 SENIOR_RE = re.compile(r"\b(senior|sr\.?\b|staff|principal|director|manager|lead|expert|" \
                        r"architect|head of|vp)\b", re.I)
+# Roles that require a doctorate are out of scope for a 3rd-year BSc student.
+PHD_RE = re.compile(r"\b(ph\.?d|phd|doctorate|doctoral|d\.?sc)\b", re.I)
+# Student postings that are clearly not engineering/EE — they would otherwise
+# flood Tier B (found in the wild: Wix equity comp, PepsiCo metal engineering,
+# TopGum customer service, Elbit procurement / industrial engineering).
+NOISE_RE = re.compile(r"(equity|compensation|payroll|accounting|finance|legal|attorney|" \
+                      r"procurement|purchasing|sales|marketing|customer service|" \
+                      r"human resources|\bhr\b|recruit|logistics|supply chain|" \
+                      r"רכש|תעשייה וניהול|שיווק|מכירות|משפטים|ראיית חשבון|" \
+                      r"הנדסת מתכת|metal engineering|nutrition|nursing|clinical)", re.I)
+# LinkedIn spells company names differently than the companies' own ATS
+# ("Marvell Technology" vs "Marvell"). Without canonicalisation the same job
+# arrives twice and the user gets two alerts for one opening.
+COMPANY_ALIAS = {
+    "marvell technology": "Marvell", "marvell": "Marvell",
+    "amazon web services (aws)": "AWS Annapurna", "amazon web services": "AWS Annapurna",
+    "amazon": "AWS Annapurna", "annapurna labs": "AWS Annapurna",
+    "nvidia ai": "NVIDIA", "nvidia": "NVIDIA", "mellanox": "NVIDIA",
+    "intel corporation": "Intel", "intel": "Intel", "altera": "Altera",
+    "apple": "Apple", "qualcomm": "Qualcomm", "micron technology": "Micron",
+    "micron": "Micron", "sandisk": "Sandisk", "western digital": "WesternDigital",
+    "wdc": "WesternDigital", "cisco": "Cisco", "astera labs": "Astera Labs",
+    "google": "Google", "ceva, inc.": "CEVA", "ceva inc.": "CEVA", "ceva": "CEVA",
+    "hillcrest labs, acquired by ceva": "CEVA", "hillcrest labs": "CEVA",
+    "nextsilicon": "NextSilicon", "tower semiconductor": "Tower Semiconductor",
+    "elbit systems israel": "Elbit Systems", "elbit systems": "Elbit Systems",
+    "iai - israel aerospace industries": "IAI", "kla": "KLA",
+    "synopsys inc": "Synopsys", "synopsys": "Synopsys", "cadence": "Cadence",
+    "samsung semiconductor": "Samsung Semiconductor", "nxp semiconductors": "NXP",
+    "nxp": "NXP", "renesas electronics": "Renesas", "renesas": "Renesas",
+    "texas instruments europe": "Texas Instruments", "texas instruments": "Texas Instruments",
+    "infineon technologies": "Infineon", "infineon": "Infineon",
+    "siemens eda (siemens digital industries software)": "Siemens EDA",
+    "siemens digital industries software": "Siemens EDA", "siemens eda": "Siemens EDA",
+    "applied materials - israel": "Applied Materials", "applied materials": "Applied Materials",
+    "motorola solutions": "Motorola Solutions", "quantum machines": "Quantum Machines",
+    "proteantecs": "proteanTecs", "xsight labs": "Xsight Labs",
+    "altair semiconductor": "Altair Semiconductor", "solaredge technologies": "SolarEdge",
+    "rafael advanced defense systems": "Rafael", "sequans communications": "Sequans",
+    "dialog": "Dialog", "lumentum": "Lumentum", "microsoft": "Microsoft", "ibm": "IBM",
+    "mobileye": "Mobileye", "align technology": "Align Technology",
+    "kornit digital": "Kornit Digital", "drs rada technologies": "DRS RADA",
+    "get sat": "Get SAT", "quamcore": "QuamCore", "axon": "Axon",
+    # punctuation-free variants (second lookup pass in canon_company)
+    "ceva inc": "CEVA", "hillcrest labs acquired by ceva": "CEVA",
+    "amazon web services aws": "AWS Annapurna",
+    "iai israel aerospace industries": "IAI",
+    "siemens eda siemens digital industries software": "Siemens EDA",
+    "applied materials israel": "Applied Materials",
+    "drs rada": "DRS RADA", "tower semiconductor": "Tower Semiconductor",
+}
+def canon_company(name):
+    raw = re.sub(r"\s+", " ", (name or "?").strip())
+    k = raw.lower().rstrip(" .,")
+    if k in COMPANY_ALIAS:
+        return COMPANY_ALIAS[k]
+    # Second pass with punctuation removed — ".strip(' .,')" eats the trailing dot
+    # of names like "Ceva, Inc.", which made the alias miss and the same company
+    # show up twice under two different spellings.
+    for variant in (re.sub(r"[.,]", "", k).strip(), re.sub(r"[^a-z0-9 ]", "", k).strip()):
+        if variant in COMPANY_ALIAS:
+            return COMPANY_ALIAS[variant]
+    return raw
+
+# LinkedIn titles arrive dirty in two reproducible ways:
+#   * a trailing internal requisition id  — "סטודנט/ית לאדמיניסטרציה [76048394]"
+#   * the title duplicated verbatim       — "Chip Design Student, Chip Design Student"
+# Both defeat the (company, normalised-title) dedupe, so the same opening is
+# stored twice and alerts twice.
+_TAIL_ID = re.compile(r"\s*\[\d{4,}\]\s*$")
+_DUP_TITLE = re.compile(r"^(.{6,}?)\s*[,·|]\s*\1$")
+def clean_title(t):
+    t = (t or "").strip()
+    t = _TAIL_ID.sub("", t).strip()
+    m = _DUP_TITLE.match(t)
+    if m:
+        t = m.group(1).strip()
+    return re.sub(r"\s{2,}", " ", t)
+
+def he_count(n, one, many):
+    """Hebrew takes no plural after 1 — '1 משרות חדשות' reads wrong."""
+    return f"משרה {one}" if n == 1 else f"{n} משרות {many}"
+
+
+# LinkedIn writes "Tel Aviv-Yafo, Tel Aviv District, Israel". In a push
+# notification that burns the byte budget for no benefit — keep the city only.
+def short_loc(loc):
+    loc = (loc or "").strip()
+    if not loc:
+        return ""
+    first = loc.split(",")[0].strip()
+    return first or loc
+
+# --------------------------------------------------------------------------- #
+# Where the live report can actually be opened.
+#
+# A link into the repo is NOT enough: raw.githubusercontent.com serves .html as
+# text/plain with X-Content-Type-Options: nosniff (verified 20.09.2026), so the
+# phone shows source code, and github.com/blob renders it as source too. Only
+# GitHub Pages serves it as a real page, so that is the primary; htmlpreview is
+# the zero-setup fallback until Pages is switched on.
+# --------------------------------------------------------------------------- #
+def resolve_report_url(cfg, run_id=""):
+    r = cfg.get("report", {})
+    cands = []
+    if r.get("pages_url"):
+        cands.append(r["pages_url"])
+    if r.get("preview_url"):
+        cands.append(r["preview_url"])
+    if not cands:
+        return r.get("pages_url") or ""
+    for u in cands:
+        try:
+            req = urllib.request.Request(u, method="GET", headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                ct = (resp.headers.get("Content-Type") or "").lower()
+                if resp.status == 200 and "html" in ct:
+                    return u
+        except Exception:
+            continue
+    # Nothing verified reachable — still hand back the primary so the message
+    # carries a link rather than none.
+    return cands[0]
+
 # How many consecutive scans a job may be missing before we call it closed.
 CLOSE_GRACE = 3
 
@@ -288,17 +432,240 @@ def src_cisco_sitemap():
 # --------------------------------------------------------------------------- #
 # Classification
 # --------------------------------------------------------------------------- #
+# Core semiconductor employers: a student posting here is domain-relevant even
+# when the title itself has no hardware keyword (e.g. "Data Science Student" at Intel).
+CHIP_CORE_COMPANIES = {
+    "Intel", "Marvell", "Apple", "Qualcomm", "NVIDIA", "Cisco", "Micron", "Sandisk",
+    "WesternDigital", "Astera Labs", "Altera", "CEVA", "NextSilicon", "Tower Semiconductor",
+    "Synopsys", "Cadence", "Siemens EDA", "Mobileye", "AWS Annapurna",
+    "Samsung Semiconductor", "NXP", "Renesas", "Texas Instruments", "Infineon",
+    "Applied Materials", "KLA", "AMD", "Broadcom", "Dialog", "Sequans", "Altair Semiconductor",
+    "Xsight Labs", "proteanTecs", "Quantum Machines",
+}
+# NOTE: Elbit / IAI / Rafael are deliberately NOT here. They are defence
+# contractors, not semiconductor employers — listing them promoted pure junk to
+# Tier B ("IAI סטודנט/ית לאדמיניסטרציה", "Elbit Software Engineer Student").
+# Their genuinely electrical postings still reach Tier B via EE_RE on the title
+# ("Student Hardware Engineer", "Electrical Engineering Intern", "Control and Servo").
+# NOTE: Google / Microsoft / IBM are deliberately NOT in this set. They do design
+# silicon, but their Israeli *student* postings are overwhelmingly software, and
+# listing them here promoted "Microsoft Software Engineering INTERN" to Tier B.
+# Their genuine silicon roles still reach Tier J via JUNIOR_RE + CHIP_RE on the
+# title (e.g. "Junior SoC IP Design Engineer, Google Cloud").
+# Hardware/EE adjacency — lets a student role at a non-chip employer (Elbit, IAI,
+# Rafael, Kornit) still reach Tier B when the work itself is electrical/optical.
+EE_RE = re.compile(r"(electrical|electronic|hardware|\bhw\b|embedded|firmware|" \
+                   r"electro[- ]optic|optic|optical|photon|physics|device|semiconductor|" \
+                   r"wafer|\bpcb\b|circuit|\brf\b|sensor|imaging|radar|lidar|quantum|" \
+                   r"control|signal|validation|characterization|\blab\b|device engineer|" \
+                   r"חשמל|אלקטרוניקה|חומרה|אופטרוניקה|פיזיקה)", re.I)
+
+# --------------------------------------------------------------------------- #
+# LinkedIn guest search — the coverage net.
+#
+# Most of the Israeli chip industry has no ATS API we can reach: AWS Annapurna,
+# Astera Labs, Altera, Google silicon, Texas Instruments, Infineon, Elbit, IAI,
+# Tower, CEVA, Xsight, proteanTecs, Quantum Machines... LinkedIn's public guest
+# endpoint returns real job cards with no authentication and covers them all —
+# a single adapter reached 115 employers / 370 Israel postings in testing.
+#
+# Two hard-won constraints, both verified empirically on 20.09.2026:
+#   * f_E (experience level) and f_JT (job type) are SILENTLY IGNORED by the
+#     guest endpoint — byte-identical results with and without them. Only f_TPR
+#     (time-posted-range) is honoured, so recency is filtered server-side and
+#     relevance must be filtered here by title.
+#   * It rate-limits: 25 back-to-back requests produced 9 failures. LI_DELAY
+#     must stay around 1.5-2s, with backoff on 429/999.
+#
+# LinkedIn is an aggregator: it has no weekly-hours field, and postings there
+# can lag the employer's own ATS. Jobs found only here are marked
+# source="LinkedIn (מאגד)" so the report can flag them as secondary evidence.
+# --------------------------------------------------------------------------- #
+LI_BASE    = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+LI_DELAY   = 1.6
+LI_TPR     = "r2592000"          # last 30 days — kills the stale-ad problem
+LI_HEADERS = {"Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
+              "Accept-Language": "en-US,en;q=0.9",
+              "Referer": "https://www.linkedin.com/jobs/search"}
+
+LI_KEYWORDS = [
+    "vlsi", "chip design", "physical design", "design verification", "analog design",
+    "rtl design", "dft", "asic design", "soc design", "semiconductor", "silicon design",
+    "ic layout", "emulation", "post silicon", "serdes", "mixed signal", "ic design",
+    "hardware student", "student engineer", "intern hardware", "verification student",
+    "signal integrity", "סטודנט חומרה", "משרת סטודנט",
+]
+LI_COMPANIES = [
+    "NVIDIA", "Intel", "Apple", "Qualcomm", "Marvell", "Broadcom", "Amazon Annapurna",
+    "Google", "Microsoft", "Cisco", "Mobileye", "Samsung Semiconductor", "NXP",
+    "Renesas", "Texas Instruments", "Analog Devices", "Infineon", "Applied Materials",
+    "KLA", "Synopsys", "Cadence", "Siemens EDA", "Tower Semiconductor", "Astera Labs",
+    "Altera", "Ceva", "NextSilicon", "Hailo", "Vayyar", "Elbit", "Rafael", "IBM",
+    "MediaTek", "Micron", "Sandisk", "Sequans", "Altair Semiconductor", "SolarEdge",
+    "Quantum Machines", "proteanTecs", "Xsight", "IAI",
+]
+
+def _li_fetch(url, tries=3):
+    for a in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, **LI_HEADERS})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return r.status, r.read().decode("utf-8", "ignore")
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 999):
+                time.sleep(5 * (a + 1)); continue
+            return e.code, ""
+        except Exception:
+            time.sleep(2 * (a + 1))
+    return None, ""
+
+def _li_parse(page):
+    out = []
+    for blk in re.split(r'(?=<div class="base-card)', page):
+        m = re.search(r'data-entity-urn="urn:li:jobPosting:(\d+)"', blk)
+        if not m:
+            continue
+        def g(pat):
+            r = re.search(pat, blk, re.S)
+            return html.unescape(re.sub(r"\s+", " ", r.group(1))).strip() if r else ""
+        title = g(r'base-search-card__title[^>]*>([^<]+)')
+        if not title:
+            continue
+        out.append({
+            "id": m.group(1),
+            "title": title,
+            "company": g(r'hidden-nested-link"[^>]*>([^<]+)'),
+            "location": g(r'job-search-card__location[^>]*>([^<]+)'),
+            "posted": g(r'datetime="([^"]+)"'),
+            # NOTE: the anchor carries extra utility classes between the class name
+            # and the quote — `base-card__full-link"` alone matches nothing.
+            "url": g(r'base-card__full-link[^"]*"\s+href="([^"]+)"').split("?")[0],
+        })
+    return out
+
+def _li_query(params):
+    p = {"location": "Israel", "f_TPR": LI_TPR}
+    p.update(params)
+    st, page = _li_fetch(LI_BASE + "?" + urllib.parse.urlencode(p))
+    return _li_parse(page) if st == 200 else []
+
+def src_linkedin():
+    seen, out = {}, []
+    def absorb(items):
+        for j in items:
+            if j["id"] in seen:
+                continue
+            seen[j["id"]] = True
+            out.append({
+                "id": j["id"], "key": f"LI|{j['id']}",
+                "company": canon_company(j["company"]), "title": j["title"],
+                "location": j["location"], "url": j["url"], "posted": j["posted"],
+                "hours": "", "source": "LinkedIn (מאגד)",
+            })
+    for kw in LI_KEYWORDS:
+        for start in (0, 10):
+            got = _li_query({"keywords": kw, "start": start})
+            absorb(got)
+            if not got:
+                break
+            time.sleep(LI_DELAY)
+    for co in LI_COMPANIES:
+        for term in ("student", "intern"):
+            got = _li_query({"keywords": f"{co} {term}", "start": 0})
+            # keep only cards that really belong to the company we asked for
+            token = co.split()[0].lower()
+            got = [g for g in got
+                   if token in (g["company"] or "").lower() or token in g["title"].lower()]
+            absorb(got)
+            time.sleep(LI_DELAY)
+    return out
+
+# --------------------------------------------------------------------------- #
+# Generic ATS adapters. Adding a company is one list entry, not new code.
+# Verified live on 20.09.2026: Astera Labs (Greenhouse) alone contributed
+# "Physical Design Student" in Tel Aviv — a Tier-A role no other source had.
+# --------------------------------------------------------------------------- #
+GREENHOUSE_BOARDS = ["asteralabs", "lattice", "tenstorrent", "flex"]
+ASHBY_BOARDS      = ["sierra", "cerebras", "etched", "sela", "axelera"]
+WORKABLE_BOARDS   = []
+LEVER_BOARDS      = ["mobileye"]
+
+def src_greenhouse(slug):
+    d = json.loads(http_get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"))
+    jobs = []
+    for p in d.get("jobs", []):
+        loc = p.get("location", {})
+        loc = loc.get("name", "") if isinstance(loc, dict) else str(loc)
+        if not re.search(IL_CITIES, loc, re.I):
+            continue
+        jobs.append({
+            "id": str(p.get("id", "")), "key": f"GH:{slug}|{p.get('id','')}",
+            "company": canon_company(str(p.get("company_name") or slug).replace("-", " ").title()),
+            "title": p.get("title", ""), "location": loc,
+            "url": p.get("absolute_url", ""), "posted": (p.get("updated_at") or "")[:10],
+            "hours": "", "source": f"Greenhouse ({slug})",
+        })
+    return jobs
+
+def src_ashby(slug):
+    d = json.loads(http_get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}"))
+    jobs = []
+    for p in d.get("jobs", []):
+        locs = ", ".join((l.get("location") or "") for l in (p.get("locations") or []))
+        loc = locs or str(p.get("location", ""))
+        if not re.search(IL_CITIES, loc, re.I):
+            continue
+        jobs.append({
+            "id": str(p.get("id", "")), "key": f"ASHBY:{slug}|{p.get('id','')}",
+            "company": canon_company(slug.title()), "title": p.get("title", ""),
+            "location": loc, "url": p.get("jobUrl") or p.get("applyUrl") or "",
+            "posted": (p.get("publishedAt") or "")[:10], "hours": "",
+            "source": f"Ashby ({slug})",
+        })
+    return jobs
+
+def src_workable(slug):
+    d = json.loads(http_get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}"))
+    jobs = []
+    for p in d.get("jobs", []):
+        loc = f"{p.get('city','')}, {p.get('country','')}"
+        if not re.search(IL_CITIES, loc, re.I):
+            continue
+        jobs.append({
+            "id": str(p.get("id", "")), "key": f"WORKABLE:{slug}|{p.get('shortcode','')}",
+            "company": canon_company(str(d.get("name") or slug).title()),
+            "title": p.get("title", ""), "location": loc,
+            "url": p.get("url", ""), "posted": (p.get("published") or "")[:10],
+            "hours": "", "source": f"Workable ({slug})",
+        })
+    return jobs
+
+
 def classify(job):
     t = job["title"]
     job["is_student"] = bool(STUDENT_RE.search(t)) or job.get("commitment") == "Student"
-    job["is_chip"] = bool(CHIP_RE.search(t))
-    job["is_senior"] = bool(SENIOR_RE.search(t))
-    if job["is_student"] and job["is_chip"]:
+    job["is_chip"]    = bool(CHIP_RE.search(t))
+    job["is_senior"]  = bool(SENIOR_RE.search(t))
+    job["is_junior"]  = bool(JUNIOR_RE.search(t))
+    job["phd_only"]   = bool(PHD_RE.search(t))
+    job["noise"]      = bool(NOISE_RE.search(t))
+    co = job.get("company", "?")
+    job["ee_adjacent"] = bool(EE_RE.search(t)) or co in CHIP_CORE_COMPANIES
+
+    if job["phd_only"]:
+        # Requires a doctorate — out of scope for a 3rd-year BSc student.
+        job["tier"], job["tier_label"] = "P", "דורש דוקטורט — לא מתאים"
+    elif job["noise"]:
+        job["tier"], job["tier_label"] = "D", "לא רלוונטי"
+    elif job["is_student"] and job["is_chip"] and not job["is_senior"]:
         job["tier"], job["tier_label"] = "A", "מתאים ישירות"
-    elif job["is_student"]:
+    elif job["is_student"] and job["ee_adjacent"] and not job["is_senior"]:
         job["tier"], job["tier_label"] = "B", "סטודנט — לא תכנון שבבים"
+    elif job["is_junior"] and job["is_chip"] and not job["is_senior"]:
+        # Full-time entry-level: real chip work, but needs the degree in hand.
+        job["tier"], job["tier_label"] = "J", "ג'וניור — משרה מלאה/דורש תואר"
     elif job["is_chip"] and not job["is_senior"]:
-        job["tier"], job["tier_label"] = "C", "ג'וניור/לא מסומן סטודנט"
+        job["tier"], job["tier_label"] = "C", "לא מסומן סטודנט"
     else:
         job["tier"], job["tier_label"] = "D", "לא רלוונטי"
     return job
@@ -336,15 +703,29 @@ def log(msg):
 # --------------------------------------------------------------------------- #
 # Notifications
 # --------------------------------------------------------------------------- #
-def notify(cfg, subject, body):
+def notify(cfg, subject, body, click="", priority="3", tags="rotating_light"):
     n = cfg.get("notify", {})
     sent = []
+    # Hard ceiling: ntfy silently rejects anything over 4096 bytes and Telegram caps
+    # at 4096 characters. The digest is built to fit, but never trust that — clip with
+    # an explicit pointer to the report instead of letting the send fail and the user
+    # get nothing at all (this actually happened: 41 jobs built a 9645-byte body).
+    if len(body.encode("utf-8")) > 3900:
+        out = []
+        for ln in body.split("\n"):
+            if len("\n".join(out + [ln]).encode("utf-8")) > 3650:
+                break
+            out.append(ln)
+        body = "\n".join(out) + "\n…(הרשימה קוצרה כדי לעבור במגבלת ההודעות — המלאה בדוח)"
     if n.get("ntfy_topic"):
         try:
+            h = {"Title": subject.encode("utf-8").decode("latin-1", "ignore") or "ChipWatch",
+                 "Tags": tags.encode("utf-8").decode("latin-1", "ignore"),
+                 "Priority": str(priority)}
+            if click:
+                h["Click"] = click   # tapping the push opens the live report
             req = urllib.request.Request(f"https://ntfy.sh/{n['ntfy_topic']}",
-                data=body.encode(), method="POST",
-                headers={"Title": subject.encode("utf-8").decode("latin-1", "ignore") or "ChipWatch",
-                         "Tags": "rotating_light"})
+                data=body.encode(), method="POST", headers=h)
             urllib.request.urlopen(req, timeout=20)
             sent.append(f"ntfy.sh/{n['ntfy_topic']}")
         except Exception as e:
@@ -385,26 +766,64 @@ def notify(cfg, subject, body):
 # --------------------------------------------------------------------------- #
 # HTML report
 # --------------------------------------------------------------------------- #
-TIER_COLORS = {"A": "#d9f5e3", "B": "#fff3cf", "C": "#e7ecf5", "D": "#f2f2f2"}
+TIER_COLORS = {"A": "#d9f5e3", "B": "#fff3cf", "J": "#ffe8d6", "P": "#f0e6f6",
+               "C": "#e7ecf5", "D": "#f2f2f2"}
+# Sort order for the report: A and B first (the actionable ones), then the
+# borderline tiers, then everything else.
+TIER_ORDER = {"A": 0, "B": 1, "J": 2, "P": 3, "C": 4, "D": 5}
 
-def render_html(jobs, new_keys, now):
+def render_html(jobs, new_keys, now, closed=None, run_id=""):
+    closed = closed or []
     rows = []
-    for j in sorted(jobs, key=lambda x: (x["tier"], x["company"], x["title"])):
+    for j in sorted(jobs, key=lambda x: (TIER_ORDER.get(x["tier"], 9), x["company"], x["title"])):
         if j["tier"] == "D":
             continue
+        is_new = j["key"] in new_keys
         new = '<span style="background:#e10600;color:#fff;padding:2px 7px;border-radius:12px;font-size:11px;">חדש!</span>' \
-              if j["key"] in new_keys else ""
+              if is_new else ""
         hours = f"<br><span style='color:#666;font-size:12px'>{html.escape(j['hours'])}</span>" if j.get("hours") else ""
         note = '<br><span style="color:#a00;font-size:12px">⚠️ מודעת איסוף קורות חיים</span>' if j.get("pipeline") else ""
-        rows.append(f"""<tr>
+        phd  = '<br><span style="color:#7a3e9d;font-size:12px">🎓 דורש דוקטורט</span>' if j.get("phd_only") else ""
+        # Aggregator-only findings have no weekly-hours field and can lag the
+        # employer's own ATS — flag them instead of presenting them as verified.
+        agg  = ('<br><span style="color:#8a6d3b;font-size:11.5px">🔗 נמצא דרך LinkedIn — לא אומת מול מערכת הגיוס של החברה</span>'
+                if str(j.get("source", "")).startswith("LinkedIn") else "")
+        rows.append(f"""<tr{' class="newrow"' if is_new else ''}>
 <td><b>{html.escape(j['company'])}</b></td>
-<td><b>{html.escape(j['title'])}</b> {new}{hours}{note}</td>
+<td><b>{html.escape(j['title'])}</b> {new}{hours}{note}{phd}{agg}</td>
 <td>{html.escape(j.get('location',''))}</td>
 <td>{html.escape(j.get('tier_label',''))}</td>
 <td>{html.escape(j.get('posted','') or j.get('source',''))}</td>
 <td><a href="{html.escape(j['url'])}" target="_blank">קישור</a></td></tr>""")
     total_new = len(new_keys)
-    return f"""<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+    n_closed_ab = len([1 for _k, m in closed if m.get("tier") in ("A", "B")])
+    if total_new or n_closed_ab:
+        parts = []
+        if total_new:
+            parts.append("🆕 <b>" + he_count(total_new, "חדשה אחת", "חדשות")
+                         + "</b> מאז הסריקה הקודמת — מסומנות ברקע ירוק")
+        if n_closed_ab:
+            parts.append("❌ <b>"
+                         + ("משרת סטודנט אחת נסגרה" if n_closed_ab == 1
+                            else f"{n_closed_ab} משרות סטודנט נסגרו")
+                         + "</b>")
+        change_banner = ('<div class="banner">' + " · ".join(parts)
+                         + f' · נכון ל-{now}</div>')
+    else:
+        change_banner = ('<div class="banner none">✅ <b>אין שינויים</b> '
+                         f'מאז הסריקה הקודמת · נכון ל-{now}</div>')
+    if closed:
+        _items = "".join(
+            f"<li>[{html.escape(str(m.get('company','')))}] {html.escape(str(m.get('title','')))}"
+            f" <span style='color:#8a8a8a'>({html.escape(str(m.get('closed_at') or ''))})</span></li>"
+            for _k, m in closed)
+        closed_box = ('<div class="closedbox"><b>❌ נסגרו מאז '
+                      f'הסריקה הקודמת ({len(closed)})</b>'
+                      f'<ul style="margin:6px 0 0;padding-right:20px">{_items}</ul></div>')
+    else:
+        closed_box = ""
+    _marker = f"<!-- chipwatch-run:{run_id} -->" if run_id else ""
+    return _marker + f"""<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
 <meta http-equiv="refresh" content="0">
 <title>ChipWatch — משרות שבבים לסטודנטים</title>
 <style>
@@ -414,17 +833,29 @@ h1{{font-size:24px;margin:0 0 4px}} .sub{{color:#5a6b82;font-size:14px;margin-bo
 table{{width:100%;border-collapse:collapse;font-size:14px}}
 th,td{{border:1px solid #dde5ef;padding:8px 10px;text-align:right;vertical-align:top}}
 th{{background:#eef3fa}} tr:nth-child(even) td{{background:#fafbfd}}
+tr.newrow td{{background:#d7f7dd !important}}
+tr.newrow td:first-child{{border-right:5px solid #12a150}}
+.banner{{background:#fff8e1;border:1px solid #f0c36d;border-radius:10px;padding:12px 16px;margin:0 0 16px;font-size:14px}}
+.banner.none{{background:#eef7f0;border-color:#a8d8b9}}
+.closedbox{{background:#fff5f5;border:1px solid #f3b6b6;border-radius:10px;padding:12px 16px;margin:0 0 16px;font-size:13.5px}}
 a{{color:#0b5ed7}} .n{{display:inline-block;background:#0b3d6b;color:#fff;border-radius:20px;padding:3px 12px;font-size:20px}}
 </style></head><body><div class="wrap">
 <h1>🔎 ChipWatch — משרות שבבים לסטודנטים בישראל</h1>
 <div class="sub">עדכון אחרון: <b>{now}</b> • <span class="n">{total_new} משרות חדשות</span> • מתוך {len([j for j in jobs if j['tier']!='D'])} משרות רלוונטיות</div>
+{change_banner}
+{closed_box}
 <table><tr><th>חברה</th><th>תפקיד</th><th>מיקום</th><th>התאמה</th><th>עדכניות/מקור</th><th>קישור</th></tr>
 {''.join(rows) or '<tr><td colspan="6">אין משרות רלוונטיות כרגע.</td></tr>'}
 </table>
 <p style="font-size:12px;color:#6b7a90;margin-top:18px">
-דוח זה נוצר אוטומטית ע"י chipwatch.py. מקורות: Workday (Marvell, Intel), Apple Jobs, Eightfold (Qualcomm, Micron, NVIDIA),
-Lever (Mobileye), SmartRecruiters (Sandisk/WD), Cisco Phenom, NVIDIA Workday sitemap (כיסוי חלקי).
-NVIDIA Workday חוסם גישה אוטומטית — מומלץ להשלים עם התראת לינקדאין ידנית.
+דוח זה נוצר אוטומטית ע"י chipwatch.py.<br>
+<b>מקורות ישירים (ATS של המעסיק — כולל היקף משרה):</b> Workday (Marvell, Intel) · Apple Jobs · Eightfold (Qualcomm, Micron, NVIDIA) ·
+Lever (Mobileye) · SmartRecruiters (Sandisk/WD) · Cisco Phenom · Greenhouse (Astera Labs ועוד) · Ashby.<br>
+<b>מקור מאגד (השלמת כיסוי):</b> LinkedIn guest API — מגיע לכ-115 מעסיקים בישראל שאין להם API פתוח
+(AWS Annapurna, Astera Labs, Altera, Google silicon, Texas Instruments, Infineon, Elbit, IAI, Tower, CEVA, Xsight, proteanTecs ועוד).
+משרות שמופיעות <u>רק</u> דרך LinkedIn מסומנות בהתאם: אין להן שדה היקף משרה, והן עלולות לפגר אחרי ה-ATS של החברה.<br>
+<b>סינון:</b> רק משרות שפורסמו ב-30 הימים האחרונים (f_TPR) · משרות הדורשות דוקטורט מדורגות P ולא שולחות התראה ·
+משרות ג'וניור במשרה מלאה מדורגות J ולא שולחות התראה.
 </p></div></body></html>"""
 
 # --------------------------------------------------------------------------- #
@@ -451,7 +882,19 @@ def collect(cfg, verbose=False):
         "Sandisk (SmartRecruiters)": lambda: src_smartrecruiters("sandisk", "Sandisk"),
         "Western Digital (SmartRecruiters)": lambda: src_smartrecruiters("wd", "WesternDigital"),
         "Cisco (Phenom)": src_cisco_sitemap,
+        # --- added 20.09.2026 after the coverage audit ------------------- #
+        # The single biggest win: reaches ~115 Israeli employers that expose no
+        # API at all (AWS Annapurna, Astera Labs, Altera, Google silicon, TI,
+        # Infineon, Elbit, IAI, Tower, CEVA, Xsight, proteanTecs, ...).
+        "LinkedIn (מאגד — כל החברות)": src_linkedin,
     }
+    for slug in GREENHOUSE_BOARDS:
+        tasks[f"Greenhouse ({slug})"] = (lambda s=slug: src_greenhouse(s))
+    for slug in ASHBY_BOARDS:
+        tasks[f"Ashby ({slug})"] = (lambda s=slug: src_ashby(s))
+    for slug in WORKABLE_BOARDS:
+        tasks[f"Workable ({slug})"] = (lambda s=slug: src_workable(s))
+
     jobs, status = [], {}
     with ThreadPoolExecutor(max_workers=8) as ex:
         futs = {ex.submit(safe, fn): name for name, fn in tasks.items()}
@@ -462,15 +905,31 @@ def collect(cfg, verbose=False):
             jobs += res
             if verbose:
                 print(f"  · {name}: {len(res)} משרות בישראל")
+    # Canonicalise company names across sources. LinkedIn writes "Marvell
+    # Technology", the Workday adapter writes "Marvell" — without this the same
+    # requisition arrives twice under two company names and the user gets two
+    # alerts for one opening.
+    for j in jobs:
+        j["company"] = canon_company(j.get("company"))
+        j["title"] = clean_title(j.get("title"))
     # dedupe: first by key, then by (company, normalized title) to collapse
     # multi-city variants of the same requisition (e.g. "X - Haifa" / "X - Tel Aviv")
+    # and the same job seen via both the employer's ATS and LinkedIn.
     uniq = {}
     for j in jobs:
         uniq.setdefault(j["key"], j)
     by_title = {}
     for j in uniq.values():
         norm = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", j["title"].lower())).strip()
-        by_title.setdefault((j["company"], norm), j)
+        nk = (j["company"], norm)
+        prev = by_title.get(nk)
+        if prev is None:
+            by_title[nk] = j
+        else:
+            # Prefer the employer's own ATS over the LinkedIn aggregator: it
+            # carries weekly hours and scope, which LinkedIn does not.
+            if prev.get("source", "").startswith("LinkedIn") and not j.get("source", "").startswith("LinkedIn"):
+                by_title[nk] = j
     return list(by_title.values()), status
 
 def main():
@@ -479,6 +938,10 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="הצגה בלי עדכון DB")
     ap.add_argument("--test-notify", action="store_true")
     ap.add_argument("--verbose", "-v", action="store_true")
+    ap.add_argument("--no-notify", action="store_true",
+                    help="סורק ושומר את ההתראה ב-data/last_digest.json בלי לשלוח")
+    ap.add_argument("--notify-only", action="store_true",
+                    help="שולח את ההתראה השמורה (אחרי שהדוח כבר עלה לאוויר)")
     args = ap.parse_args()
 
     with open(CONFIG_PATH, encoding="utf-8") as f:
@@ -503,6 +966,18 @@ def main():
     if os.environ.get("SMTP_PORT"):
         cfg["notify"]["smtp_port"] = int(os.environ["SMTP_PORT"])
 
+    if args.notify_only:
+        if not os.path.exists(LAST_DIGEST_PATH):
+            print("אין data/last_digest.json — אין מה לשלוח.")
+            return
+        with open(LAST_DIGEST_PATH, encoding="utf-8") as f:
+            d = json.load(f)
+        print(f"שולח התראה שמורה (ריצה {d.get('run_id','?')})...")
+        sent = notify(cfg, d["subject"], d["body"], click=d.get("click", ""),
+                      priority=d.get("priority", "3"), tags=d.get("tags", "rotating_light"))
+        print("📨 נשלח ל:", sent or "אין ערוץ מוגדר — ערוך config.json")
+        return
+
     if args.test_notify:
         print("שולח הודעת בדיקה...")
         print("נשלח ל:", notify(cfg, "ChipWatch — בדיקה ✅", "התראות עובדות. כל משרת סטודנט חדשה בשבבים תגיע לכאן."))
@@ -513,9 +988,13 @@ def main():
     jobs, status = collect(cfg, verbose=args.verbose)
     for j in jobs:
         classify(j)
-    print(f"  סה\"כ {len(jobs)} משרות בישראל, מתוכן "
-          f"{len([j for j in jobs if j['tier']=='A'])} בהתאמה ישירה, "
-          f"{len([j for j in jobs if j['tier']=='B'])} סטודנט אחרות")
+    _c = {t: len([j for j in jobs if j["tier"] == t]) for t in ("A", "B", "J", "P", "C")}
+    print(f"  סה\"כ {len(jobs)} משרות בישראל מ-{len(status)} מקורות:")
+    print(f"    🎯 A מתאים ישירות (סטודנט+שבבים) : {_c['A']}   ← שולח התראה")
+    print(f"    📘 B סטודנט, חומרה/EE סמוך        : {_c['B']}   ← שולח התראה")
+    print(f"    🟠 J ג'וניור שבבים (משרה מלאה)    : {_c['J']}   ← בדוח בלבד")
+    print(f"    🎓 P דורש דוקטורט                 : {_c['P']}   ← בדוח בלבד")
+    print(f"    ⚪ C לא מסומן סטודנט              : {_c['C']}   ← בדוח בלבד")
 
     # pipeline detection (only for Cisco — expensive, cached)
     for j in jobs:
@@ -559,48 +1038,121 @@ def main():
 
     print(f"\n  🆕 חדשות: {len(new)}   ❌ נסגרו: {len(closed)}")
 
-    # digest
-    lines = [f"# ChipWatch — עדכון {now}\n"]
+    # ------------------------------------------------------------------ #
+    # Report + the single always-on alert.
+    #
+    # Requirement: one push every four hours, never split, never truncated,
+    # always saying whether anything changed, always linking to a live HTML
+    # report in which the changed jobs are coloured. So the notification is no
+    # longer gated on "is there something new".
+    # ------------------------------------------------------------------ #
+    new_keys = set() if first_run else {j["key"] for j in new}
+    run_id = now.replace(" ", "_").replace(":", "").replace(".", "-")
+    with open(REPORT_PATH, "w", encoding="utf-8") as f:
+        f.write(render_html(jobs, new_keys, now, closed=closed, run_id=run_id))
+
+    report_url = resolve_report_url(cfg)
+
     relevant_new = [j for j in new if j["tier"] in ("A", "B")]
+    relevant_closed = [(k, m) for k, m in closed if m.get("tier") in ("A", "B")]
+    counts = {t: len([j for j in jobs if j["tier"] == t]) for t in ("A", "B", "J", "P", "C")}
+
+    # --- LATEST.md: the long form, no byte limits here ---
+    lines = [f"# ChipWatch — עדכון {now}\n"]
+    lines.append(f"**דוח חי:** {report_url}\n")
+    lines.append(f"נסרקו {len(jobs)} משרות בישראל מ-{len(status)} מקורות · "
+                 f"A={counts['A']} B={counts['B']} J={counts['J']} "
+                 f"P={counts['P']} C={counts['C']}\n")
     if relevant_new:
-        lines.append(f"## 🆕 {len(relevant_new)} משרות חדשות\n")
-        for j in sorted(relevant_new, key=lambda x: x["tier"]):
-            lines.append(f"- **[{j['company']}] {j['title']}** — {j.get('location','')} · {j['tier_label']}"
-                         + (f" · {j['hours']}" if j.get("hours") else "")
-                         + (f" · ⚠️ איסוף קורות חיים" if j.get("pipeline") else "")
-                         + f"\n  {j['url']}")
+        lines.append(f"## 🆕 {len(relevant_new)} משרות סטודנט חדשות\n")
+        for j in sorted(relevant_new,
+                        key=lambda x: (TIER_ORDER.get(x["tier"], 9), x["company"])):
+            lines.append(
+                f"- **[{j['company']}] {j['title']}** — {j.get('location','')} · {j['tier_label']}"
+                + (f" · {j['hours']}" if j.get("hours") else "")
+                + (f" · ⚠️ איסוף קורות חיים" if j.get("pipeline") else "")
+                + (f" · 🔗 לא אומת מול ה-ATS"
+                   if str(j.get("source", "")).startswith("LinkedIn") else "")
+                + f"\n  {j['url']}")
     else:
-        lines.append("## ✅ אין משרות חדשות מאז הסריקה הקודמת\n")
+        lines.append("## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת\n")
     if closed:
         lines.append(f"\n## ❌ נסגרו ({len(closed)})\n")
         for k, m in closed:
-            lines.append(f"- [{m['company']}] {m['title']}")
+            lines.append(f"- [{m.get('company')}] {m.get('title')}")
     lines.append("\n---\n### מצב מקורות\n")
     for k, v in sorted(status.items()):
         lines.append(f"- {k}: {v} משרות")
-    digest = "\n".join(lines)
     with open(DIGEST_PATH, "w", encoding="utf-8") as f:
-        f.write(digest)
-    with open(REPORT_PATH, "w", encoding="utf-8") as f:
-        f.write(render_html(jobs, set() if first_run else {j["key"] for j in new}, now))
+        f.write("\n".join(lines))
+
+    # --- the push itself: exactly one message, every run ---
+    changed = bool(relevant_new or relevant_closed)
+    if first_run:
+        subject, tags, prio = "🌱 ChipWatch · נבנה baseline", "seedling", "2"
+    elif changed:
+        bits = []
+        if relevant_new:
+            bits.append(he_count(len(relevant_new), "חדשה אחת", "חדשות"))
+        if relevant_closed:
+            bits.append(he_count(len(relevant_closed), "נסגרה", "נסגרו"))
+        subject = "🔔 ChipWatch · " + " · ".join(bits)
+        tags, prio = "rotating_light", "4"
+    else:
+        subject, tags, prio = "✅ ChipWatch · אין שינויים", "white_check_mark", "2"
+
+    body = [f"⏱ מצב מעודכן ל-{now}", ""]
+    if first_run:
+        body.append("🌱 ריצה ראשונה — נבנה בסיס הנתונים. "
+                    "מהריצה הבאה כל שינוי ידווח כאן.")
+    elif changed:
+        body.append("⚡ יש שינוי במשרות:")
+        body.append("")
+        for j in sorted(relevant_new,
+                        key=lambda x: (TIER_ORDER.get(x["tier"], 9), x["company"])):
+            loc = short_loc(j.get("location", ""))
+            body.append(f"🆕 [{j['company']}] {j['title']}")
+            body.append(f"     {loc} · {j['tier_label']}"
+                        + (f" · {j['hours']}" if j.get("hours") else ""))
+        for k, m in relevant_closed:
+            body.append(f"❌ נסגרה: [{m.get('company')}] {m.get('title')}")
+    else:
+        body.append("⚡ אין שינוי במשרות מאז הסריקה הקודמת.")
+    body += ["",
+             "📊 תמונת מצב:",
+             f"   🎯 מתאים ישירות (סטודנט+שבבים): {counts['A']}",
+             f"   📘 סטודנט / חומרה-EE: {counts['B']}",
+             f"   🟠 ג'וניור — משרה מלאה: {counts['J']}",
+             f"   🎓 דורש דוקטורט: {counts['P']}",
+             f"   ⚪ לא מסומן סטודנט: {counts['C']}",
+             "",
+             "📄 דוח מלא — משרות חדשות ברקע ירוק, נסגרות בתיבה אדומה:",
+             report_url]
+    msg = "\n".join(body)
+
     print(f"\n  דוח: {REPORT_PATH}\n  סיכום: {DIGEST_PATH}")
+    print(f"  גודל ההתראה: {len(msg.encode('utf-8'))} בתים "
+          f"(מגבלת ntfy‏ 4096 — הודעה אחת, בלי פיצול)")
 
     if not args.dry_run:
         save_db(db)
         log(f"scan: {len(jobs)} jobs, {len(new)} new, {len(closed)} closed")
+        os.makedirs(os.path.dirname(LAST_DIGEST_PATH), exist_ok=True)
+        with open(LAST_DIGEST_PATH, "w", encoding="utf-8") as f:
+            json.dump({"subject": subject, "body": msg, "click": report_url,
+                       "priority": prio, "tags": tags, "run_id": run_id,
+                       "created": now}, f, ensure_ascii=False, indent=1)
 
-    if relevant_new and not args.init and not args.dry_run and not first_run:
-        subject = f"🔔 {len(relevant_new)} משרות סטודנט חדשות בשבבים!"
-        body = "\n".join(
-            f"• [{j['company']}] {j['title']}\n  {j.get('location','')} · {j['tier_label']}"
-            + (f" · {j['hours']}" if j.get("hours") else "")
-            + (f" · ⚠️ איסוף קורות חיים" if j.get("pipeline") else "")
-            + f"\n  {j['url']}"
-            for j in sorted(relevant_new, key=lambda x: x["tier"]))
-        sent = notify(cfg, subject, body)
-        print("  📨 התראה נשלחה ל:", sent or "אין ערוץ מוגדר — ערוך config.json")
-    elif args.init:
+    if args.init:
         print("  (מצב --init: baseline נשמר, לא נשלחה התראה)")
+    elif args.dry_run:
+        print("  (מצב --dry-run: לא נשלחה התראה)")
+    elif args.no_notify:
+        print("  ⏸ --no-notify: ההתראה שמורה ב-data/last_digest.json "
+              "ותישלח ע\"י --notify-only")
+    else:
+        sent = notify(cfg, subject, msg, click=report_url, priority=prio, tags=tags)
+        print("  📨 התראה נשלחה ל:", sent or "אין ערוץ מוגדר — ערוך config.json")
 
 if __name__ == "__main__":
     main()

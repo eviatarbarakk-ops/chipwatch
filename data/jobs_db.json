@@ -1,380 +1,1286 @@
 {
- "Apple|200627584": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Backend SW Engineer",
-  "company": "Apple",
-  "url": "https://jobs.apple.com/en-us/details/200627584-0865/backend-sw-engineer",
+ "Micron|42924180": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Asic Design Engineer",
+  "company": "Micron",
+  "url": "https://careers.micron.com/careers/job/42924180-asic-design-engineer-tel-aviv-office-israel?domain=micron.com",
   "tier": "C"
  },
- "Apple|200682268": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Experienced SoC System Validation Engineer",
-  "company": "Apple",
-  "url": "https://jobs.apple.com/en-us/details/200682268-1451/experienced-soc-system-validation-engineer",
-  "tier": "C"
- },
- "Apple|200625015": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Advanced Optics Design&Validation Student - Camera HW",
-  "company": "Apple",
-  "url": "https://jobs.apple.com/en-us/details/200625015-0865/advanced-optics-design-validation-student-camera-hw",
-  "tier": "B"
- },
- "Apple|200676944": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Embedded Engineer for Networking Silicon Validation Team",
-  "company": "Apple",
-  "url": "https://jobs.apple.com/en-us/details/200676944-1451/embedded-engineer-for-networking-silicon-validation-team",
-  "tier": "C"
- },
- "Qualcomm|446719697237": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Fpga Engineer Hod Hasharon",
+ "Qualcomm|446718699721": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Intern FY27 Ai Driven Test Automation Engineer",
   "company": "Qualcomm",
-  "url": "https://careers.qualcomm.com/careers/job/446719697237-fpga-engineer-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com",
-  "tier": "C"
+  "url": "https://careers.qualcomm.com/careers/job/446718699721-intern-fy27-ai-driven-test-automation-engineer-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com",
+  "tier": "B",
+  "miss_count": 5,
+  "closed_notified": true,
+  "closed_at": "20.09.2026 18:31"
  },
  "Qualcomm|446720246524": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Vlsi Design Engineer",
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/job/446720246524-vlsi-design-engineer-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com",
   "tier": "C"
  },
+ "Qualcomm|446719697237": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Fpga Engineer Hod Hasharon",
+  "company": "Qualcomm",
+  "url": "https://careers.qualcomm.com/careers/job/446719697237-fpga-engineer-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com",
+  "tier": "C"
+ },
  "Qualcomm|446720273102": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Pre Silicon Verification Engineer",
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/job/446720273102-pre-silicon-verification-engineer-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com",
   "tier": "C"
  },
- "NVIDIA|893392396022": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Soc Clocks Design Automation Engineer",
+ "NVIDIA|893394336561": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Logic Design Engineer Cpu Core",
   "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893392396022-soc-clocks-design-automation-engineer-israel-tel-aviv?domain=nvidia.com",
+  "url": "https://jobs.nvidia.com/careers/job/893394336561-logic-design-engineer-cpu-core-israel-yokneam?domain=nvidia.com",
   "tier": "C"
  },
- "NVIDIA|893393287327": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Physical Design Power Integrity Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893393287327-physical-design-power-integrity-engineer-israel-tel-aviv?domain=nvidia.com",
-  "tier": "C"
- },
- "NVIDIA|893393489359": {
-  "first_seen": "20.09.2026 17:07",
+ "NVIDIA|893394337603": {
+  "first_seen": "19.09.2026 13:08",
   "title": "Chip Design Verification Engineer",
   "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893393489359-chip-design-verification-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
- },
- "NVIDIA|893393729230": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Firmware Serdes Verification Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893393729230-firmware-serdes-verification-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
- },
- "NVIDIA|893396778493": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Chip Design Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893396778493-chip-design-engineer-israel-tel-aviv?domain=nvidia.com",
-  "tier": "C"
- },
- "NVIDIA|893397020108": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Fc Verification Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893397020108-fc-verification-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
- },
- "NVIDIA|893396877850": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Physical Design Backend Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893396877850-physical-design-backend-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
- },
- "NVIDIA|893396459320": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Network Solution Verification Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893396459320-network-solution-verification-engineer-israel-tel-aviv?domain=nvidia.com",
-  "tier": "C"
- },
- "NVIDIA|893396811049": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Physical Design Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893396811049-physical-design-engineer-israel-tel-aviv?domain=nvidia.com",
-  "tier": "C"
- },
- "NVIDIA|893394706566": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Sta Engineer Israel",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893394706566-sta-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
- },
- "NVIDIA|893394742939": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Bsp And Bmc Verification Software Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893394742939-bsp-and-bmc-verification-software-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
+  "url": "https://jobs.nvidia.com/careers/job/893394337603-chip-design-verification-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C",
+  "miss_count": 5,
+  "closed_notified": true,
+  "closed_at": "20.09.2026 18:31"
  },
  "NVIDIA|893395369059": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Npi Engineer Chip",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893395369059-npi-engineer-chip-israel-yokneam?domain=nvidia.com",
   "tier": "C"
  },
- "NVIDIA|893397264353": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Physical Design Power Optimization And Modeling Engineer",
+ "NVIDIA|893396343623": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Physical Design Engineer",
   "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893397264353-physical-design-power-optimization-and-modeling-engineer-israel-yokneam?domain=nvidia.com",
+  "url": "https://jobs.nvidia.com/careers/job/893396343623-physical-design-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C",
+  "miss_count": 5,
+  "closed_notified": true,
+  "closed_at": "20.09.2026 18:31"
+ },
+ "NVIDIA|893396877850": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Physical Design Backend Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396877850-physical-design-backend-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893397685089": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Pcb Design Layout Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893397685089-pcb-design-layout-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893394637972": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Chip Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893394637972-chip-design-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C",
+  "miss_count": 5,
+  "closed_notified": true,
+  "closed_at": "20.09.2026 18:31"
+ },
+ "NVIDIA|893394706566": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Sta Engineer Israel",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893394706566-sta-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893393729230": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Firmware Serdes Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893393729230-firmware-serdes-verification-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893394742939": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Bsp And Bmc Verification Software Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893394742939-bsp-and-bmc-verification-software-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893396342915": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Dft Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396342915-dft-verification-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893396459320": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Network Solution Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396459320-network-solution-verification-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893395302941": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Physical Design Signoff Cad Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893395302941-physical-design-signoff-cad-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893395449408": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Soc Clock Distribution Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893395449408-soc-clock-distribution-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C"
  },
  "NVIDIA|893397008492": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Software Engineer Sonic Verification",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893397008492-software-engineer-sonic-verification-israel-raanana?domain=nvidia.com",
   "tier": "C"
  },
+ "NVIDIA|893395316731": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Ic Test Program Validation And Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893395316731-ic-test-program-validation-and-verification-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893397020108": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Fc Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893397020108-fc-verification-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
  "NVIDIA|893396825014": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Soc Clocks Rtl Design Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396825014-soc-clocks-rtl-design-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C"
  },
  "NVIDIA|893396973439": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Physical Design Sta Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396973439-physical-design-sta-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C"
  },
  "NVIDIA|893397008471": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Software Verification Engineer Networking",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893397008471-software-verification-engineer-networking-israel-yokneam?domain=nvidia.com",
   "tier": "C"
  },
  "NVIDIA|893397075553": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Physical Design Sta Cad Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893397075553-physical-design-sta-cad-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C"
  },
- "NVIDIA|893396342915": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Dft Verification Engineer",
+ "NVIDIA|893397264353": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Physical Design Power Optimization And Modeling Engineer",
   "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893396342915-dft-verification-engineer-israel-tel-aviv?domain=nvidia.com",
+  "url": "https://jobs.nvidia.com/careers/job/893397264353-physical-design-power-optimization-and-modeling-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893393287327": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Physical Design Power Integrity Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893393287327-physical-design-power-integrity-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C"
  },
  "NVIDIA|893392743159": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Physical Design Cad Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893392743159-physical-design-cad-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C"
  },
  "NVIDIA|893392914912": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Physical Design Backend Sta Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893392914912-physical-design-backend-sta-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C"
  },
- "NVIDIA|893395449408": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Soc Clock Distribution Engineer",
+ "NVIDIA|893392396022": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Soc Clocks Design Automation Engineer",
   "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893395449408-soc-clock-distribution-engineer-israel-tel-aviv?domain=nvidia.com",
+  "url": "https://jobs.nvidia.com/careers/job/893392396022-soc-clocks-design-automation-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C"
  },
- "NVIDIA|893395302941": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Physical Design Signoff Cad Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893395302941-physical-design-signoff-cad-engineer-israel-yokneam?domain=nvidia.com",
+ "Apple|200627584": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Backend SW Engineer",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200627584-0865/backend-sw-engineer",
+  "tier": "C",
+  "miss_count": 4,
+  "closed_notified": true,
+  "closed_at": "20.09.2026 18:54"
+ },
+ "Apple|200682268": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Experienced SoC System Validation Engineer",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200682268-1451/experienced-soc-system-validation-engineer",
   "tier": "C"
  },
- "NVIDIA|893394336561": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Logic Design Engineer Cpu Core",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893394336561-logic-design-engineer-cpu-core-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
+ "Apple|200625015": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Advanced Optics Design&Validation Student - Camera HW",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200625015-0865/advanced-optics-design-validation-student-camera-hw",
+  "tier": "B"
  },
- "NVIDIA|893395316731": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Ic Test Program Validation And Verification Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893395316731-ic-test-program-validation-and-verification-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
- },
- "NVIDIA|893397685089": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Pcb Design Layout Engineer",
-  "company": "NVIDIA",
-  "url": "https://jobs.nvidia.com/careers/job/893397685089-pcb-design-layout-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
- },
- "Micron|42924180": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Asic Design Engineer",
-  "company": "Micron",
-  "url": "https://careers.micron.com/careers/job/42924180-asic-design-engineer-tel-aviv-office-israel?domain=micron.com",
-  "tier": "C"
- },
- "Cisco|Junior-DFT-Engineer-ETR-Israel": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Junior DFT Engineer ETR Israel",
-  "company": "Cisco",
-  "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2025235EXTERNALENGLOBAL/Junior-DFT-Engineer-ETR-Israel",
+ "Apple|200676944": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Embedded Engineer for Networking Silicon Validation Team",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200676944-1451/embedded-engineer-for-networking-silicon-validation-team",
   "tier": "C"
  },
  "mobileye|25b51d8d-b2aa-49b9-9864-3b78e8a2a591": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Experienced DFT Engineer",
   "company": "mobileye",
   "url": "https://jobs.eu.lever.co/mobileye/25b51d8d-b2aa-49b9-9864-3b78e8a2a591",
   "tier": "C"
  },
  "mobileye|422fa926-abc4-4da0-ba57-57ad102f2754": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Experienced Formal Verification  Engineer",
   "company": "mobileye",
   "url": "https://jobs.eu.lever.co/mobileye/422fa926-abc4-4da0-ba57-57ad102f2754",
   "tier": "C"
  },
  "mobileye|49084f32-4a0d-4641-a034-c22310218bb1": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Experienced Physical Design Engineer",
   "company": "mobileye",
   "url": "https://jobs.eu.lever.co/mobileye/49084f32-4a0d-4641-a034-c22310218bb1",
   "tier": "C"
  },
  "mobileye|791a4827-bd3e-4942-9e72-b00176e0334c": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Experienced SoC Verification Engineer",
   "company": "mobileye",
   "url": "https://jobs.eu.lever.co/mobileye/791a4827-bd3e-4942-9e72-b00176e0334c",
   "tier": "C"
  },
  "mobileye|15ecbd22-fd82-431c-93ff-2ece2caf808e": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Experienced Verification Engineer",
   "company": "mobileye",
   "url": "https://jobs.eu.lever.co/mobileye/15ecbd22-fd82-431c-93ff-2ece2caf808e",
   "tier": "C"
  },
  "mobileye|94aff90b-7e5e-4ae7-8dc8-acdae34673b9": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Junior Physical Design Engineer",
   "company": "mobileye",
   "url": "https://jobs.eu.lever.co/mobileye/94aff90b-7e5e-4ae7-8dc8-acdae34673b9",
   "tier": "C"
  },
  "mobileye|12c753a2-6aea-4528-b700-5c96ec833c35": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Operations Control Center Operator - Student Position",
   "company": "mobileye",
   "url": "https://jobs.eu.lever.co/mobileye/12c753a2-6aea-4528-b700-5c96ec833c35",
   "tier": "B"
  },
  "mobileye|ba1193d8-8c0f-4103-a04c-be61e67c6b5e": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Physical Design  Backend Engineer",
   "company": "mobileye",
   "url": "https://jobs.eu.lever.co/mobileye/ba1193d8-8c0f-4103-a04c-be61e67c6b5e",
   "tier": "C"
  },
+ "Cisco|Junior-DFT-Engineer-ETR-Israel": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Junior DFT Engineer ETR Israel",
+  "company": "Cisco",
+  "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2025235EXTERNALENGLOBAL/Junior-DFT-Engineer-ETR-Israel",
+  "tier": "C"
+ },
  "Sandisk|744000140399931": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Experienced ASIC Verification Engineer ",
   "company": "Sandisk",
   "url": "https://jobs.smartrecruiters.com/Sandisk/744000140399931",
   "tier": "C"
  },
- "Marvell|/job/Petah-Tikva/System-Chip-Validation-Intern_2604495": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "System Chip Validation Intern",
-  "company": "Marvell",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/System-Chip-Validation-Intern_2604495",
-  "tier": "A"
- },
- "Marvell|/job/Petah-Tikva/Design-Verification-Intern_2604494": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "Design Verification Intern",
-  "company": "Marvell",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/Design-Verification-Intern_2604494",
-  "tier": "A"
- },
- "Marvell|/job/Petah-Tikva/AI-Infrastructure-Engineer-Intern_2604499": {
-  "first_seen": "20.09.2026 17:07",
-  "title": "AI Infrastructure Engineer Intern",
-  "company": "Marvell",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/AI-Infrastructure-Engineer-Intern_2604499",
-  "tier": "B"
- },
  "Apple|200640246": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Verification Student- Jerusalem",
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200640246-0881/verification-student-jerusalem",
   "tier": "A"
  },
  "Apple|200609528": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "System Characterization and Validation Student",
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200609528-0865/system-characterization-and-validation-student",
   "tier": "B"
  },
  "Apple|200551113": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Formal Verification student",
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200551113-0865/formal-verification-student",
   "tier": "A"
  },
+ "Marvell|/job/Petah-Tikva/System-Chip-Validation-Intern_2604495": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "System Chip Validation Intern",
+  "company": "Marvell",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/System-Chip-Validation-Intern_2604495",
+  "tier": "A"
+ },
+ "Marvell|/job/Petah-Tikva/Design-Verification-Intern_2604494": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "Design Verification Intern",
+  "company": "Marvell",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/Design-Verification-Intern_2604494",
+  "tier": "A"
+ },
+ "Marvell|/job/Petah-Tikva/AI-Infrastructure-Engineer-Intern_2604499": {
+  "first_seen": "19.09.2026 13:08",
+  "title": "AI Infrastructure Engineer Intern",
+  "company": "Marvell",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/AI-Infrastructure-Engineer-Intern_2604499",
+  "tier": "B",
+  "miss_count": 0
+ },
  "Intel|/job/Israel-Haifa/Layout-Student_JR0287070": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Layout Student",
   "company": "Intel",
   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Layout-Student_JR0287070",
   "tier": "A"
  },
  "Intel|/job/Israel-Kiryat-Gat/Data-Science-and-Analytics-Student_JR0286939": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Data Science and Analytics Student",
   "company": "Intel",
   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Data-Science-and-Analytics-Student_JR0286939",
   "tier": "B"
  },
  "Intel|/job/Israel-Haifa/Software-Student-for-x86-Validation-Tools_JR0287280": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Software Student for x86 Validation Tools",
   "company": "Intel",
   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Software-Student-for-x86-Validation-Tools_JR0287280",
   "tier": "B"
  },
  "Intel|/job/Israel-Petah-Tikva/Physical-Design--Backend--Technical-Leader_JR0279294": {
-  "first_seen": "20.09.2026 17:07",
+  "first_seen": "19.09.2026 13:08",
   "title": "Physical Design (Backend) Technical Leader",
   "company": "Intel",
   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Petah-Tikva/Physical-Design--Backend--Technical-Leader_JR0279294",
+  "tier": "C"
+ },
+ "NVIDIA|893393489359": {
+  "first_seen": "20.09.2026 17:08",
+  "title": "Chip Design Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893393489359-chip-design-verification-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893396778493": {
+  "first_seen": "20.09.2026 17:08",
+  "title": "Chip Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396778493-chip-design-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893396811049": {
+  "first_seen": "20.09.2026 17:08",
+  "title": "Physical Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396811049-physical-design-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "Apple|200682904": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Advanced Optics Design Engineer — Camera HW",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200682904-0865/advanced-optics-design-engineer-camera-hw",
+  "tier": "C"
+ },
+ "Apple|200572626": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Design Engineer",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200572626-0865/design-engineer",
+  "tier": "C"
+ },
+ "Apple|200675366": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "CAD Engineer – PDV",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200675366-1451/cad-engineer-pdv",
+  "tier": "C"
+ },
+ "Qualcomm|446719859986": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Camera Design Engineer",
+  "company": "Qualcomm",
+  "url": "https://careers.qualcomm.com/careers/job/446719859986-camera-design-engineer-haifa-haifa-haifa-district-israel?domain=qualcomm.com",
+  "tier": "C"
+ },
+ "Qualcomm|446720933472": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Phy Radio Validation Engineer",
+  "company": "Qualcomm",
+  "url": "https://careers.qualcomm.com/careers/job/446720933472-phy-radio-validation-engineer-kfar-netter-israel-kfar-netter-israel?domain=qualcomm.com",
+  "tier": "C"
+ },
+ "NVIDIA|893393991992": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Firmware Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893393991992-firmware-design-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893394226311": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Ic Packaging Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893394226311-ic-packaging-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893396516920": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Ic Digital Test Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396516920-ic-digital-test-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893396399334": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Hardware Failure Analysis Engineer %E2%80%93 Electro Optic Interconnect",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396399334-hardware-failure-analysis-engineer-%E2%80%93-electro-optic-interconnect-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893395316691": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Interconnect Hardware Characterization Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893395316691-interconnect-hardware-characterization-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893397484115": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Dpu Performance Validation Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893397484115-dpu-performance-validation-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893396982426": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Interposer Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396982426-interposer-design-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893396961728": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Ic Practical Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396961728-ic-practical-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893396048531": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Hardware Board Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396048531-hardware-board-design-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893392931372": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "System Validation Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893392931372-system-validation-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893392914910": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Software Validation Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893392914910-software-validation-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893397165033": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Ic Test Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893397165033-ic-test-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893395478487": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Ic Reliability Practical Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893395478487-ic-reliability-practical-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893391708161": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Software Design Engineer Sonic Group",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893391708161-software-design-engineer-sonic-group-israel-raanana?domain=nvidia.com",
+  "tier": "C"
+ },
+ "Cisco|Junior-Hardware-Engineer-Signal-Power-Integrity-Israel-ETR": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Junior Hardware Engineer Signal Power Integrity Israel ETR",
+  "company": "Cisco",
+  "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2010153EXTERNALENGLOBAL/Junior-Hardware-Engineer-Signal-Power-Integrity-Israel-ETR",
+  "tier": "J"
+ },
+ "GH:asteralabs|4649842005": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "DFT Engineer",
+  "company": "Astera Labs",
+  "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4649842005",
+  "tier": "C"
+ },
+ "GH:asteralabs|4705844005": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Junior Physical Design Engineer",
+  "company": "Astera Labs",
+  "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4705844005",
+  "tier": "J"
+ },
+ "GH:asteralabs|4723493005": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Post-Silicon Validation Engineer",
+  "company": "Astera Labs",
+  "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4723493005",
+  "tier": "C"
+ },
+ "GH:asteralabs|4724684005": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "System Validation Engineer",
+  "company": "Astera Labs",
+  "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4724684005",
+  "tier": "C"
+ },
+ "GH:asteralabs|4602995005": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "System Validation Engineer - Haifa",
+  "company": "Astera Labs",
+  "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4602995005",
+  "tier": "C"
+ },
+ "mobileye|7837f11d-f347-40ff-b5c7-6e296be994fb": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Validation Engineer & Embedded System Integration",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/7837f11d-f347-40ff-b5c7-6e296be994fb",
+  "tier": "C"
+ },
+ "Intel|/job/Israel-Haifa/CPU-Circuit-Design-Engineer_JR0283142": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "CPU Circuit Design Engineer",
+  "company": "Intel",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/CPU-Circuit-Design-Engineer_JR0283142",
+  "tier": "C"
+ },
+ "LI|4444483046": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "ASIC Engineer",
+  "company": "Cisco",
+  "url": "https://il.linkedin.com/jobs/view/asic-engineer-at-cisco-4444483046",
+  "tier": "C"
+ },
+ "LI|4438994297": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "ASIC Design Engineer - Tel-Aviv Office",
+  "company": "Micron",
+  "url": "https://il.linkedin.com/jobs/view/asic-design-engineer-tel-aviv-office-at-micron-technology-4438994297",
+  "tier": "C"
+ },
+ "LI|4468252370": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Hardware Design Engineer",
+  "company": "Arago",
+  "url": "https://il.linkedin.com/jobs/view/hardware-design-engineer-at-arago-4468252370",
+  "tier": "C"
+ },
+ "LI|4458664814": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "SoC and IP Design Engineer, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/soc-and-ip-design-engineer-google-cloud-at-google-4458664814",
+  "tier": "C"
+ },
+ "LI|4466867879": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Design Engineer, Edge AI, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/design-engineer-edge-ai-google-cloud-at-google-4466867879",
+  "tier": "C"
+ },
+ "LI|4464712795": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Chip Design Engineer",
+  "company": "Dialog",
+  "url": "https://il.linkedin.com/jobs/view/chip-design-engineer-at-dialog-4464712795",
+  "tier": "C"
+ },
+ "LI|4455780871": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Chip Design Engineer, Graviton Team",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/chip-design-engineer-graviton-team-at-amazon-web-services-aws-4455780871",
+  "tier": "C"
+ },
+ "LI|4397780526": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Logic Design Engineer",
+  "company": "Samsung Semiconductor",
+  "url": "https://il.linkedin.com/jobs/view/logic-design-engineer-at-samsung-semiconductor-4397780526",
+  "tier": "C"
+ },
+ "LI|4407111536": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Logic Design Engineer",
+  "company": "Cisco",
+  "url": "https://il.linkedin.com/jobs/view/logic-design-engineer-at-cisco-4407111536",
+  "tier": "C"
+ },
+ "LI|4448568521": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "VLSI Design Engineer - Hod Hasharon",
+  "company": "Qualcomm",
+  "url": "https://il.linkedin.com/jobs/view/vlsi-design-engineer-hod-hasharon-at-qualcomm-4448568521",
+  "tier": "C"
+ },
+ "LI|4442071775": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Camera Design Engineer - Haifa",
+  "company": "Qualcomm",
+  "url": "https://il.linkedin.com/jobs/view/camera-design-engineer-haifa-at-qualcomm-4442071775",
+  "tier": "C"
+ },
+ "LI|4431737096": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "ASIC Physical Design Engineer",
+  "company": "Cisco",
+  "url": "https://il.linkedin.com/jobs/view/asic-physical-design-engineer-at-cisco-4431737096",
+  "tier": "C"
+ },
+ "LI|4456884892": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Physical Design Engineer, SoC Static Timing Analysis",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-engineer-soc-static-timing-analysis-at-google-4456884892",
+  "tier": "C"
+ },
+ "LI|4455937063": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Physical Design Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-engineer-at-amazon-web-services-aws-4455937063",
+  "tier": "C"
+ },
+ "LI|4455785796": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Verification Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-amazon-web-services-aws-4455785796",
+  "tier": "C",
+  "miss_count": 1
+ },
+ "LI|4462081924": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Verification Engineer, Nitro Team",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-nitro-team-at-amazon-web-services-aws-4462081924",
+  "tier": "C"
+ },
+ "LI|4434281404": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Design Verification Engineer for DFT",
+  "company": "Cisco",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-engineer-for-dft-at-cisco-4434281404",
+  "tier": "C"
+ },
+ "LI|4459010292": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "VLSI Verification Engineer",
+  "company": "proteanTecs",
+  "url": "https://il.linkedin.com/jobs/view/vlsi-verification-engineer-at-proteantecs-4459010292",
+  "tier": "C"
+ },
+ "LI|4329759868": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Verification Engineer",
+  "company": "Quantum Machines",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-quantum-machines-4329759868",
+  "tier": "C"
+ },
+ "LI|4451567241": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Hardware Analog Engineer",
+  "company": "Johnson & Johnson MedTech",
+  "url": "https://il.linkedin.com/jobs/view/hardware-analog-engineer-at-johnson-johnson-medtech-4451567241",
+  "tier": "C"
+ },
+ "LI|4446032717": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Design Engineer",
+  "company": "Tower Semiconductor",
+  "url": "https://il.linkedin.com/jobs/view/design-engineer-at-tower-semiconductor-4446032717",
+  "tier": "C"
+ },
+ "LI|4466855787": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Analog Hardware Team Leader",
+  "company": "SolarEdge",
+  "url": "https://il.linkedin.com/jobs/view/analog-hardware-team-leader-at-solaredge-technologies-4466855787",
+  "tier": "C"
+ },
+ "LI|4461825888": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "R&D Board Design Engineer",
+  "company": "GAV Systems Group",
+  "url": "https://il.linkedin.com/jobs/view/r-d-board-design-engineer-at-gav-systems-group-4461825888",
+  "tier": "C"
+ },
+ "LI|4460371064": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Mixed-Signal IC Design Engineer",
+  "company": "Arago",
+  "url": "https://il.linkedin.com/jobs/view/mixed-signal-ic-design-engineer-at-arago-4460371064",
+  "tier": "C"
+ },
+ "LI|4464545149": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "RFIC / Quantum Hardware Design Engineer",
+  "company": "QuamCore",
+  "url": "https://il.linkedin.com/jobs/view/rfic-quantum-hardware-design-engineer-at-quamcore-4464545149",
+  "tier": "C"
+ },
+ "LI|4430416686": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Board Design Engineer",
+  "company": "KLA",
+  "url": "https://il.linkedin.com/jobs/view/board-design-engineer-at-kla-4430416686",
+  "tier": "C"
+ },
+ "LI|4430376739": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "‫Printed Circuit Board Designer",
+  "company": "JobsSeek",
+  "url": "https://il.linkedin.com/jobs/view/%E2%80%ABprinted-circuit-board-designer-at-jobsseek-4430376739",
+  "tier": "C"
+ },
+ "LI|4326599971": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Logic Design Engineer",
+  "company": "Quantum Machines",
+  "url": "https://il.linkedin.com/jobs/view/logic-design-engineer-at-quantum-machines-4326599971",
+  "tier": "C"
+ },
+ "LI|4461789686": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Logic Designer",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/logic-designer-at-altera-4461789686",
+  "tier": "C"
+ },
+ "LI|4418258103": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "FPGA Design Engineer",
+  "company": "Quantum Machines",
+  "url": "https://il.linkedin.com/jobs/view/fpga-design-engineer-at-quantum-machines-4418258103",
+  "tier": "C"
+ },
+ "LI|4462212907": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "FPGA Engineer",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/fpga-engineer-at-elbit-systems-israel-4462212907",
+  "tier": "C"
+ },
+ "LI|4466870171": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "FPGA Enginner",
+  "company": "Get SAT",
+  "url": "https://il.linkedin.com/jobs/view/fpga-enginner-at-get-sat-4466870171",
+  "tier": "C"
+ },
+ "LI|4428653845": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "DFT Engineer - Cisco Silicon One",
+  "company": "Cisco",
+  "url": "https://il.linkedin.com/jobs/view/dft-engineer-cisco-silicon-one-at-cisco-4428653845",
+  "tier": "C"
+ },
+ "LI|4455941075": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "DFT Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/dft-engineer-at-amazon-web-services-aws-4455941075",
+  "tier": "C"
+ },
+ "LI|4460051054": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "DFT Application Support Engineer (Tessent)",
+  "company": "Siemens EDA",
+  "url": "https://il.linkedin.com/jobs/view/dft-application-support-engineer-tessent-at-siemens-eda-siemens-digital-industries-software-4460051054",
+  "tier": "C"
+ },
+ "LI|4414490778": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Functional Verification Engineer - Applied ML",
+  "company": "Cadence",
+  "url": "https://il.linkedin.com/jobs/view/functional-verification-engineer-applied-ml-at-cadence-4414490778",
+  "tier": "C"
+ },
+ "LI|4458725761": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "CAD/Emulation Graduate Engineer",
+  "company": "CEVA",
+  "url": "https://il.linkedin.com/jobs/view/cad-emulation-graduate-engineer-at-ceva-inc-4458725761",
+  "tier": "J"
+ },
+ "LI|4458232984": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Analog Layout Design Engineer",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/analog-layout-design-engineer-at-altera-4458232984",
+  "tier": "C"
+ },
+ "LI|4457219851": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "PCB Layout Designer | High-Speed & Complex Boards",
+  "company": "Variscite LTD.",
+  "url": "https://il.linkedin.com/jobs/view/pcb-layout-designer-high-speed-complex-boards-at-variscite-ltd-4457219851",
+  "tier": "C"
+ },
+ "LI|4404075900": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "ASIC Physical Design CAD Engineer",
+  "company": "Cisco",
+  "url": "https://il.linkedin.com/jobs/view/asic-physical-design-cad-engineer-at-cisco-4404075900",
+  "tier": "C"
+ },
+ "LI|4466680053": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "PCB Layout Designer - Cadence Allegro",
+  "company": "Amphenol Communications Solutions",
+  "url": "https://il.linkedin.com/jobs/view/pcb-layout-designer-cadence-allegro-at-amphenol-communications-solutions-4466680053",
+  "tier": "C"
+ },
+ "LI|4404639072": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "PCB Layout Designer",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/pcb-layout-designer-at-elbit-systems-israel-4404639072",
+  "tier": "C"
+ },
+ "LI|4460025996": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Full Chip CAD Physical Design Engineer",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/full-chip-cad-physical-design-engineer-at-google-4460025996",
+  "tier": "C"
+ },
+ "LI|4464293014": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Verification Engineer",
+  "company": "Gotfriends",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-gotfriends-4464293014",
+  "tier": "C"
+ },
+ "LI|4427431382": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "מהנדס/ת וריפיקציה FPGA",
+  "company": "IAI",
+  "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%94%D7%A0%D7%93%D7%A1-%D7%AA-%D7%95%D7%A8%D7%99%D7%A4%D7%99%D7%A7%D7%A6%D7%99%D7%94-fpga-at-iai-israel-aerospace-industries-4427431382",
+  "tier": "C"
+ },
+ "LI|4455781758": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "CPU Verification Engineer, Verification Team",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/cpu-verification-engineer-verification-team-at-amazon-web-services-aws-4455781758",
+  "tier": "C"
+ },
+ "LI|4455905012": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Product IC Quality and Reliability Engineer, Annapurna Labs IC Q&R",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/product-ic-quality-and-reliability-engineer-annapurna-labs-ic-q-r-at-amazon-web-services-aws-4455905012",
+  "tier": "C"
+ },
+ "LI|4434615936": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "HW Post-Silicon Validation Engineer",
+  "company": "Cisco",
+  "url": "https://il.linkedin.com/jobs/view/hw-post-silicon-validation-engineer-at-cisco-4434615936",
+  "tier": "C"
+ },
+ "LI|4410063707": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Electrical Post-Silicon Characterization & Validation Engineer",
+  "company": "Cisco",
+  "url": "https://il.linkedin.com/jobs/view/electrical-post-silicon-characterization-validation-engineer-at-cisco-4410063707",
+  "tier": "C"
+ },
+ "LI|4451437304": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "DDR Validation Engineer",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/ddr-validation-engineer-at-google-4451437304",
+  "tier": "C"
+ },
+ "LI|4461708999": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Formal verification engineer",
+  "company": "CEVA",
+  "url": "https://il.linkedin.com/jobs/view/formal-verification-engineer-at-ceva-inc-4461708999",
+  "tier": "C"
+ },
+ "LI|4450951159": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Application Engineer – AI & Verification Solutions",
+  "company": "Cadence",
+  "url": "https://il.linkedin.com/jobs/view/application-engineer-%E2%80%93-ai-verification-solutions-at-cadence-4450951159",
+  "tier": "C"
+ },
+ "LI|4441453834": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Production Test Engineer – High-Speed Mixed-Signal ICs",
+  "company": "Retym, Inc",
+  "url": "https://il.linkedin.com/jobs/view/production-test-engineer-%E2%80%93-high-speed-mixed-signal-ics-at-retym-inc-4441453834",
+  "tier": "C"
+ },
+ "LI|4438633036": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Signal Integrity/ Power Integrity Engineer",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/signal-integrity-power-integrity-engineer-at-altera-4438633036",
+  "tier": "C"
+ },
+ "LI|4463881541": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "RTL Design Engineer, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/rtl-design-engineer-google-cloud-at-google-4463881541",
+  "tier": "C"
+ },
+ "LI|4450161228": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Student Hardware Engineer",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/student-hardware-engineer-at-elbit-systems-israel-4450161228",
+  "tier": "B"
+ },
+ "LI|4455910626": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Chip Design Student",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/chip-design-student-chip-design-student-at-amazon-web-services-aws-4455910626",
+  "tier": "A"
+ },
+ "LI|4467923103": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Junior SI/PI and Packaging Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/junior-si-pi-and-packaging-engineer-at-amazon-web-services-aws-4467923103",
+  "tier": "J"
+ },
+ "LI|4439425160": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Junior Design Emulation/Validation Engineer m/f/d",
+  "company": "Texas Instruments",
+  "url": "https://il.linkedin.com/jobs/view/junior-design-emulation-validation-engineer-m-f-d-at-texas-instruments-europe-4439425160",
+  "tier": "J"
+ },
+ "LI|4432350572": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Junior Electrical Design Engineer",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/junior-electrical-design-engineer-at-elbit-systems-israel-4432350572",
+  "tier": "J"
+ },
+ "LI|4454262344": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Hardware/Silicon Engineering PhD Intern, 2027",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/hardware-silicon-engineering-phd-intern-2027-at-google-4454262344",
+  "tier": "P"
+ },
+ "LI|4432526254": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Post Silicon and System Validation Engineer Student",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/post-silicon-and-system-validation-engineer-student-at-altera-4432526254",
+  "tier": "A"
+ },
+ "LI|4441964722": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Student Signal and Power Integrity Engineer",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/student-signal-and-power-integrity-engineer-at-altera-4441964722",
+  "tier": "A"
+ },
+ "LI|4465209668": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Electrical Engineering Intern",
+  "company": "IAI",
+  "url": "https://il.linkedin.com/jobs/view/electrical-engineering-intern-at-iai-israel-aerospace-industries-4465209668",
+  "tier": "B"
+ },
+ "LI|4465039237": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "HW Validation Student, Nitro Team, Annapurna Labs",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/hw-validation-student-nitro-team-annapurna-labs-at-amazon-web-services-aws-4465039237",
+  "tier": "A"
+ },
+ "LI|4465840345": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Post Silicon dev student",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/post-silicon-dev-student-at-amazon-web-services-aws-4465840345",
+  "tier": "A"
+ },
+ "LI|4465729210": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Device Engineer Student",
+  "company": "Tower Semiconductor",
+  "url": "https://il.linkedin.com/jobs/view/device-engineer-student-at-tower-semiconductor-4465729210",
+  "tier": "A"
+ },
+ "LI|4445843208": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Motion Control Student",
+  "company": "KLA",
+  "url": "https://il.linkedin.com/jobs/view/motion-control-student-at-kla-4445843208",
+  "tier": "B"
+ },
+ "LI|4462930993": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Equipment Technician Student",
+  "company": "Tower Semiconductor",
+  "url": "https://il.linkedin.com/jobs/view/equipment-technician-student-at-tower-semiconductor-4462930993",
+  "tier": "B"
+ },
+ "LI|4463664522": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Junior Verification Engineer",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/junior-verification-engineer-at-altera-4463664522",
+  "tier": "J"
+ },
+ "LI|4465091730": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "SW Automation Student, Annapurna Labs",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/sw-automation-student-annapurna-labs-at-amazon-web-services-aws-4465091730",
+  "tier": "B"
+ },
+ "LI|4458653938": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Junior AI SoC Design Verification Engineer, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/junior-ai-soc-design-verification-engineer-google-cloud-at-google-4458653938",
+  "tier": "J"
+ },
+ "LI|4455913379": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Signal & Power Integrity Engineer, Nitro Team, Annapurna Labs",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/signal-power-integrity-engineer-nitro-team-annapurna-labs-at-amazon-web-services-aws-4455913379",
+  "tier": "C"
+ },
+ "LI|4467493415": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "SerDes & High-Speed PHY Validation Engineer",
+  "company": "Xsight Labs",
+  "url": "https://il.linkedin.com/jobs/view/serdes-high-speed-phy-validation-engineer-at-xsight-labs-4467493415",
+  "tier": "C"
+ },
+ "LI|4468677633": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Lab Technician Student, Annapurna Labs",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/lab-technician-student-annapurna-labs-at-amazon-web-services-aws-4468677633",
+  "tier": "B"
+ },
+ "LI|4455790871": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Embedded Software Student , Annapurna Labs",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/embedded-software-student-annapurna-labs-at-amazon-web-services-aws-4455790871",
+  "tier": "B"
+ },
+ "LI|4456416465": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Software Development Student , Machine Learning Israel (MLIL) — Integration Validation",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/software-development-student-machine-learning-israel-mlil-%E2%80%94-integration-validation-at-amazon-web-services-aws-4456416465",
+  "tier": "B"
+ },
+ "LI|4455799135": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Software Development Student, AWS Annapurna Labs",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/software-development-student-aws-annapurna-labs-at-amazon-web-services-aws-4455799135",
+  "tier": "B"
+ },
+ "LI|4451446046": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Junior SoC IP Design Engineer, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/junior-soc-ip-design-engineer-google-cloud-at-google-4451446046",
+  "tier": "J"
+ },
+ "LI|4460709021": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "CAD Engineer",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/cad-engineer-at-google-4460709021",
+  "tier": "C"
+ },
+ "LI|4454298295": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Part-Time Software Engineering PhD Intern, 2027",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/part-time-software-engineering-phd-intern-2027-at-google-4454298295",
+  "tier": "P"
+ },
+ "LI|4454287393": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Part-Time Research Scientist PhD Intern, 2027",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/part-time-research-scientist-phd-intern-2027-at-google-4454287393",
+  "tier": "P"
+ },
+ "LI|4411532700": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Optical Practical Engineer",
+  "company": "KLA",
+  "url": "https://il.linkedin.com/jobs/view/optical-practical-engineer-at-kla-4411532700",
+  "tier": "C"
+ },
+ "LI|4465521709": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Optical lab technician",
+  "company": "KLA",
+  "url": "https://il.linkedin.com/jobs/view/optical-lab-technician-at-kla-4465521709",
+  "tier": "C"
+ },
+ "LI|4448063276": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Optical Engineering R&D Student",
+  "company": "KLA",
+  "url": "https://il.linkedin.com/jobs/view/optical-engineering-r-d-student-at-kla-4448063276",
+  "tier": "A"
+ },
+ "LI|4462361467": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "AI Research Student",
+  "company": "Siemens EDA",
+  "url": "https://il.linkedin.com/jobs/view/ai-research-student-at-siemens-digital-industries-software-4462361467",
+  "tier": "B"
+ },
+ "LI|4462370366": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Student position - Engineer for Applications Team",
+  "company": "Siemens EDA",
+  "url": "https://il.linkedin.com/jobs/view/student-position-engineer-for-applications-team-at-siemens-digital-industries-software-4462370366",
+  "tier": "B"
+ },
+ "LI|4415514324": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "CAD Support - Student",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/cad-support-student-at-altera-4415514324",
+  "tier": "A"
+ },
+ "LI|4446937666": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Post-si LAB support",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/post-si-lab-support-at-altera-4446937666",
+  "tier": "C"
+ },
+ "LI|4375554938": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Control and Servo Student Engineer",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/control-and-servo-student-engineer-at-elbit-systems-israel-4375554938",
+  "tier": "B"
+ },
+ "LI|4433787436": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Control and Simulation Student",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/control-and-simulation-student-at-elbit-systems-israel-4433787436",
+  "tier": "B"
+ },
+ "LI|4459688043": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Quantum Compiler SW Developer - Physics Oriented",
+  "company": "Classiq",
+  "url": "https://il.linkedin.com/jobs/view/quantum-compiler-sw-developer-physics-oriented-at-classiq-4459688043",
+  "tier": "C"
+ },
+ "LI|4429725249": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Quantum Calibration & Benchmarking Engineer (Quantum Processor)",
+  "company": "Anyon Systems Inc.",
+  "url": "https://il.linkedin.com/jobs/view/quantum-calibration-benchmarking-engineer-quantum-processor-at-anyon-systems-inc-4429725249",
+  "tier": "C"
+ },
+ "LI|4468385996": {
+  "first_seen": "20.09.2026 18:26",
+  "title": "Quantum Theory and Simulation Scientist",
+  "company": "Qarakal Quantum",
+  "url": "https://il.linkedin.com/jobs/view/quantum-theory-and-simulation-scientist-at-qarakal-quantum-4468385996",
+  "tier": "C"
+ },
+ "GH:asteralabs|4701792005": {
+  "first_seen": "20.09.2026 18:54",
+  "title": "Physical Design Student",
+  "company": "Astera Labs",
+  "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4701792005",
+  "tier": "A"
+ },
+ "LI|4469819189": {
+  "first_seen": "20.09.2026 19:01",
+  "title": "Verification Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-amazon-web-services-aws-4469819189",
   "tier": "C"
  }
 }

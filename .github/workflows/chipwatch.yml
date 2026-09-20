@@ -2,12 +2,13 @@ name: ChipWatch — סריקת משרות שבבים
 
 on:
   schedule:
-    # כל 6 שעות (UTC). שעון ישראל = UTC+3, כלומר ~08:17, 14:17, 20:17, 02:17
-    - cron: '17 */6 * * *'
-  workflow_dispatch:      # הרצה ידנית מתוך GitHub
+    # כל 4 שעות: 00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC
+    # = 03:17, 07:17, 11:17, 15:17, 19:17, 23:17 שעון ישראל (IDT, UTC+3)
+    - cron: '17 */4 * * *'
+  workflow_dispatch:      # הרצה ידנית
   push:
     branches: [ main ]
-    paths-ignore:         # לא להריץ מחדש כשהבוט עצמו עושה קומיט
+    paths-ignore:         # הקומיט של הבוט עצמו לא מפעיל ריצה חדשה
       - 'data/**'
       - 'report.html'
       - 'LATEST.md'
@@ -16,7 +17,7 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     permissions:
-      contents: write      # נדרש כדי לשמור את ה-DB בחזרה ל-repo
+      contents: write      # נדרש כדי לשמור DB + דוח חזרה ל-repo
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,31 +27,68 @@ jobs:
         with:
           python-version: '3.11'
 
-      # קריטי: בהרצה חוזרת (Re-run) GitHub עושה checkout לקומיט הישן,
-      # ואז ה-DB שנשמר בריצה הקודמת לא נמצא — וכל המשרות נראות "חדשות".
-      # השלב הזה מושך תמיד את main העדכני לפני הסריקה.
+      # בהרצה חוזרת (Re-run) GitHub עושה checkout לקומיט ישן, ואז ה-DB שנשמר
+      # בריצה הקודמת חסר — וכל המשרות נראות "חדשות". תמיד מסתנכרנים קודם.
       - name: סנכרון עם main העדכני
         run: |
           git fetch origin main
           git checkout -B main origin/main
 
-      - name: הרצת הסריקה
+      - name: הרצת הסריקה (בלי לשלוח עדיין)
         env:
           CHIPWATCH_NTFY: ${{ secrets.NTFY_TOPIC }}
         run: |
           cd chipwatch 2>/dev/null || cd .
-          python3 chipwatch.py --verbose
+          echo "WORKDIR=$(pwd)" >> "$GITHUB_ENV"
+          python3 chipwatch.py --verbose --no-notify
 
-      - name: שמירת מצב (DB + דוח) חזרה ל-repo
+      # הדוח חייב להיות באוויר *לפני* שההתראה נשלחת, אחרת הקישור בהתראה
+      # פותח את הסריקה הקודמת — בדיוק מה שהמשתמש ביקש למנוע.
+      - name: פרסום הדוח חזרה ל-repo
         run: |
+          cd "$WORKDIR"
           git config user.name  "chipwatch-bot"
           git config user.email "chipwatch@users.noreply.github.com"
           git add -A
           if git diff --quiet --cached; then
-            echo "אין שינויים במצב — מדלגים על קומיט."
-            exit 0
+            echo "אין שינויים — מדלגים על קומיט."
+          else
+            git commit -m "chipwatch: סריקה $(date +'%d.%m.%Y %H:%M')"
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
-          git commit -m "chipwatch: סריקה $(date +'%d.%m.%Y %H:%M')"
-          # rebase לפני push — מונע את השגיאה non-fast-forward שנופלת בהרצה חוזרת
-          git pull --rebase origin main
-          git push origin HEAD:main
+
+      - name: המתנה שהדוח יהיה זמין בקישור
+        run: |
+          cd "$WORKDIR"
+          RUN_ID=$(python3 -c "import json;print(json.load(open('data/last_digest.json'))['run_id'])")
+          URL=$(python3 -c "import json;print(json.load(open('data/last_digest.json'))['click'])")
+          echo "run_id=$RUN_ID"
+          echo "url=$URL"
+          case "$URL" in
+            *htmlpreview*)
+              # htmlpreview קורא את raw.githubusercontent בזמן אמת בצד הלקוח,
+              # ו-raw מתעדכן מיד אחרי push — אין מה לחכות.
+              echo "מקור תצוגה מקדימה: מתעדכן מיידית, מדלגים על המתנה."
+              ;;
+            *)
+              # GitHub Pages בונה את האתר מחדש אחרי כל push (בד"כ 1-2 דקות).
+              # ממתינים עד שה-marker של הריצה הנוכחית מופיע, מקסימום 10 דקות.
+              for i in $(seq 1 40); do
+                if curl -sf --max-time 20 "$URL" | grep -q "chipwatch-run:$RUN_ID"; then
+                  echo "הדוח באוויר (ניסיון $i)."
+                  exit 0
+                fi
+                echo "  ממתין ל-Pages... ניסיון $i/40"
+                sleep 15
+              done
+              echo "::warning::הדוח עוד לא התעדכן ב-Pages אחרי 10 דקות — שולח בכל זאת."
+              ;;
+          esac
+
+      - name: שליחת ההתראה (הודעה אחת, תמיד)
+        env:
+          CHIPWATCH_NTFY: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          cd "$WORKDIR"
+          python3 chipwatch.py --notify-only
