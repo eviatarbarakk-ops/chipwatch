@@ -1,0 +1,38 @@
+{
+  "_comment": "ChipWatch — הגדרות. ההתראות כולן אופציונליות: מלא רק את הערוץ שאתה רוצה.",
+
+  "notify": {
+    "_howto": "ntfy: התקן אפליקציית ntfy באנדרואיד/iOS, הירשם ל-topic (בחר מחרוזת סודית אקראית), וכתוב אותה כאן. הקישור: https://ntfy.sh/<topic>",
+    "ntfy_topic": "chipwatch-israel-8f3a21",
+    "telegram_token": "",
+    "telegram_chat": "",
+    "discord_webhook": "",
+    "slack_webhook": "",
+    "email_to": "",
+    "email_from": "",
+    "smtp_host": "",
+    "smtp_port": 587,
+    "smtp_user": "",
+    "smtp_pass": ""
+  },
+
+  "queries": {
+    "workday": [
+      "student", "intern", "Israel", "Petah", "Haifa", "Kiryat", "Yokneam",
+      "Layout", "VLSI", "chip", "verification", "physical design"
+    ]
+  },
+
+  "apple_watchlist": [
+    "200640246-0881",
+    "200609528-0865",
+    "200551113-0865",
+    "200625015-0865"
+  ],
+
+  "_notes": [
+    "NVIDIA: ה-Workday שלהם חוסם API. הסורק משתמש ב-sitemap (100 המשרות החדשות ביותר) — כיסוי חלקי בלבד.",
+    "מומלץ להוסיף במקביל התראת לינקדאין: https://il.linkedin.com/jobs/nvidia-student-jobs",
+    "Cisco מסומנת אוטומטית כ'איסוף קורות חיים' כשהמודעה אומרת שהתפקיד אינו פתוח היום."
+  ]
+}
