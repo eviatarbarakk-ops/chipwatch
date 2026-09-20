@@ -1,6 +1,6 @@
-# ChipWatch — עדכון 20.09.2026 19:01
+# ChipWatch — עדכון 20.09.2026 19:25
 
-**דוח חי:** https://htmlpreview.github.io/?https://github.com/eviatarbarakk-ops/chipwatch/blob/main/report.html
+**דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
 נסרקו 862 משרות בישראל מ-22 מקורות · A=16 B=17 J=11 P=3 C=128
 
