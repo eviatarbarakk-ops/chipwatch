@@ -12,7 +12,7 @@
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/job/446718699721-intern-fy27-ai-driven-test-automation-engineer-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com",
   "tier": "B",
-  "miss_count": 6,
+  "miss_count": 8,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -50,7 +50,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893394337603-chip-design-verification-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 6,
+  "miss_count": 8,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -67,7 +67,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396343623-physical-design-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 6,
+  "miss_count": 8,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -91,7 +91,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893394637972-chip-design-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 6,
+  "miss_count": 8,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -234,7 +234,7 @@
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200627584-0865/backend-sw-engineer",
   "tier": "C",
-  "miss_count": 5,
+  "miss_count": 7,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:54"
  },
@@ -714,7 +714,9 @@
   "company": "AWS Annapurna",
   "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-amazon-web-services-aws-4455785796",
   "tier": "C",
-  "miss_count": 2
+  "miss_count": 4,
+  "closed_notified": true,
+  "closed_at": "20.09.2026 22:40"
  },
  "LI|4462081924": {
   "first_seen": "20.09.2026 18:26",

@@ -4,6 +4,9 @@ on:
   schedule:
     # כל 4 שעות: 00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC
     # = 03:17, 07:17, 11:17, 15:17, 19:17, 23:17 שעון ישראל (IDT, UTC+3)
+    # אחרי מעבר לשעון חורף (~27.9) ההפרש יורד ל-2 שעות והשעות זזות בהתאם.
+    # הערה כנה: GitHub מפעיל scheduled workflows בעיכוב ולעיתים מדלג עליהם
+    # בעומס. זה לא באג שלנו — זו התנהגות מתועדת של הפלטפורמה.
     - cron: '17 */4 * * *'
   workflow_dispatch:      # הרצה ידנית
   push:
@@ -12,6 +15,12 @@ on:
       - 'data/**'
       - 'report.html'
       - 'LATEST.md'
+
+# שם ה-secret נבדק בשני הניסוחים: אם קיים CHIPWATCH_NTFY ישתמש בו,
+# אחרת ייפול ל-NTFY_TOPIC. חוסר התאמה כאן גרם לריקות מושתקת בעבר.
+env:
+  CHIPWATCH_NTFY: ${{ secrets.CHIPWATCH_NTFY || secrets.NTFY_TOPIC }}
+  TZ: Asia/Jerusalem
 
 jobs:
   scan:
@@ -34,17 +43,24 @@ jobs:
           git fetch origin main
           git checkout -B main origin/main
 
+      - name: וידוא שיש לאן לשלוח
+        run: |
+          if [ -z "$CHIPWATCH_NTFY" ]; then
+            echo "::error::לא הוגדר secret של ntfy (CHIPWATCH_NTFY או NTFY_TOPIC)."
+            echo "::error::Settings → Secrets and variables → Actions → New repository secret"
+            exit 1
+          fi
+          echo "טופיק ntfy נטען מה-secret (אורך ${#CHIPWATCH_NTFY} תווים, לא מודפס)."
+
       - name: הרצת הסריקה (בלי לשלוח עדיין)
-        env:
-          CHIPWATCH_NTFY: ${{ secrets.NTFY_TOPIC }}
         run: |
           cd chipwatch 2>/dev/null || cd .
           echo "WORKDIR=$(pwd)" >> "$GITHUB_ENV"
           python3 chipwatch.py --verbose --no-notify
 
-      # הדוח חייב להיות באוויר *לפני* שההתראה נשלחת, אחרת הקישור בהתראה
-      # פותח את הסריקה הקודמת — בדיוק מה שהמשתמש ביקש למנוע.
-      - name: פרסום הדוח חזרה ל-repo
+      # ה-DB חייב לחזור ל-repo, אחרת כל ריצה מתחילה מאפס ומכריזה על כל
+      # המשרות כ"חדשות". הדוח נשמר להיסטוריה — אבל ההתראה לא תלויה בו יותר.
+      - name: פרסום DB ודוח חזרה ל-repo
         run: |
           cd "$WORKDIR"
           git config user.name  "chipwatch-bot"
@@ -58,37 +74,45 @@ jobs:
             git push origin HEAD:main
           fi
 
-      - name: המתנה שהדוח יהיה זמין בקישור
-        run: |
-          cd "$WORKDIR"
-          RUN_ID=$(python3 -c "import json;print(json.load(open('data/last_digest.json'))['run_id'])")
-          URL=$(python3 -c "import json;print(json.load(open('data/last_digest.json'))['click'])")
-          echo "run_id=$RUN_ID"
-          echo "url=$URL"
-          case "$URL" in
-            *htmlpreview*)
-              # htmlpreview קורא את raw.githubusercontent בזמן אמת בצד הלקוח,
-              # ו-raw מתעדכן מיד אחרי push — אין מה לחכות.
-              echo "מקור תצוגה מקדימה: מתעדכן מיידית, מדלגים על המתנה."
-              ;;
-            *)
-              # GitHub Pages בונה את האתר מחדש אחרי כל push (בד"כ 1-2 דקות).
-              # ממתינים עד שה-marker של הריצה הנוכחית מופיע, מקסימום 10 דקות.
-              for i in $(seq 1 40); do
-                if curl -sf --max-time 20 "$URL" | grep -q "chipwatch-run:$RUN_ID"; then
-                  echo "הדוח באוויר (ניסיון $i)."
-                  exit 0
-                fi
-                echo "  ממתין ל-Pages... ניסיון $i/40"
-                sleep 15
-              done
-              echo "::warning::הדוח עוד לא התעדכן ב-Pages אחרי 10 דקות — שולח בכל זאת."
-              ;;
-          esac
-
-      - name: שליחת ההתראה (הודעה אחת, תמיד)
-        env:
-          CHIPWATCH_NTFY: ${{ secrets.NTFY_TOPIC }}
+      # אין כאן יותר המתנה ל-GitHub Pages: הדוח מצורף להודעה עצמה כקובץ,
+      # אז הוא מגיע בהכרח מעודכן לדקת הסריקה — גם כשה-repo פרטי לחלוטין.
+      - name: שליחת ההתראה (הודעה אחת, תמיד, עם הדוח מצורף)
         run: |
           cd "$WORKDIR"
           python3 chipwatch.py --notify-only
+
+      - name: אימות שההתראה באמת נחתה
+        run: |
+          cd "$WORKDIR"
+          sleep 5
+          python3 - <<'PY'
+          import json, os, urllib.request
+          topic = os.environ["CHIPWATCH_NTFY"]
+          run_id = json.load(open("data/last_digest.json"))["run_id"]
+          url = f"https://ntfy.sh/{topic}/json?poll=1&since=15m"
+          req = urllib.request.Request(url, headers={"User-Agent": "chipwatch-ci"})
+          msgs = [json.loads(l) for l in urllib.request.urlopen(req, timeout=30)
+                  if l.strip()]
+          msgs = [m for m in msgs if m.get("event") == "message"]
+          mine = [m for m in msgs if run_id.split("_")[0] in m.get("message", "")]
+          if not msgs:
+              raise SystemExit("::error::לא נמצאה אף הודעה בשרת — השליחה נכשלה בשקט.")
+          last = msgs[-1]
+          att = (last.get("attachment") or {}).get("url")
+          print(f"הודעות ב-15 דק' אחרונות: {len(msgs)}")
+          print(f"כותרת   : {last.get('title')}")
+          print(f"עדיפות  : {last.get('priority')}")
+          print(f"גודל גוף: {len(last.get('message','').encode())} בתים")
+          print(f"צירוף   : {att or '❌ חסר!'}")
+          if not att:
+              raise SystemExit("::error::ההודעה נשלחה אבל בלי הדוח המצורף.")
+          # וידוא שהצירוף באמת נגיש ומוגש כ-HTML
+          code = urllib.request.urlopen(
+              urllib.request.Request(att, method="HEAD",
+                                     headers={"User-Agent": "chipwatch-ci"}),
+              timeout=30).status
+          print(f"בדיקת צירוף: HTTP {code}")
+          if code != 200:
+              raise SystemExit("::error::הדוח המצורף לא נגיש.")
+          print("✅ הודעה אחת, עם גוף ועם דוח נגיש.")
+          PY

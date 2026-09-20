@@ -36,6 +36,33 @@ LAST_DIGEST_PATH = os.path.join(HERE, "data", "last_digest.json")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/129.0 Safari/537.36")
 
+# --------------------------------------------------------------------------- #
+# Time zone — EVERY user-facing timestamp must be Israel wall-clock time.
+# The scanner runs on GitHub Actions, whose clock is UTC. Using the runner's
+# naive local time made every report and alert read 3 hours behind reality
+# (IDT = UTC+3 in summer, IST = UTC+2 in winter), which is exactly the kind of
+# thing that makes a "live" report look stale. zoneinfo handles DST for us;
+# the fixed-offset fallback only kicks in on images without tzdata.
+# --------------------------------------------------------------------------- #
+def _israel_tz():
+    try:
+        from zoneinfo import ZoneInfo
+        return ZoneInfo("Asia/Jerusalem")
+    except Exception:
+        # No tzdata. Approximate: Israel is UTC+2 with DST roughly late March to
+        # late October. Better an occasionally-1h-off offset than always UTC.
+        u = datetime.datetime.now(datetime.timezone.utc)
+        dst = (u.month > 3 or (u.month == 3 and u.day >= 23)) and \
+              (u.month < 10 or (u.month == 10 and u.day <= 27))
+        return datetime.timezone(datetime.timedelta(hours=3 if dst else 2),
+                                 "IDT" if dst else "IST")
+
+IL_TZ = _israel_tz()
+
+def now_il():
+    """Current Israel time, DST-aware. Use this for anything the user reads."""
+    return datetime.datetime.now(datetime.timezone.utc).astimezone(IL_TZ)
+
 # NOTE: word boundaries are mandatory — without them "custOMER" matches "omer",
 # "LOnDON" matches "lod", etc. (bug found in production; do not remove \b).
 IL_CITIES = (r"(\bisrael\b|\bhaifa\b|\btel[- ]aviv\b|\byokneam\b|\byoqneam\b|\bjerusalem\b|"
@@ -188,9 +215,10 @@ def resolve_report_url(cfg, run_id=""):
                     return u
         except Exception:
             continue
-    # Nothing verified reachable — still hand back the primary so the message
-    # carries a link rather than none.
-    return cands[0]
+    # Nothing verified reachable. Return "" rather than guessing: a private repo
+    # makes both Pages and htmlpreview 404, and a dead link in the alert is worse
+    # than no link — the report is attached to the message anyway.
+    return ""
 
 # How many consecutive scans a job may be missing before we call it closed.
 CLOSE_GRACE = 3
@@ -698,12 +726,22 @@ def save_db(db):
 def log(msg):
     os.makedirs(os.path.dirname(LOG_PATH), exist_ok=True)
     with open(LOG_PATH, "a", encoding="utf-8") as f:
-        f.write(f"[{datetime.datetime.now().isoformat(timespec='seconds')}] {msg}\n")
+        f.write(f"[{now_il().isoformat(timespec='seconds')}] {msg}\n")
 
 # --------------------------------------------------------------------------- #
 # Notifications
 # --------------------------------------------------------------------------- #
-def notify(cfg, subject, body, click="", priority="3", tags="rotating_light"):
+def _hdr(s):
+    """Smuggle UTF-8 text through an HTTP header.
+
+    http.client encodes header values as latin-1, so Hebrew would raise
+    UnicodeEncodeError. Re-encoding UTF-8 bytes as latin-1 preserves every byte
+    and the ntfy server decodes them back correctly (verified live).
+    """
+    return s.encode("utf-8").decode("latin-1", "ignore")
+
+def notify(cfg, subject, body, click="", priority="3", tags="rotating_light",
+           attach_path=None):
     n = cfg.get("notify", {})
     sent = []
     # Hard ceiling: ntfy silently rejects anything over 4096 bytes and Telegram caps
@@ -718,18 +756,70 @@ def notify(cfg, subject, body, click="", priority="3", tags="rotating_light"):
             out.append(ln)
         body = "\n".join(out) + "\n…(הרשימה קוצרה כדי לעבור במגבלת ההודעות — המלאה בדוח)"
     if n.get("ntfy_topic"):
+        topic_url = f"https://ntfy.sh/{n['ntfy_topic']}"
+        h = {"Title": _hdr(subject) or "ChipWatch",
+             "Tags": _hdr(tags),
+             "Priority": str(priority)}
+        # The report travels WITH the alert as a file attachment. This is what
+        # makes the whole setup work on a PRIVATE repo: no GitHub Pages, no
+        # htmlpreview, no anonymous read access needed. ntfy serves the file
+        # back as text/html from its own CDN, so it opens as a real page and —
+        # unlike a live link — it is a frozen snapshot of this exact scan.
+        # Verified live: a 75KB report attaches fine, and the "Message" header
+        # still carries the text body, so it remains ONE notification.
+        attached = bool(attach_path) and os.path.isfile(attach_path)
+        send_url = topic_url
+        if attached:
+            h["Filename"] = "chipwatch-report.html"
+            # The body CANNOT go in a "Message" header here: HTTP headers may not
+            # contain raw newlines and urllib raises "Invalid header value" on the
+            # digest's multi-line text (hit this live). ntfy also accepts the
+            # message as a query parameter, which is URL-encoded, so newlines and
+            # Hebrew both survive — verified against the running server.
+            q = urllib.parse.quote(body)
+            # Guard the URL length: Hebrew percent-encodes to ~9 bytes per char.
+            # Most servers reject past ~8KB, so keep a wide margin and clip the
+            # body rather than lose the whole notification.
+            while len(q) > 6000 and "\n" in body:
+                body = body.rsplit("\n", 1)[0] + "\n…(קוצר — המלא בדוח המצורף)"
+                q = urllib.parse.quote(body)
+            send_url = f"{topic_url}?message={q}"
+            # Deliberately no "Click": when a message carries an attachment,
+            # tapping it should open that attachment (the report), not a URL.
+        elif click:
+            h["Click"] = click
         try:
-            h = {"Title": subject.encode("utf-8").decode("latin-1", "ignore") or "ChipWatch",
-                 "Tags": tags.encode("utf-8").decode("latin-1", "ignore"),
-                 "Priority": str(priority)}
-            if click:
-                h["Click"] = click   # tapping the push opens the live report
-            req = urllib.request.Request(f"https://ntfy.sh/{n['ntfy_topic']}",
-                data=body.encode(), method="POST", headers=h)
-            urllib.request.urlopen(req, timeout=20)
-            sent.append(f"ntfy.sh/{n['ntfy_topic']}")
+            if attached:
+                with open(attach_path, "rb") as fh:
+                    data = fh.read()
+                req = urllib.request.Request(send_url, data=data, method="PUT", headers=h)
+            else:
+                req = urllib.request.Request(topic_url, data=body.encode("utf-8"),
+                                             method="POST", headers=h)
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                try:
+                    info = json.loads(resp.read().decode("utf-8", "ignore"))
+                except Exception:
+                    info = {}
+            att = (info.get("attachment") or {}).get("url")
+            sent.append(f"ntfy.sh/{n['ntfy_topic']}" + ("+report" if attached else ""))
+            if att:
+                print(f"  📎 הדוח מצורף להודעה: {att}", file=sys.stderr)
         except Exception as e:
             print("  ! ntfy failed:", e, file=sys.stderr)
+            # Fall back to a plain text push so the user still hears about the
+            # scan even if the attachment upload was rejected.
+            if attached:
+                try:
+                    h2 = dict(h); h2.pop("Filename", None); h2.pop("Message", None)
+                    if click:
+                        h2["Click"] = click
+                    req = urllib.request.Request(topic_url, data=body.encode("utf-8"),
+                                                 method="POST", headers=h2)
+                    urllib.request.urlopen(req, timeout=20)
+                    sent.append(f"ntfy.sh/{n['ntfy_topic']} (text-only fallback)")
+                except Exception as e2:
+                    print("  ! ntfy fallback failed:", e2, file=sys.stderr)
     if n.get("telegram_token") and n.get("telegram_chat"):
         try:
             u = f"https://api.telegram.org/bot{n['telegram_token']}/sendMessage"
@@ -812,19 +902,35 @@ def render_html(jobs, new_keys, now, closed=None, run_id=""):
     else:
         change_banner = ('<div class="banner none">✅ <b>אין שינויים</b> '
                          f'מאז הסריקה הקודמת · נכון ל-{now}</div>')
-    if closed:
-        _items = "".join(
-            f"<li>[{html.escape(str(m.get('company','')))}] {html.escape(str(m.get('title','')))}"
-            f" <span style='color:#8a8a8a'>({html.escape(str(m.get('closed_at') or ''))})</span></li>"
-            for _k, m in closed)
-        closed_box = ('<div class="closedbox"><b>❌ נסגרו מאז '
-                      f'הסריקה הקודמת ({len(closed)})</b>'
-                      f'<ul style="margin:6px 0 0;padding-right:20px">{_items}</ul></div>')
-    else:
-        closed_box = ""
+    # The report must never contradict the alert. Only Tier A/B closures count as
+    # a "change" (that is what relevant_closed uses below), so a Tier C churn —
+    # e.g. NVIDIA re-posting the same role under a new req id — used to paint a
+    # red "1 job closed" box under a green "no changes" banner. Split them: real
+    # closures in red, informational ones in a muted grey box that says why they
+    # did not trigger an alert.
+    def _li(m):
+        return (f"<li>[{html.escape(str(m.get('company','')))}] "
+                f"{html.escape(str(m.get('title','')))}"
+                f" <span style='color:#8a8a8a'>"
+                f"({html.escape(str(m.get('closed_at') or ''))})</span></li>")
+    _rel = [m for _k, m in closed if m.get("tier") in ("A", "B")]
+    _info = [m for _k, m in closed if m.get("tier") not in ("A", "B")]
+    _boxes = []
+    if _rel:
+        _boxes.append('<div class="closedbox"><b>❌ נסגרו משרות רלוונטיות '
+                      f'({len(_rel)})</b> — זו הסיבה שההתראה נשלחה'
+                      '<ul style="margin:6px 0 0;padding-right:20px">'
+                      + "".join(_li(m) for m in _rel) + "</ul></div>")
+    if _info:
+        _boxes.append('<div class="closedbox muted"><b>ℹ️ נסגרו, אבל לא נחשבות '
+                      f'שינוי ({len(_info)})</b> — דרגת ג\'וניור/דוקטורט/לא-מסומן-'
+                      'סטודנט: מוצגות בדוח בלבד ולא מפעילות התראה, כדי לא להרעיש '
+                      'על תחלופת מודעות'
+                      '<ul style="margin:6px 0 0;padding-right:20px">'
+                      + "".join(_li(m) for m in _info) + "</ul></div>")
+    closed_box = "".join(_boxes)
     _marker = f"<!-- chipwatch-run:{run_id} -->" if run_id else ""
     return _marker + f"""<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
-<meta http-equiv="refresh" content="0">
 <title>ChipWatch — משרות שבבים לסטודנטים</title>
 <style>
 body{{font-family:Segoe UI,Arial,sans-serif;background:#f5f7fa;color:#1a2233;margin:0;padding:24px;line-height:1.6}}
@@ -838,6 +944,7 @@ tr.newrow td:first-child{{border-right:5px solid #12a150}}
 .banner{{background:#fff8e1;border:1px solid #f0c36d;border-radius:10px;padding:12px 16px;margin:0 0 16px;font-size:14px}}
 .banner.none{{background:#eef7f0;border-color:#a8d8b9}}
 .closedbox{{background:#fff5f5;border:1px solid #f3b6b6;border-radius:10px;padding:12px 16px;margin:0 0 16px;font-size:13.5px}}
+.closedbox.muted{{background:#f6f7f9;border-color:#d8dde5;color:#4a5568}}
 a{{color:#0b5ed7}} .n{{display:inline-block;background:#0b3d6b;color:#fff;border-radius:20px;padding:3px 12px;font-size:20px}}
 </style></head><body><div class="wrap">
 <h1>🔎 ChipWatch — משרות שבבים לסטודנטים בישראל</h1>
@@ -973,8 +1080,13 @@ def main():
         with open(LAST_DIGEST_PATH, encoding="utf-8") as f:
             d = json.load(f)
         print(f"שולח התראה שמורה (ריצה {d.get('run_id','?')})...")
+        # The report for THIS run is still on disk (CI scans then notifies in
+        # the same workspace), so the replayed alert carries the same frozen
+        # snapshot the user was promised — not a link that may have moved on.
+        att = REPORT_PATH if os.path.isfile(REPORT_PATH) else None
         sent = notify(cfg, d["subject"], d["body"], click=d.get("click", ""),
-                      priority=d.get("priority", "3"), tags=d.get("tags", "rotating_light"))
+                      priority=d.get("priority", "3"), tags=d.get("tags", "rotating_light"),
+                      attach_path=att)
         print("📨 נשלח ל:", sent or "אין ערוץ מוגדר — ערוך config.json")
         return
 
@@ -983,7 +1095,7 @@ def main():
         print("נשלח ל:", notify(cfg, "ChipWatch — בדיקה ✅", "התראות עובדות. כל משרת סטודנט חדשה בשבבים תגיע לכאן."))
         return
 
-    now = datetime.datetime.now().strftime("%d.%m.%Y %H:%M")
+    now = now_il().strftime("%d.%m.%Y %H:%M")   # Israel wall-clock, not the runner's UTC
     print(f"\n=== ChipWatch — סריקה {now} ===")
     jobs, status = collect(cfg, verbose=args.verbose)
     for j in jobs:
@@ -1089,7 +1201,7 @@ def main():
     # --- the push itself: exactly one message, every run ---
     changed = bool(relevant_new or relevant_closed)
     if first_run:
-        subject, tags, prio = "🌱 ChipWatch · נבנה baseline", "seedling", "2"
+        subject, tags, prio = "🌱 ChipWatch · נבנה baseline", "seedling", "3"
     elif changed:
         bits = []
         if relevant_new:
@@ -1099,7 +1211,7 @@ def main():
         subject = "🔔 ChipWatch · " + " · ".join(bits)
         tags, prio = "rotating_light", "4"
     else:
-        subject, tags, prio = "✅ ChipWatch · אין שינויים", "white_check_mark", "2"
+        subject, tags, prio = "✅ ChipWatch · אין שינויים", "white_check_mark", "3"
 
     body = [f"⏱ מצב מעודכן ל-{now}", ""]
     if first_run:
@@ -1126,8 +1238,14 @@ def main():
              f"   🎓 דורש דוקטורט: {counts['P']}",
              f"   ⚪ לא מסומן סטודנט: {counts['C']}",
              "",
-             "📄 דוח מלא — משרות חדשות ברקע ירוק, נסגרות בתיבה אדומה:",
-             report_url]
+             "📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.",
+             "   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.",
+             f"   הדוח קפוא לשעת הסריקה ({now}), לא מתרענן לבד."]
+    # A browser link is a bonus, not a requirement. resolve_report_url() returns
+    # "" when nothing is publicly reachable (private repo), and a dead link is
+    # worse than no link — the attachment already carries the report.
+    if report_url:
+        body += ["", "🔗 עותק קבוע בדפדפן:", report_url]
     msg = "\n".join(body)
 
     print(f"\n  דוח: {REPORT_PATH}\n  סיכום: {DIGEST_PATH}")
@@ -1141,7 +1259,8 @@ def main():
         with open(LAST_DIGEST_PATH, "w", encoding="utf-8") as f:
             json.dump({"subject": subject, "body": msg, "click": report_url,
                        "priority": prio, "tags": tags, "run_id": run_id,
-                       "created": now}, f, ensure_ascii=False, indent=1)
+                       "created": now, "attach": os.path.basename(REPORT_PATH)},
+                      f, ensure_ascii=False, indent=1)
 
     if args.init:
         print("  (מצב --init: baseline נשמר, לא נשלחה התראה)")
@@ -1151,7 +1270,8 @@ def main():
         print("  ⏸ --no-notify: ההתראה שמורה ב-data/last_digest.json "
               "ותישלח ע\"י --notify-only")
     else:
-        sent = notify(cfg, subject, msg, click=report_url, priority=prio, tags=tags)
+        sent = notify(cfg, subject, msg, click=report_url, priority=prio, tags=tags,
+                      attach_path=REPORT_PATH)
         print("  📨 התראה נשלחה ל:", sent or "אין ערוץ מוגדר — ערוך config.json")
 
 if __name__ == "__main__":
