@@ -10,7 +10,7 @@
 ```
 chipwatch/
 ├── chipwatch.py      # הסורק + מנוע הדיפרנציאלי + התראות (stdlib בלבד, אין pip install)
-├── config.json       # הגדרות: ערוצי התראה, מילות חיפוש, רשימת מעקב ב-Apple
+├── config.json       # הגדרות: ערוצי התראה, מילות חיפוש, רשימת מעקב ב-Apple + בקרת כיסוי
 ├── report.html       # הדוח החי — מתרענן בכל ריצה (משרות חדשות מסומנות באדום)
 ├── LATEST.md         # סיכום הריצה האחרונה
 └── data/
@@ -116,7 +116,7 @@ crontab -e
 
 ## אילו מקורות נסרקים
 
-**22 מקורות · ~860 משרות בישראל לסריקה · ~5 דקות ריצה**
+**22+ מקורות · ~860 משרות בישראל לסריקה · ~5 דקות ריצה**
 
 ### מקורות ישירים — ה-ATS של המעסיק (כולל היקף משרה)
 | חברה | מערכת | אמינות |
@@ -176,9 +176,30 @@ crontab -e
 - `ERGO NEXT Insurance — Graduate Backend Software Engineer` תפס את `backend` (שהתכוון ל-PD backend). הוחלף לצורות מפורשות.
 
 ## הוספת חברה חדשה
+
 ב-`chipwatch.py`, הוסף פונקציית `src_*` שמחזירה רשימת dict-ים עם השדות:
 `key, company, title, location, url, posted, hours, source`
 והוסף אותה למילון `tasks` ב-`collect()`.
+
+### הרחבה בלי לגעת בקוד (מומלץ קודם)
+ב-`config.json` תחת `coverage` אפשר להרחיב כיסוי ישירות:
+
+- `extra_greenhouse_boards`, `extra_ashby_boards`, `extra_workable_boards`, `extra_lever_boards`
+- `extra_career_sitemaps` (לחברות בלי API פתוח אבל עם sitemap יציב)
+- `linkedin.extra_keywords`, `linkedin.extra_companies`, `linkedin.backfill_queries`
+
+כך אפשר להגדיל כיסוי במהירות בלי שינוי לוגיקה.
+
+## בקרת כיסוי אוטומטית (Tier-1 + בריאות מקורות)
+
+בכל ריצה ChipWatch מחשב ומציג:
+
+- **יעד מקורות ישירים פעילים** (`min_active_direct_sources`)
+- **חברות חובה Tier-1 שלא הופיעו** (`tier1_companies`)
+- **מקורות קריטיים חלשים/ריקים ברצף** (`critical_sources` + ספי streak)
+
+התוצאות נכנסות ל-`report.html`, ל-`LATEST.md`, וגם לגוף ההתראה.
+אם יש אזהרת כיסוי, הכותרת תישלח כ-`⚠️ ChipWatch · אזהרת כיסוי` בעדיפות גבוהה.
 
 ## עדכון 20.09 — שלושה באגים שתוקנו
 

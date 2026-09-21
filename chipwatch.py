@@ -28,6 +28,7 @@ LOG_PATH     = os.path.join(HERE, "data", "history.log")
 REPORT_PATH  = os.path.join(HERE, "report.html")
 DIGEST_PATH  = os.path.join(HERE, "LATEST.md")
 CONFIG_PATH  = os.path.join(HERE, "config.json")
+SOURCE_HEALTH_PATH = os.path.join(HERE, "data", "source_health.json")
 # The pending push, written by the scan and sent by --notify-only once GitHub
 # Pages is confirmed to be serving THIS report. Without the hand-off the link in
 # the alert would open the previous scan's page for a minute or two.
@@ -105,6 +106,9 @@ NOISE_RE = re.compile(r"(equity|compensation|payroll|accounting|finance|legal|at
                       r"human resources|\bhr\b|recruit|logistics|supply chain|" \
                       r"רכש|תעשייה וניהול|שיווק|מכירות|משפטים|ראיית חשבון|" \
                       r"הנדסת מתכת|metal engineering|nutrition|nursing|clinical)", re.I)
+SW_GENERAL_RE = re.compile(r"\b(software|backend|front[- ]?end|full[- ]?stack|web|mobile|ios|android|" \
+                           r"devops|site reliability|sre|it\b|helpdesk|qa automation|data engineer|" \
+                           r"machine learning|ai engineer|product manager)\b", re.I)
 # LinkedIn spells company names differently than the companies' own ATS
 # ("Marvell Technology" vs "Marvell"). Without canonicalisation the same job
 # arrives twice and the user gets two alerts for one opening.
@@ -187,6 +191,26 @@ def short_loc(loc):
         return ""
     first = loc.split(",")[0].strip()
     return first or loc
+
+def normalize_location(loc):
+    loc = re.sub(r"\s+", " ", (loc or "").strip())
+    if not loc:
+        return ""
+    repl = {
+        "Tel Aviv-Yafo": "Tel Aviv",
+        "Tel Aviv District": "Tel Aviv",
+        "Israel": "ישראל",
+    }
+    for src, dst in repl.items():
+        loc = loc.replace(src, dst)
+    parts, seen = [], set()
+    for p in [x.strip() for x in loc.split(",") if x.strip()]:
+        k = p.lower()
+        if k in seen:
+            continue
+        seen.add(k)
+        parts.append(p)
+    return ", ".join(parts)
 
 # --------------------------------------------------------------------------- #
 # Where the live report can actually be opened.
@@ -438,6 +462,26 @@ def src_smartrecruiters(name, company):
             break
     return jobs
 
+def src_career_sitemap(name, company, sitemap_url, must_contain=None):
+    """Fallback parser for career sitemaps of companies without open ATS APIs."""
+    xml = http_get(sitemap_url, timeout=60)
+    jobs = []
+    must = [str(x).lower() for x in (must_contain or []) if str(x).strip()]
+    for loc in re.findall(r"<loc>(.*?)</loc>", xml):
+        low = loc.lower()
+        if must and not any(m in low for m in must):
+            continue
+        if not re.search(IL_CITIES, loc, re.I):
+            continue
+        slug = loc.rstrip("/").split("/")[-1]
+        jobs.append({
+            "id": slug, "key": f"SITEMAP:{company}|{slug}",
+            "company": company, "title": clean_slug_title(slug),
+            "location": "ישראל", "url": loc, "posted": "", "hours": "",
+            "source": name,
+        })
+    return jobs
+
 def src_cisco_sitemap():
     """Cisco (Phenom) — also detects 'pipeline'/CV-collection postings."""
     jobs = []
@@ -520,8 +564,10 @@ LI_KEYWORDS = [
     "vlsi", "chip design", "physical design", "design verification", "analog design",
     "rtl design", "dft", "asic design", "soc design", "semiconductor", "silicon design",
     "ic layout", "emulation", "post silicon", "serdes", "mixed signal", "ic design",
-    "hardware student", "student engineer", "intern hardware", "verification student",
-    "signal integrity", "סטודנט חומרה", "משרת סטודנט",
+    "hardware student", "student engineer", "intern hardware", "verification student", "hw student",
+    "signal integrity", "power integrity", "board design", "embedded hardware intern",
+    "physical design student", "rtl student", "dft student", "verification intern",
+    "סטודנט חומרה", "משרת סטודנט", "סטודנט הנדסת חשמל", "סטודנט אלקטרוניקה",
 ]
 LI_COMPANIES = [
     "NVIDIA", "Intel", "Apple", "Qualcomm", "Marvell", "Broadcom", "Amazon Annapurna",
@@ -532,6 +578,24 @@ LI_COMPANIES = [
     "MediaTek", "Micron", "Sandisk", "Sequans", "Altair Semiconductor", "SolarEdge",
     "Quantum Machines", "proteanTecs", "Xsight", "IAI",
 ]
+LI_BACKFILL_QUERIES = [
+    "silicon student israel", "vlsi student israel", "asic intern israel",
+    "soc verification intern israel", "physical design intern israel",
+    "rfic intern israel", "hardware validation student israel",
+]
+
+def _uniq_keep_order(items):
+    out, seen = [], set()
+    for x in items:
+        s = re.sub(r"\s+", " ", str(x or "").strip())
+        if not s:
+            continue
+        k = s.lower()
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append(s)
+    return out
 
 def _li_fetch(url, tries=3):
     for a in range(tries):
@@ -577,7 +641,13 @@ def _li_query(params):
     st, page = _li_fetch(LI_BASE + "?" + urllib.parse.urlencode(p))
     return _li_parse(page) if st == 200 else []
 
-def src_linkedin():
+def src_linkedin(cfg=None):
+    cov = (cfg or {}).get("coverage", {})
+    li_cfg = cov.get("linkedin", {})
+    keywords = _uniq_keep_order(LI_KEYWORDS + li_cfg.get("extra_keywords", []))
+    companies = _uniq_keep_order(LI_COMPANIES + li_cfg.get("extra_companies", []))
+    backfill_queries = _uniq_keep_order(LI_BACKFILL_QUERIES + li_cfg.get("backfill_queries", []))
+    starts = [int(s) for s in li_cfg.get("starts", [0, 10])]
     seen, out = {}, []
     def absorb(items):
         for j in items:
@@ -590,14 +660,14 @@ def src_linkedin():
                 "location": j["location"], "url": j["url"], "posted": j["posted"],
                 "hours": "", "source": "LinkedIn (מאגד)",
             })
-    for kw in LI_KEYWORDS:
-        for start in (0, 10):
+    for kw in keywords:
+        for start in starts:
             got = _li_query({"keywords": kw, "start": start})
             absorb(got)
             if not got:
                 break
             time.sleep(LI_DELAY)
-    for co in LI_COMPANIES:
+    for co in companies:
         for term in ("student", "intern"):
             got = _li_query({"keywords": f"{co} {term}", "start": 0})
             # keep only cards that really belong to the company we asked for
@@ -606,6 +676,10 @@ def src_linkedin():
                    if token in (g["company"] or "").lower() or token in g["title"].lower()]
             absorb(got)
             time.sleep(LI_DELAY)
+    for q in backfill_queries:
+        got = _li_query({"keywords": q, "start": 0})
+        absorb(got)
+        time.sleep(LI_DELAY)
     return out
 
 # --------------------------------------------------------------------------- #
@@ -678,7 +752,9 @@ def classify(job):
     job["phd_only"]   = bool(PHD_RE.search(t))
     job["noise"]      = bool(NOISE_RE.search(t))
     co = job.get("company", "?")
-    job["ee_adjacent"] = bool(EE_RE.search(t)) or co in CHIP_CORE_COMPANIES
+    job["core_chip_company"] = co in CHIP_CORE_COMPANIES
+    job["is_sw_general"] = bool(SW_GENERAL_RE.search(t)) and not bool(CHIP_RE.search(t) or EE_RE.search(t))
+    job["ee_adjacent"] = bool(EE_RE.search(t)) or (job["core_chip_company"] and not job["is_sw_general"])
 
     if job["phd_only"]:
         # Requires a doctorate — out of scope for a 3rd-year BSc student.
@@ -717,6 +793,64 @@ def load_db():
         with open(DB_PATH, encoding="utf-8") as f:
             return json.load(f)
     return {}
+
+def load_source_health():
+    if os.path.exists(SOURCE_HEALTH_PATH):
+        with open(SOURCE_HEALTH_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+def save_source_health(health):
+    os.makedirs(os.path.dirname(SOURCE_HEALTH_PATH), exist_ok=True)
+    with open(SOURCE_HEALTH_PATH, "w", encoding="utf-8") as f:
+        json.dump(health, f, ensure_ascii=False, indent=1)
+
+def coverage_audit(jobs, status, cfg, health_prev):
+    cov = cfg.get("coverage", {})
+    tier1 = [canon_company(x) for x in cov.get("tier1_companies", [])]
+    min_direct = int(cov.get("min_active_direct_sources", 0) or 0)
+    weak_threshold = int(cov.get("weak_source_threshold", 1) or 1)
+    zero_streak_limit = int(cov.get("critical_zero_streak_limit", 2) or 2)
+    weak_streak_limit = int(cov.get("critical_weak_streak_limit", 3) or 3)
+    critical_sources = set(cov.get("critical_sources", []))
+
+    direct_status = {k: v for k, v in status.items() if "LinkedIn (מאגד" not in k}
+    active_direct = sum(1 for v in direct_status.values() if v > 0)
+    active_ok = (active_direct >= min_direct) if min_direct else True
+
+    present_companies = {canon_company(j.get("company")) for j in jobs if j.get("tier") != "D"}
+    missing_tier1 = sorted([c for c in tier1 if c not in present_companies])
+
+    health = {}
+    weak_or_zero_critical = []
+    for src, cnt in sorted(direct_status.items()):
+        prev = health_prev.get(src, {})
+        zero_streak = (prev.get("zero_streak", 0) + 1) if cnt == 0 else 0
+        weak_streak = (prev.get("weak_streak", 0) + 1) if cnt <= weak_threshold else 0
+        health[src] = {"last_count": cnt, "zero_streak": zero_streak, "weak_streak": weak_streak}
+        if src in critical_sources and (zero_streak >= zero_streak_limit or weak_streak >= weak_streak_limit):
+            weak_or_zero_critical.append((src, cnt, zero_streak, weak_streak))
+
+    alerts = []
+    if not active_ok and min_direct:
+        alerts.append(f"⚠️ כיסוי ישיר חלש: {active_direct}/{len(direct_status)} מקורות ישירים פעילים "
+                      f"(יעד מינימום: {min_direct})")
+    if missing_tier1:
+        alerts.append("⚠️ חברות Tier-1 שלא הופיעו בריצה: " + ", ".join(missing_tier1))
+    if weak_or_zero_critical:
+        alerts.append("⚠️ מקורות קריטיים חלשים/ריקים ברצף: " +
+                      "; ".join(f"{s} (count={c}, zero_streak={z}, weak_streak={w})"
+                                for s, c, z, w in weak_or_zero_critical))
+    return {
+        "active_direct": active_direct,
+        "total_direct": len(direct_status),
+        "min_direct": min_direct,
+        "active_ok": active_ok,
+        "missing_tier1": missing_tier1,
+        "critical_issues": weak_or_zero_critical,
+        "alerts": alerts,
+        "health": health,
+    }
 
 def save_db(db):
     os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
@@ -862,8 +996,9 @@ TIER_COLORS = {"A": "#d9f5e3", "B": "#fff3cf", "J": "#ffe8d6", "P": "#f0e6f6",
 # borderline tiers, then everything else.
 TIER_ORDER = {"A": 0, "B": 1, "J": 2, "P": 3, "C": 4, "D": 5}
 
-def render_html(jobs, new_keys, now, closed=None, run_id=""):
+def render_html(jobs, new_keys, now, closed=None, run_id="", coverage=None):
     closed = closed or []
+    coverage = coverage or {}
     rows = []
     for j in sorted(jobs, key=lambda x: (TIER_ORDER.get(x["tier"], 9), x["company"], x["title"])):
         if j["tier"] == "D":
@@ -929,6 +1064,19 @@ def render_html(jobs, new_keys, now, closed=None, run_id=""):
                       '<ul style="margin:6px 0 0;padding-right:20px">'
                       + "".join(_li(m) for m in _info) + "</ul></div>")
     closed_box = "".join(_boxes)
+    cov_box = ""
+    if coverage:
+        miss = coverage.get("missing_tier1") or []
+        crit = coverage.get("critical_issues") or []
+        lines = [f"🎯 כיסוי ישיר פעיל: {coverage.get('active_direct', 0)}/{coverage.get('total_direct', 0)}"]
+        if coverage.get("min_direct"):
+            lines[0] += f" (יעד מינימום: {coverage.get('min_direct')})"
+        lines.append("🏢 Tier-1 שלא הופיעו: " + (", ".join(miss) if miss else "אין"))
+        if crit:
+            lines.append("🚨 מקורות קריטיים חלשים/ריקים ברצף: " +
+                         "; ".join(f"{s} (count={c})" for s, c, _z, _w in crit))
+        cov_box = ('<div class="banner" style="background:#edf5ff;border-color:#9ec5ff"><b>בקרת כיסוי</b><br>'
+                   + "<br>".join(html.escape(x) for x in lines) + "</div>")
     _marker = f"<!-- chipwatch-run:{run_id} -->" if run_id else ""
     return _marker + f"""<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
 <title>ChipWatch — משרות שבבים לסטודנטים</title>
@@ -950,6 +1098,7 @@ a{{color:#0b5ed7}} .n{{display:inline-block;background:#0b3d6b;color:#fff;border
 <h1>🔎 ChipWatch — משרות שבבים לסטודנטים בישראל</h1>
 <div class="sub">עדכון אחרון: <b>{now}</b> • <span class="n">{total_new} משרות חדשות</span> • מתוך {len([j for j in jobs if j['tier']!='D'])} משרות רלוונטיות</div>
 {change_banner}
+{cov_box}
 {closed_box}
 <table><tr><th>חברה</th><th>תפקיד</th><th>מיקום</th><th>התאמה</th><th>עדכניות/מקור</th><th>קישור</th></tr>
 {''.join(rows) or '<tr><td colspan="6">אין משרות רלוונטיות כרגע.</td></tr>'}
@@ -969,6 +1118,12 @@ Lever (Mobileye) · SmartRecruiters (Sandisk/WD) · Cisco Phenom · Greenhouse (
 # Main
 # --------------------------------------------------------------------------- #
 def collect(cfg, verbose=False):
+    cov = cfg.get("coverage", {})
+    gh_boards = _uniq_keep_order(GREENHOUSE_BOARDS + cov.get("extra_greenhouse_boards", []))
+    ashby_boards = _uniq_keep_order(ASHBY_BOARDS + cov.get("extra_ashby_boards", []))
+    workable_boards = _uniq_keep_order(WORKABLE_BOARDS + cov.get("extra_workable_boards", []))
+    lever_boards = _uniq_keep_order(LEVER_BOARDS + cov.get("extra_lever_boards", []))
+    extra_sitemaps = cov.get("extra_career_sitemaps", [])
     tasks = {
         "Marvell (Workday)": lambda: src_workday(
             "marvell", "Marvell", "marvell.wd1.myworkdayjobs.com", "marvell", "MarvellCareers",
@@ -993,14 +1148,30 @@ def collect(cfg, verbose=False):
         # The single biggest win: reaches ~115 Israeli employers that expose no
         # API at all (AWS Annapurna, Astera Labs, Altera, Google silicon, TI,
         # Infineon, Elbit, IAI, Tower, CEVA, Xsight, proteanTecs, ...).
-        "LinkedIn (מאגד — כל החברות)": src_linkedin,
+        "LinkedIn (מאגד — כל החברות)": lambda: src_linkedin(cfg),
     }
-    for slug in GREENHOUSE_BOARDS:
+    for slug in gh_boards:
         tasks[f"Greenhouse ({slug})"] = (lambda s=slug: src_greenhouse(s))
-    for slug in ASHBY_BOARDS:
+    for slug in ashby_boards:
         tasks[f"Ashby ({slug})"] = (lambda s=slug: src_ashby(s))
-    for slug in WORKABLE_BOARDS:
+    for slug in workable_boards:
         tasks[f"Workable ({slug})"] = (lambda s=slug: src_workable(s))
+    for slug in lever_boards:
+        if slug == "mobileye":
+            continue
+        tasks[f"Lever ({slug})"] = (lambda s=slug: src_lever(s, s))
+    for spec in extra_sitemaps:
+        if not isinstance(spec, dict):
+            continue
+        name = str(spec.get("name") or "").strip()
+        company = canon_company(str(spec.get("company") or name))
+        sitemap_url = str(spec.get("sitemap_url") or "").strip()
+        must_contain = spec.get("must_contain", [])
+        if not (name and company and sitemap_url):
+            continue
+        tasks[f"{name} (Sitemap)"] = (
+            lambda n=name, c=company, u=sitemap_url, m=must_contain: src_career_sitemap(n, c, u, m)
+        )
 
     jobs, status = [], {}
     with ThreadPoolExecutor(max_workers=8) as ex:
@@ -1019,6 +1190,7 @@ def collect(cfg, verbose=False):
     for j in jobs:
         j["company"] = canon_company(j.get("company"))
         j["title"] = clean_title(j.get("title"))
+        j["location"] = normalize_location(j.get("location"))
     # dedupe: first by key, then by (company, normalized title) to collapse
     # multi-city variants of the same requisition (e.g. "X - Haifa" / "X - Tel Aviv")
     # and the same job seen via both the employer's ATS and LinkedIn.
@@ -1053,6 +1225,19 @@ def main():
 
     with open(CONFIG_PATH, encoding="utf-8") as f:
         cfg = json.load(f)
+    cfg.setdefault("coverage", {})
+    cfg["coverage"].setdefault("tier1_companies", [])
+    cfg["coverage"].setdefault("min_active_direct_sources", 0)
+    cfg["coverage"].setdefault("weak_source_threshold", 1)
+    cfg["coverage"].setdefault("critical_zero_streak_limit", 2)
+    cfg["coverage"].setdefault("critical_weak_streak_limit", 3)
+    cfg["coverage"].setdefault("critical_sources", [])
+    cfg["coverage"].setdefault("extra_greenhouse_boards", [])
+    cfg["coverage"].setdefault("extra_ashby_boards", [])
+    cfg["coverage"].setdefault("extra_workable_boards", [])
+    cfg["coverage"].setdefault("extra_lever_boards", [])
+    cfg["coverage"].setdefault("extra_career_sitemaps", [])
+    cfg["coverage"].setdefault("linkedin", {})
 
     # Environment overrides — lets CI pass secrets without editing config.json
     env = {
@@ -1107,6 +1292,15 @@ def main():
     print(f"    🟠 J ג'וניור שבבים (משרה מלאה)    : {_c['J']}   ← בדוח בלבד")
     print(f"    🎓 P דורש דוקטורט                 : {_c['P']}   ← בדוח בלבד")
     print(f"    ⚪ C לא מסומן סטודנט              : {_c['C']}   ← בדוח בלבד")
+    health_prev = load_source_health()
+    cov_audit = coverage_audit(jobs, status, cfg, health_prev)
+    print(f"  🎯 כיסוי ישיר פעיל: {cov_audit['active_direct']}/{cov_audit['total_direct']}"
+          + (f" (יעד: {cov_audit['min_direct']})" if cov_audit["min_direct"] else ""))
+    if cov_audit["missing_tier1"]:
+        print("  ⚠️ חסרות Tier-1 בריצה: " + ", ".join(cov_audit["missing_tier1"]))
+    if cov_audit["critical_issues"]:
+        print("  ⚠️ מקורות קריטיים חלשים/ריקים ברצף: " +
+              "; ".join(s for s, _c, _z, _w in cov_audit["critical_issues"]))
 
     # pipeline detection (only for Cisco — expensive, cached)
     for j in jobs:
@@ -1161,7 +1355,7 @@ def main():
     new_keys = set() if first_run else {j["key"] for j in new}
     run_id = now.replace(" ", "_").replace(":", "").replace(".", "-")
     with open(REPORT_PATH, "w", encoding="utf-8") as f:
-        f.write(render_html(jobs, new_keys, now, closed=closed, run_id=run_id))
+        f.write(render_html(jobs, new_keys, now, closed=closed, run_id=run_id, coverage=cov_audit))
 
     report_url = resolve_report_url(cfg)
 
@@ -1175,6 +1369,17 @@ def main():
     lines.append(f"נסרקו {len(jobs)} משרות בישראל מ-{len(status)} מקורות · "
                  f"A={counts['A']} B={counts['B']} J={counts['J']} "
                  f"P={counts['P']} C={counts['C']}\n")
+    lines.append("## 🎯 בקרת כיסוי\n")
+    lines.append(f"- מקורות ישירים פעילים: {cov_audit['active_direct']}/{cov_audit['total_direct']}"
+                 + (f" (יעד {cov_audit['min_direct']})" if cov_audit["min_direct"] else ""))
+    lines.append("- Tier-1 שלא הופיעו: " + (", ".join(cov_audit["missing_tier1"]) if cov_audit["missing_tier1"] else "אין"))
+    if cov_audit["critical_issues"]:
+        lines.append("- מקורות קריטיים חלשים/ריקים ברצף: " +
+                     "; ".join(f"{s} (count={c}, zero={z}, weak={w})"
+                               for s, c, z, w in cov_audit["critical_issues"]))
+    else:
+        lines.append("- מקורות קריטיים חלשים/ריקים ברצף: אין")
+    lines.append("")
     if relevant_new:
         lines.append(f"## 🆕 {len(relevant_new)} משרות סטודנט חדשות\n")
         for j in sorted(relevant_new,
@@ -1200,6 +1405,7 @@ def main():
 
     # --- the push itself: exactly one message, every run ---
     changed = bool(relevant_new or relevant_closed)
+    cov_alert = bool(cov_audit["alerts"])
     if first_run:
         subject, tags, prio = "🌱 ChipWatch · נבנה baseline", "seedling", "3"
     elif changed:
@@ -1210,6 +1416,8 @@ def main():
             bits.append(he_count(len(relevant_closed), "נסגרה", "נסגרו"))
         subject = "🔔 ChipWatch · " + " · ".join(bits)
         tags, prio = "rotating_light", "4"
+    elif cov_alert:
+        subject, tags, prio = "⚠️ ChipWatch · אזהרת כיסוי", "warning", "4"
     else:
         subject, tags, prio = "✅ ChipWatch · אין שינויים", "white_check_mark", "3"
 
@@ -1238,9 +1446,16 @@ def main():
              f"   🎓 דורש דוקטורט: {counts['P']}",
              f"   ⚪ לא מסומן סטודנט: {counts['C']}",
              "",
+             "🎯 בקרת כיסוי:",
+             f"   מקורות ישירים פעילים: {cov_audit['active_direct']}/{cov_audit['total_direct']}"
+             + (f" (יעד {cov_audit['min_direct']})" if cov_audit["min_direct"] else ""),
+             "   Tier-1 שלא הופיעו: " + (", ".join(cov_audit["missing_tier1"]) if cov_audit["missing_tier1"] else "אין"),
+             "",
              "📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.",
              "   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.",
              f"   הדוח קפוא לשעת הסריקה ({now}), לא מתרענן לבד."]
+    if cov_audit["alerts"]:
+        body += ["", "🚨 אזהרות כיסוי:", *[f"   - {x}" for x in cov_audit["alerts"]]]
     # A browser link is a bonus, not a requirement. resolve_report_url() returns
     # "" when nothing is publicly reachable (private repo), and a dead link is
     # worse than no link — the attachment already carries the report.
@@ -1254,6 +1469,7 @@ def main():
 
     if not args.dry_run:
         save_db(db)
+        save_source_health(cov_audit["health"])
         log(f"scan: {len(jobs)} jobs, {len(new)} new, {len(closed)} closed")
         os.makedirs(os.path.dirname(LAST_DIGEST_PATH), exist_ok=True)
         with open(LAST_DIGEST_PATH, "w", encoding="utf-8") as f:
