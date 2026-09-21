@@ -1,4 +1,4 @@
-# ChipWatch — עדכון 21.09.2026 15:30
+# ChipWatch — עדכון 21.09.2026 18:08
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
@@ -10,14 +10,8 @@
 - Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Elbit Systems] Electro-Optics Operational Research Student** — Haifa District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/electro-optics-operational-research-student-at-elbit-systems-israel-4419601253
-
-## ❌ נסגרו (1)
-
-- [Google] Junior SoC IP Design Engineer, Google Cloud
 
 ---
 ### מצב מקורות
@@ -35,7 +29,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 480 משרות
+- LinkedIn (מאגד — כל החברות): 485 משרות
 - Marvell (Workday): 4 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 161 משרות

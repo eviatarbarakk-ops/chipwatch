@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · משרה חדשה אחת",
- "body": "⏱ מצב מעודכן ל-21.09.2026 15:30\n\n⚡ יש שינוי במשרות:\n\n🆕 [Elbit Systems] Electro-Optics Operational Research Student\n     Haifa District · מתאים ישירות\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 17\n   📘 סטודנט / חומרה-EE: 15\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 141\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 12/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (21.09.2026 15:30), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "⚠️ ChipWatch · אזהרת כיסוי",
+ "body": "⏱ מצב מעודכן ל-21.09.2026 18:08\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 17\n   📘 סטודנט / חומרה-EE: 15\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 141\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 12/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (21.09.2026 18:08), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
- "tags": "rotating_light",
- "run_id": "21-09-2026_1530",
- "created": "21.09.2026 15:30",
+ "tags": "warning",
+ "run_id": "21-09-2026_1808",
+ "created": "21.09.2026 18:08",
  "attach": "report.html"
 }
