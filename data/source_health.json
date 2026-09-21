@@ -1,0 +1,107 @@
+{
+ "Apple (חדשות בישראל)": {
+  "last_count": 15,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "Apple (מעקב משרות ידועות)": {
+  "last_count": 4,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "Ashby (axelera)": {
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
+ },
+ "Ashby (cerebras)": {
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
+ },
+ "Ashby (etched)": {
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
+ },
+ "Ashby (sela)": {
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
+ },
+ "Ashby (sierra)": {
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
+ },
+ "Cisco (Phenom)": {
+  "last_count": 2,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "Greenhouse (asteralabs)": {
+  "last_count": 29,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "Greenhouse (flex)": {
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
+ },
+ "Greenhouse (lattice)": {
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
+ },
+ "Greenhouse (tenstorrent)": {
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
+ },
+ "Intel (Workday)": {
+  "last_count": 23,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "Marvell (Workday)": {
+  "last_count": 4,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "Micron (Eightfold)": {
+  "last_count": 4,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "Mobileye (Lever)": {
+  "last_count": 161,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "NVIDIA (Workday sitemap — חלקי)": {
+  "last_count": 6,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "NVIDIA (jobs.nvidia.com)": {
+  "last_count": 424,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "Qualcomm (Eightfold)": {
+  "last_count": 37,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "Sandisk (SmartRecruiters)": {
+  "last_count": 7,
+  "zero_streak": 0,
+  "weak_streak": 0
+ },
+ "Western Digital (SmartRecruiters)": {
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
+ }
+}

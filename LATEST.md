@@ -1,16 +1,23 @@
-# ChipWatch — עדכון 21.09.2026 15:09
+# ChipWatch — עדכון 21.09.2026 15:30
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 858 משרות בישראל מ-22 מקורות · A=16 B=16 J=10 P=3 C=128
+נסרקו 932 משרות בישראל מ-22 מקורות · A=17 B=15 J=13 P=4 C=141
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🎯 בקרת כיסוי
 
+- מקורות ישירים פעילים: 12/21 (יעד 10)
+- Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys
+- מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## ❌ נסגרו (2)
+## 🆕 1 משרות סטודנט חדשות
 
-- [GAV Systems Group] R&D Board Design Engineer
-- [CEVA] Formal verification engineer
+- **[Elbit Systems] Electro-Optics Operational Research Student** — Haifa District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/electro-optics-operational-research-student-at-elbit-systems-israel-4419601253
+
+## ❌ נסגרו (1)
+
+- [Google] Junior SoC IP Design Engineer, Google Cloud
 
 ---
 ### מצב מקורות
@@ -28,7 +35,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 388 משרות
+- LinkedIn (מאגד — כל החברות): 480 משרות
 - Marvell (Workday): 4 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 161 משרות

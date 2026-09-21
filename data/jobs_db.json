@@ -12,7 +12,7 @@
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/job/446718699721-intern-fy27-ai-driven-test-automation-engineer-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com",
   "tier": "B",
-  "miss_count": 13,
+  "miss_count": 14,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -50,7 +50,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893394337603-chip-design-verification-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 13,
+  "miss_count": 14,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -67,7 +67,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396343623-physical-design-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 13,
+  "miss_count": 14,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -91,7 +91,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893394637972-chip-design-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 13,
+  "miss_count": 14,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -234,7 +234,7 @@
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200627584-0865/backend-sw-engineer",
   "tier": "C",
-  "miss_count": 12,
+  "miss_count": 13,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:54"
  },
@@ -406,7 +406,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893393489359-chip-design-verification-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 4,
+  "miss_count": 5,
   "closed_notified": true,
   "closed_at": "21.09.2026 14:24"
  },
@@ -465,7 +465,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893393991992-firmware-design-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 4,
+  "miss_count": 5,
   "closed_notified": true,
   "closed_at": "21.09.2026 14:24"
  },
@@ -720,7 +720,7 @@
   "company": "AWS Annapurna",
   "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-amazon-web-services-aws-4455785796",
   "tier": "C",
-  "miss_count": 9,
+  "miss_count": 10,
   "closed_notified": true,
   "closed_at": "20.09.2026 22:40"
  },
@@ -779,7 +779,7 @@
   "company": "GAV Systems Group",
   "url": "https://il.linkedin.com/jobs/view/r-d-board-design-engineer-at-gav-systems-group-4461825888",
   "tier": "C",
-  "miss_count": 3,
+  "miss_count": 4,
   "closed_notified": true,
   "closed_at": "21.09.2026 15:09"
  },
@@ -978,7 +978,7 @@
   "company": "CEVA",
   "url": "https://il.linkedin.com/jobs/view/formal-verification-engineer-at-ceva-inc-4461708999",
   "tier": "C",
-  "miss_count": 0
+  "miss_count": 1
  },
  "LI|4450951159": {
   "first_seen": "20.09.2026 18:26",
@@ -1167,7 +1167,8 @@
   "title": "Software Development Student, AWS Annapurna Labs",
   "company": "AWS Annapurna",
   "url": "https://il.linkedin.com/jobs/view/software-development-student-aws-annapurna-labs-at-amazon-web-services-aws-4455799135",
-  "tier": "B"
+  "tier": "B",
+  "miss_count": 1
  },
  "LI|4451446046": {
   "first_seen": "20.09.2026 18:26",
@@ -1175,7 +1176,9 @@
   "company": "Google",
   "url": "https://il.linkedin.com/jobs/view/junior-soc-ip-design-engineer-google-cloud-at-google-4451446046",
   "tier": "J",
-  "miss_count": 2
+  "miss_count": 3,
+  "closed_notified": true,
+  "closed_at": "21.09.2026 15:30"
  },
  "LI|4460709021": {
   "first_seen": "20.09.2026 18:26",
@@ -1253,7 +1256,7 @@
   "company": "Elbit Systems",
   "url": "https://il.linkedin.com/jobs/view/control-and-servo-student-engineer-at-elbit-systems-israel-4375554938",
   "tier": "B",
-  "miss_count": 5,
+  "miss_count": 6,
   "closed_notified": true,
   "closed_at": "21.09.2026 11:44"
  },
@@ -1319,9 +1322,9 @@
   "company": "CEVA",
   "url": "https://il.linkedin.com/jobs/view/formal-verification-engineer-at-hillcrest-labs-acquired-by-ceva-4459501657",
   "tier": "C",
-  "miss_count": 3,
-  "closed_notified": true,
-  "closed_at": "21.09.2026 15:09"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "LI|4418742708": {
   "first_seen": "21.09.2026 11:44",
@@ -1329,5 +1332,131 @@
   "company": "Ceragon Networks",
   "url": "https://il.linkedin.com/jobs/view/hw-board-design-engineer-at-ceragon-networks-4418742708",
   "tier": "C"
+ },
+ "LI|4439419126": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Signal/Power Integrity Engineer, PhD Graduate",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/signal-power-integrity-engineer-phd-graduate-at-google-4439419126",
+  "tier": "P"
+ },
+ "LI|4455930076": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "SoC Power Analysis and Optimization Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/soc-power-analysis-and-optimization-engineer-at-amazon-web-services-aws-4455930076",
+  "tier": "C"
+ },
+ "LI|4429737015": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Superconducting Qubit Design Engineer (Quantum Processor)",
+  "company": "Anyon Systems Inc.",
+  "url": "https://il.linkedin.com/jobs/view/superconducting-qubit-design-engineer-quantum-processor-at-anyon-systems-inc-4429737015",
+  "tier": "C"
+ },
+ "LI|4375561457": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Power Supply Design Engineer",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/power-supply-design-engineer-at-elbit-systems-israel-4375561457",
+  "tier": "C"
+ },
+ "LI|4449286980": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Board Design Engineer",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/board-design-engineer-at-elbit-systems-israel-4449286980",
+  "tier": "C"
+ },
+ "LI|4467508253": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Board Design Engineer (978733)",
+  "company": "SpearUAV",
+  "url": "https://il.linkedin.com/jobs/view/board-design-engineer-978733-at-spearuav-4467508253",
+  "tier": "C"
+ },
+ "LI|4464271934": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Board design",
+  "company": "Gotfriends",
+  "url": "https://il.linkedin.com/jobs/view/board-design-at-gotfriends-4464271934",
+  "tier": "C"
+ },
+ "LI|4465019300": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Printed Circuit Board Design Engineer",
+  "company": "High Sec Labs",
+  "url": "https://il.linkedin.com/jobs/view/printed-circuit-board-design-engineer-at-high-sec-labs-4465019300",
+  "tier": "C"
+ },
+ "LI|4467706190": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Board Designer / Hardware Design Engineer (Electronics)",
+  "company": "Ogen MedTech HR",
+  "url": "https://il.linkedin.com/jobs/view/board-designer-hardware-design-engineer-electronics-at-ogen-medtech-hr-4467706190",
+  "tier": "C"
+ },
+ "LI|4444839878": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "עורך/ת מעגלים PCB Layout/ PCB Design",
+  "company": "IAI",
+  "url": "https://il.linkedin.com/jobs/view/%D7%A2%D7%95%D7%A8%D7%9A-%D7%AA-%D7%9E%D7%A2%D7%92%D7%9C%D7%99%D7%9D-pcb-layout-pcb-design-at-iai-israel-aerospace-industries-4444839878",
+  "tier": "C"
+ },
+ "LI|4414213615": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Hardware Engineer- HW Board Design",
+  "company": "Cisco",
+  "url": "https://il.linkedin.com/jobs/view/hardware-engineer-hw-board-design-at-cisco-4414213615",
+  "tier": "C"
+ },
+ "LI|4455089720": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Junior Mechanical Design Engineer",
+  "company": "Dana Hait Expert Talent Advisor",
+  "url": "https://il.linkedin.com/jobs/view/junior-mechanical-design-engineer-at-dana-hait-expert-talent-advisor-4455089720",
+  "tier": "J"
+ },
+ "LI|4467922118": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Junior Verification Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/junior-verification-engineer-at-amazon-web-services-aws-4467922118",
+  "tier": "J"
+ },
+ "LI|4463898480": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Junior RTL Design Engineer, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/junior-rtl-design-engineer-google-cloud-at-google-4463898480",
+  "tier": "J"
+ },
+ "LI|4466512619": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "SOC Cyber Security Analyst",
+  "company": "BDO Israel",
+  "url": "https://il.linkedin.com/jobs/view/soc-cyber-security-analyst-at-bdo-israel-4466512619",
+  "tier": "C"
+ },
+ "LI|4468630667": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "SOC Analyst (37622)",
+  "company": "מרטנס | Mertens – מקבוצת מלם תים",
+  "url": "https://il.linkedin.com/jobs/view/soc-analyst-37622-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4468630667",
+  "tier": "C"
+ },
+ "LI|4456677958": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Soc Analyst",
+  "company": "Sygnia",
+  "url": "https://il.linkedin.com/jobs/view/soc-analyst-at-sygnia-4456677958",
+  "tier": "C"
+ },
+ "LI|4419601253": {
+  "first_seen": "21.09.2026 15:30",
+  "title": "Electro-Optics Operational Research Student",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/electro-optics-operational-research-student-at-elbit-systems-israel-4419601253",
+  "tier": "A"
  }
 }
