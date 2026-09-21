@@ -1,11 +1,15 @@
-# ChipWatch — עדכון 21.09.2026 08:04
+# ChipWatch — עדכון 21.09.2026 11:44
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 859 משרות בישראל מ-22 מקורות · A=16 B=16 J=11 P=3 C=128
+נסרקו 858 משרות בישראל מ-22 מקורות · A=16 B=16 J=11 P=3 C=128
 
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
+
+## ❌ נסגרו (1)
+
+- [Elbit Systems] Control and Servo Student Engineer
 
 ---
 ### מצב מקורות
@@ -23,11 +27,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 383 משרות
+- LinkedIn (מאגד — כל החברות): 389 משרות
 - Marvell (Workday): 4 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 161 משרות
-- NVIDIA (Workday sitemap — חלקי): 7 משרות
+- NVIDIA (Workday sitemap — חלקי): 6 משרות
 - NVIDIA (jobs.nvidia.com): 424 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 7 משרות
