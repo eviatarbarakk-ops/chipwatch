@@ -1,4 +1,4 @@
-# ChipWatch — עדכון 21.09.2026 14:24
+# ChipWatch — עדכון 21.09.2026 15:09
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
@@ -9,8 +9,8 @@
 
 ## ❌ נסגרו (2)
 
-- [NVIDIA] Chip Design Verification Engineer
-- [NVIDIA] Firmware Design Engineer
+- [GAV Systems Group] R&D Board Design Engineer
+- [CEVA] Formal verification engineer
 
 ---
 ### מצב מקורות
