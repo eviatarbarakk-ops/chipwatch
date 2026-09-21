@@ -1272,7 +1272,14 @@ def main():
         sent = notify(cfg, d["subject"], d["body"], click=d.get("click", ""),
                       priority=d.get("priority", "3"), tags=d.get("tags", "rotating_light"),
                       attach_path=att)
-        print("📨 נשלח ל:", sent or "אין ערוץ מוגדר — ערוך config.json")
+        print("📨 נשלח (מחזורי) ל:", sent or "אין ערוץ מוגדר — ערוך config.json")
+        extra = d.get("change_alert") or {}
+        if extra.get("subject") and extra.get("body"):
+            sent2 = notify(cfg, extra["subject"], extra["body"], click=d.get("click", ""),
+                           priority=extra.get("priority", "4"),
+                           tags=extra.get("tags", "rotating_light"),
+                           attach_path=att)
+            print("📨 נשלח (שינוי) ל:", sent2 or "אין ערוץ מוגדר — ערוך config.json")
         return
 
     if args.test_notify:
@@ -1403,39 +1410,22 @@ def main():
     with open(DIGEST_PATH, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
-    # --- the push itself: exactly one message, every run ---
+    # --- push policy: one heartbeat every run + extra alert on real changes ---
     changed = bool(relevant_new or relevant_closed)
     cov_alert = bool(cov_audit["alerts"])
     if first_run:
-        subject, tags, prio = "🌱 ChipWatch · נבנה baseline", "seedling", "3"
-    elif changed:
-        bits = []
-        if relevant_new:
-            bits.append(he_count(len(relevant_new), "חדשה אחת", "חדשות"))
-        if relevant_closed:
-            bits.append(he_count(len(relevant_closed), "נסגרה", "נסגרו"))
-        subject = "🔔 ChipWatch · " + " · ".join(bits)
-        tags, prio = "rotating_light", "4"
+        subject, tags, prio = "🌱 ChipWatch · עדכון מחזורי (baseline)", "seedling", "3"
     elif cov_alert:
-        subject, tags, prio = "⚠️ ChipWatch · אזהרת כיסוי", "warning", "4"
+        subject, tags, prio = "⚠️ ChipWatch · עדכון מחזורי + אזהרת כיסוי", "warning", "4"
     else:
-        subject, tags, prio = "✅ ChipWatch · אין שינויים", "white_check_mark", "3"
+        subject, tags, prio = "✅ ChipWatch · עדכון מחזורי", "white_check_mark", "3"
 
     body = [f"⏱ מצב מעודכן ל-{now}", ""]
     if first_run:
         body.append("🌱 ריצה ראשונה — נבנה בסיס הנתונים. "
                     "מהריצה הבאה כל שינוי ידווח כאן.")
     elif changed:
-        body.append("⚡ יש שינוי במשרות:")
-        body.append("")
-        for j in sorted(relevant_new,
-                        key=lambda x: (TIER_ORDER.get(x["tier"], 9), x["company"])):
-            loc = short_loc(j.get("location", ""))
-            body.append(f"🆕 [{j['company']}] {j['title']}")
-            body.append(f"     {loc} · {j['tier_label']}"
-                        + (f" · {j['hours']}" if j.get("hours") else ""))
-        for k, m in relevant_closed:
-            body.append(f"❌ נסגרה: [{m.get('company')}] {m.get('title')}")
+        body.append("⚡ זוהה שינוי במשרות — תישלח מיד התראת שינוי נוספת.")
     else:
         body.append("⚡ אין שינוי במשרות מאז הסריקה הקודמת.")
     body += ["",
@@ -1462,6 +1452,31 @@ def main():
     if report_url:
         body += ["", "🔗 עותק קבוע בדפדפן:", report_url]
     msg = "\n".join(body)
+    change_alert = None
+    if changed and not first_run:
+        bits = []
+        if relevant_new:
+            bits.append(he_count(len(relevant_new), "חדשה אחת", "חדשות"))
+        if relevant_closed:
+            bits.append(he_count(len(relevant_closed), "נסגרה", "נסגרו"))
+        ch_subject = "🔔 ChipWatch · " + " · ".join(bits)
+        ch_body = [f"⏱ שינוי זוהה ב-{now}", "", "⚡ יש שינוי במשרות:", ""]
+        for j in sorted(relevant_new,
+                        key=lambda x: (TIER_ORDER.get(x["tier"], 9), x["company"])):
+            loc = short_loc(j.get("location", ""))
+            ch_body.append(f"🆕 [{j['company']}] {j['title']}")
+            ch_body.append(f"     {loc} · {j['tier_label']}"
+                           + (f" · {j['hours']}" if j.get("hours") else ""))
+        for k, m in relevant_closed:
+            ch_body.append(f"❌ נסגרה: [{m.get('company')}] {m.get('title')}")
+        if report_url:
+            ch_body += ["", "🔗 עותק קבוע בדפדפן:", report_url]
+        change_alert = {
+            "subject": ch_subject,
+            "body": "\n".join(ch_body),
+            "priority": "4",
+            "tags": "rotating_light"
+        }
 
     print(f"\n  דוח: {REPORT_PATH}\n  סיכום: {DIGEST_PATH}")
     print(f"  גודל ההתראה: {len(msg.encode('utf-8'))} בתים "
@@ -1475,7 +1490,8 @@ def main():
         with open(LAST_DIGEST_PATH, "w", encoding="utf-8") as f:
             json.dump({"subject": subject, "body": msg, "click": report_url,
                        "priority": prio, "tags": tags, "run_id": run_id,
-                       "created": now, "attach": os.path.basename(REPORT_PATH)},
+                       "created": now, "attach": os.path.basename(REPORT_PATH),
+                       "change_alert": change_alert},
                       f, ensure_ascii=False, indent=1)
 
     if args.init:
@@ -1488,7 +1504,12 @@ def main():
     else:
         sent = notify(cfg, subject, msg, click=report_url, priority=prio, tags=tags,
                       attach_path=REPORT_PATH)
-        print("  📨 התראה נשלחה ל:", sent or "אין ערוץ מוגדר — ערוך config.json")
+        print("  📨 התראה מחזורית נשלחה ל:", sent or "אין ערוץ מוגדר — ערוך config.json")
+        if change_alert:
+            sent2 = notify(cfg, change_alert["subject"], change_alert["body"],
+                           click=report_url, priority=change_alert["priority"],
+                           tags=change_alert["tags"], attach_path=REPORT_PATH)
+            print("  📨 התראת שינוי נשלחה ל:", sent2 or "אין ערוץ מוגדר — ערוך config.json")
 
 if __name__ == "__main__":
     main()
