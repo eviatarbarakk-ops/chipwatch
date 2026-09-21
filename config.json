@@ -36,6 +36,49 @@
     "200625015-0865"
   ],
 
+  "coverage": {
+    "_howto": "בקרת כיסוי אוטומטית + הרחבת מקורות. מגדירים חברות חובה, יעדי מינימום, ורשימות הרחבה למקורות ישירים ול-LinkedIn.",
+    "tier1_companies": [
+      "Intel", "NVIDIA", "Apple", "Qualcomm", "Marvell", "Mobileye", "Micron",
+      "AWS Annapurna", "Google", "Synopsys", "Cadence", "Tower Semiconductor",
+      "Texas Instruments", "Infineon", "Renesas", "NXP", "Applied Materials", "KLA"
+    ],
+    "min_active_direct_sources": 10,
+    "weak_source_threshold": 1,
+    "critical_zero_streak_limit": 2,
+    "critical_weak_streak_limit": 3,
+    "critical_sources": [
+      "Intel (Workday)",
+      "NVIDIA (jobs.nvidia.com)",
+      "Apple (חדשות בישראל)",
+      "Mobileye (Lever)",
+      "Qualcomm (Eightfold)",
+      "Marvell (Workday)"
+    ],
+    "extra_greenhouse_boards": [],
+    "extra_ashby_boards": [],
+    "extra_workable_boards": [],
+    "extra_lever_boards": [],
+    "extra_career_sitemaps": [],
+    "linkedin": {
+      "starts": [0, 10],
+      "extra_keywords": [
+        "asic verification intern",
+        "soc intern",
+        "physical verification student",
+        "mixed-signal intern"
+      ],
+      "extra_companies": [
+        "AMD", "Broadcom", "MediaTek", "Hailo", "Vayyar", "Annapurna Labs"
+      ],
+      "backfill_queries": [
+        "semiconductor intern israel",
+        "chip verification student israel",
+        "electronics hardware intern israel"
+      ]
+    }
+  },
+
   "_notes": [
     "NVIDIA: ה-Workday שלהם חוסם API. הסורק משתמש ב-sitemap (100 המשרות החדשות ביותר) — כיסוי חלקי בלבד.",
     "מומלץ להוסיף במקביל התראת לינקדאין: https://il.linkedin.com/jobs/nvidia-student-jobs",
