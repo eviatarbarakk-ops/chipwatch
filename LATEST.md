@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 22.09.2026 08:06
+# ChipWatch — עדכון 22.09.2026 16:27
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 938 משרות בישראל מ-22 מקורות · A=17 B=16 J=12 P=4 C=142
+נסרקו 937 משרות בישראל מ-22 מקורות · A=16 B=15 J=11 P=4 C=143
 
 ## 🎯 בקרת כיסוי
 
@@ -10,8 +10,14 @@
 - Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[IAI] Electrical & Electronics Engineering Student** — Ashdod, South District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/electrical-electronics-engineering-student-at-iai-israel-aerospace-industries-4468538868
+
+## ❌ נסגרו (1)
+
+- [Google] Junior RTL Design Engineer, Google Cloud
 
 ---
 ### מצב מקורות
@@ -28,12 +34,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 482 משרות
-- Marvell (Workday): 4 משרות
+- Intel (Workday): 22 משרות
+- LinkedIn (מאגד — כל החברות): 483 משרות
+- Marvell (Workday): 3 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 161 משרות
-- NVIDIA (Workday sitemap — חלקי): 4 משרות
+- Mobileye (Lever): 157 משרות
+- NVIDIA (Workday sitemap — חלקי): 7 משרות
 - NVIDIA (jobs.nvidia.com): 424 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 7 משרות
