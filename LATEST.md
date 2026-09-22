@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 21.09.2026 23:27
+# ChipWatch — עדכון 22.09.2026 08:06
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 937 משרות בישראל מ-22 מקורות · A=17 B=15 J=12 P=4 C=141
+נסרקו 938 משרות בישראל מ-22 מקורות · A=17 B=16 J=12 P=4 C=142
 
 ## 🎯 בקרת כיסוי
 
@@ -12,10 +12,6 @@
 
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-
-## ❌ נסגרו (1)
-
-- [AWS Annapurna] Software Development Student, AWS Annapurna Labs
 
 ---
 ### מצב מקורות
@@ -37,7 +33,7 @@
 - Marvell (Workday): 4 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 161 משרות
-- NVIDIA (Workday sitemap — חלקי): 5 משרות
+- NVIDIA (Workday sitemap — חלקי): 4 משרות
 - NVIDIA (jobs.nvidia.com): 424 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 7 משרות
