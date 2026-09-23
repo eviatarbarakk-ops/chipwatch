@@ -12,7 +12,7 @@
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/job/446718699721-intern-fy27-ai-driven-test-automation-engineer-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com",
   "tier": "B",
-  "miss_count": 20,
+  "miss_count": 21,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -50,7 +50,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893394337603-chip-design-verification-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 20,
+  "miss_count": 21,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -67,9 +67,9 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396343623-physical-design-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 20,
-  "closed_notified": true,
-  "closed_at": "20.09.2026 18:31"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "NVIDIA|893396877850": {
   "first_seen": "19.09.2026 13:08",
@@ -77,9 +77,9 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396877850-physical-design-backend-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 4,
-  "closed_notified": true,
-  "closed_at": "22.09.2026 22:46"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "NVIDIA|893397685089": {
   "first_seen": "19.09.2026 13:08",
@@ -94,7 +94,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893394637972-chip-design-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 20,
+  "miss_count": 21,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:31"
  },
@@ -237,7 +237,7 @@
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200627584-0865/backend-sw-engineer",
   "tier": "C",
-  "miss_count": 19,
+  "miss_count": 20,
   "closed_notified": true,
   "closed_at": "20.09.2026 18:54"
  },
@@ -359,7 +359,7 @@
   "company": "Marvell",
   "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/System-Chip-Validation-Intern_2604495",
   "tier": "A",
-  "miss_count": 3,
+  "miss_count": 4,
   "closed_notified": true,
   "closed_at": "23.09.2026 01:59"
  },
@@ -391,7 +391,7 @@
   "company": "Intel",
   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Data-Science-and-Analytics-Student_JR0286939",
   "tier": "B",
-  "miss_count": 3,
+  "miss_count": 4,
   "closed_notified": true,
   "closed_at": "23.09.2026 01:59"
  },
@@ -401,7 +401,7 @@
   "company": "Intel",
   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Software-Student-for-x86-Validation-Tools_JR0287280",
   "tier": "B",
-  "miss_count": 3,
+  "miss_count": 4,
   "closed_notified": true,
   "closed_at": "23.09.2026 01:59"
  },
@@ -418,7 +418,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893393489359-chip-design-verification-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 11,
+  "miss_count": 12,
   "closed_notified": true,
   "closed_at": "21.09.2026 14:24"
  },
@@ -428,16 +428,17 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396778493-chip-design-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 4,
-  "closed_notified": true,
-  "closed_at": "22.09.2026 22:46"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "NVIDIA|893396811049": {
   "first_seen": "20.09.2026 17:08",
   "title": "Physical Design Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396811049-physical-design-engineer-israel-tel-aviv?domain=nvidia.com",
-  "tier": "C"
+  "tier": "C",
+  "miss_count": 1
  },
  "Apple|200682904": {
   "first_seen": "20.09.2026 18:26",
@@ -531,7 +532,8 @@
   "title": "Ic Practical Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396961728-ic-practical-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
+  "tier": "C",
+  "miss_count": 1
  },
  "NVIDIA|893396048531": {
   "first_seen": "20.09.2026 18:26",
@@ -552,7 +554,8 @@
   "title": "Software Validation Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893392914910-software-validation-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
+  "tier": "C",
+  "miss_count": 1
  },
  "NVIDIA|893397165033": {
   "first_seen": "20.09.2026 18:26",
@@ -566,7 +569,8 @@
   "title": "Ic Reliability Practical Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893395478487-ic-reliability-practical-engineer-israel-yokneam?domain=nvidia.com",
-  "tier": "C"
+  "tier": "C",
+  "miss_count": 1
  },
  "NVIDIA|893391708161": {
   "first_seen": "20.09.2026 18:26",
@@ -735,7 +739,7 @@
   "company": "AWS Annapurna",
   "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-amazon-web-services-aws-4455785796",
   "tier": "C",
-  "miss_count": 16,
+  "miss_count": 17,
   "closed_notified": true,
   "closed_at": "20.09.2026 22:40"
  },
@@ -794,7 +798,7 @@
   "company": "GAV Systems Group",
   "url": "https://il.linkedin.com/jobs/view/r-d-board-design-engineer-at-gav-systems-group-4461825888",
   "tier": "C",
-  "miss_count": 10,
+  "miss_count": 11,
   "closed_notified": true,
   "closed_at": "21.09.2026 15:09"
  },
@@ -993,7 +997,7 @@
   "company": "CEVA",
   "url": "https://il.linkedin.com/jobs/view/formal-verification-engineer-at-ceva-inc-4461708999",
   "tier": "C",
-  "miss_count": 2
+  "miss_count": 0
  },
  "LI|4450951159": {
   "first_seen": "20.09.2026 18:26",
@@ -1001,7 +1005,7 @@
   "company": "Cadence",
   "url": "https://il.linkedin.com/jobs/view/application-engineer-%E2%80%93-ai-verification-solutions-at-cadence-4450951159",
   "tier": "C",
-  "miss_count": 1
+  "miss_count": 0
  },
  "LI|4441453834": {
   "first_seen": "20.09.2026 18:26",
@@ -1184,7 +1188,7 @@
   "company": "AWS Annapurna",
   "url": "https://il.linkedin.com/jobs/view/software-development-student-aws-annapurna-labs-at-amazon-web-services-aws-4455799135",
   "tier": "B",
-  "miss_count": 7,
+  "miss_count": 8,
   "closed_notified": true,
   "closed_at": "21.09.2026 23:27"
  },
@@ -1194,7 +1198,7 @@
   "company": "Google",
   "url": "https://il.linkedin.com/jobs/view/junior-soc-ip-design-engineer-google-cloud-at-google-4451446046",
   "tier": "J",
-  "miss_count": 9,
+  "miss_count": 10,
   "closed_notified": true,
   "closed_at": "21.09.2026 15:30"
  },
@@ -1305,7 +1309,9 @@
   "company": "Qarakal Quantum",
   "url": "https://il.linkedin.com/jobs/view/quantum-theory-and-simulation-scientist-at-qarakal-quantum-4468385996",
   "tier": "C",
-  "miss_count": 2
+  "miss_count": 3,
+  "closed_notified": true,
+  "closed_at": "23.09.2026 07:51"
  },
  "GH:asteralabs|4701792005": {
   "first_seen": "20.09.2026 18:54",
@@ -1320,7 +1326,7 @@
   "company": "AWS Annapurna",
   "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-amazon-web-services-aws-4469819189",
   "tier": "C",
-  "miss_count": 1
+  "miss_count": 2
  },
  "NVIDIA|893395255674": {
   "first_seen": "21.09.2026 08:04",
@@ -1328,7 +1334,7 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893395255674-firmware-design-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 4,
+  "miss_count": 5,
   "closed_notified": true,
   "closed_at": "22.09.2026 22:46"
  },
@@ -1338,9 +1344,9 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893397166939-chip-design-verification-engineer-israel-tel-aviv?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 4,
-  "closed_notified": true,
-  "closed_at": "22.09.2026 22:46"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "LI|4459501657": {
   "first_seen": "21.09.2026 08:04",
@@ -1348,7 +1354,7 @@
   "company": "CEVA",
   "url": "https://il.linkedin.com/jobs/view/formal-verification-engineer-at-hillcrest-labs-acquired-by-ceva-4459501657",
   "tier": "C",
-  "miss_count": 0,
+  "miss_count": 1,
   "closed_notified": false,
   "closed_at": null
  },
@@ -1435,7 +1441,7 @@
   "company": "Cisco",
   "url": "https://il.linkedin.com/jobs/view/hardware-engineer-hw-board-design-at-cisco-4414213615",
   "tier": "C",
-  "miss_count": 3,
+  "miss_count": 4,
   "closed_notified": true,
   "closed_at": "23.09.2026 01:59"
  },
@@ -1445,7 +1451,7 @@
   "company": "Dana Hait Expert Talent Advisor",
   "url": "https://il.linkedin.com/jobs/view/junior-mechanical-design-engineer-at-dana-hait-expert-talent-advisor-4455089720",
   "tier": "J",
-  "miss_count": 3,
+  "miss_count": 4,
   "closed_notified": true,
   "closed_at": "23.09.2026 01:59"
  },
@@ -1486,7 +1492,7 @@
   "company": "Sygnia",
   "url": "https://il.linkedin.com/jobs/view/soc-analyst-at-sygnia-4456677958",
   "tier": "C",
-  "miss_count": 3,
+  "miss_count": 4,
   "closed_notified": true,
   "closed_at": "23.09.2026 01:59"
  },
@@ -1502,21 +1508,24 @@
   "title": "Physical Design Backend Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893392339230-physical-design-backend-engineer-israel-tel-aviv?domain=nvidia.com",
-  "tier": "C"
+  "tier": "C",
+  "miss_count": 1
  },
  "NVIDIA|893393495479": {
   "first_seen": "22.09.2026 08:06",
   "title": "Chip Design Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893393495479-chip-design-engineer-israel-tel-aviv?domain=nvidia.com",
-  "tier": "C"
+  "tier": "C",
+  "miss_count": 1
  },
  "NVIDIA|893393815225": {
   "first_seen": "22.09.2026 08:06",
   "title": "Chip Design Verification Engineer",
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893393815225-chip-design-verification-engineer-israel-tel-aviv?domain=nvidia.com",
-  "tier": "C"
+  "tier": "C",
+  "miss_count": 1
  },
  "LI|4455795037": {
   "first_seen": "22.09.2026 08:06",
@@ -1538,7 +1547,8 @@
   "title": "Board Design Engineer Sustain",
   "company": "NVIDIA",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Board-Design-Engineer--Sustain_JR2020983",
-  "tier": "C"
+  "tier": "C",
+  "miss_count": 1
  },
  "LI|4468523889": {
   "first_seen": "22.09.2026 16:27",
@@ -1601,6 +1611,27 @@
   "title": "Layout Designer",
   "company": "Rafael",
   "url": "https://il.linkedin.com/jobs/view/layout-designer-at-rafael-advanced-defense-systems-4456144697",
+  "tier": "C"
+ },
+ "NVIDIA|893396175040": {
+  "first_seen": "23.09.2026 07:51",
+  "title": "Board Design Engineer Sustain",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893396175040-board-design-engineer-sustain-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "LI|4415514319": {
+  "first_seen": "23.09.2026 07:51",
+  "title": "Post Silicon and System Validation Engineer",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/post-silicon-and-system-validation-engineer-at-altera-4415514319",
+  "tier": "C"
+ },
+ "LI|4458968018": {
+  "first_seen": "23.09.2026 07:51",
+  "title": "Silicon Validation Engineer",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/silicon-validation-engineer-at-google-4458968018",
   "tier": "C"
  }
 }
