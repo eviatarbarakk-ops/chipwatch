@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · 6 משרות חדשות",
- "body": "⏱ מצב מעודכן ל-23.09.2026 16:41\n\n⚡ יש שינוי במשרות:\n\n🆕 [Marvell] Digital IC Design Intern\n     Petah Tikva · מתאים ישירות\n🆕 [AWS Annapurna] Embedded Software Student , Annapurna Labs\n     Tel Aviv · סטודנט — לא תכנון שבבים\n🆕 [Apple] Hardware Engineering Student\n     ישראל (הרצליה / חיפה / ירושלים) · סטודנט — לא תכנון שבבים · 20 Hours\n🆕 [KLA] Operations Executive Assistant - Student Role\n     Migdal HaEmeq · סטודנט — לא תכנון שבבים\n🆕 [Marvell] AI Infrastructure Engineer Intern\n     Petah Tikva · סטודנט — לא תכנון שבבים\n🆕 [Ness Technologies | נס טכנולוגיות] Hardware Engineering Student\n     Haifa · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 14\n   📘 סטודנט / חומרה-EE: 18\n   🟠 ג'וניור — משרה מלאה: 12\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 146\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (23.09.2026 16:41), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "🔔 ChipWatch · 3 משרות חדשות",
+ "body": "⏱ מצב מעודכן ל-23.09.2026 22:42\n\n⚡ יש שינוי במשרות:\n\n🆕 [Intel] Layout Student\n     Haifa District · מתאים ישירות\n🆕 [Marvell] Digital IC Design Intern\n     IL - Petah Tikva · מתאים ישירות\n🆕 [Quantum Machines] Quantum Computing Intern- IQCC\n     Tel Aviv · מתאים ישירות\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 15\n   📘 סטודנט / חומרה-EE: 17\n   🟠 ג'וניור — משרה מלאה: 11\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 145\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 12/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (23.09.2026 22:42), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "rotating_light",
- "run_id": "23-09-2026_1641",
- "created": "23.09.2026 16:41",
+ "run_id": "23-09-2026_2242",
+ "created": "23.09.2026 22:42",
  "attach": "report.html"
 }

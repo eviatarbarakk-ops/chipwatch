@@ -1,33 +1,35 @@
-# ChipWatch — עדכון 23.09.2026 16:41
+# ChipWatch — עדכון 23.09.2026 22:42
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 939 משרות בישראל מ-22 מקורות · A=14 B=18 J=12 P=4 C=146
+נסרקו 940 משרות בישראל מ-22 מקורות · A=15 B=17 J=11 P=4 C=145
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 12/21 (יעד 10)
 - Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## 🆕 6 משרות סטודנט חדשות
+## 🆕 3 משרות סטודנט חדשות
 
-- **[Marvell] Digital IC Design Intern** — Petah Tikva, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/digital-ic-design-intern-at-marvell-technology-4468990645
-- **[AWS Annapurna] Embedded Software Student , Annapurna Labs** — Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/embedded-software-student-annapurna-labs-at-amazon-web-services-aws-4455990168
-- **[Apple] Hardware Engineering Student** — ישראל (הרצליה / חיפה / ירושלים) · סטודנט — לא תכנון שבבים · 20 Hours
-  https://jobs.apple.com/en-us/details/200676938-1451/hardware-engineering-student
-- **[KLA] Operations Executive Assistant - Student Role** — Migdal HaEmeq, North District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/operations-executive-assistant-student-role-at-kla-4463020507
-- **[Marvell] AI Infrastructure Engineer Intern** — Petah Tikva, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/ai-infrastructure-engineer-intern-at-marvell-technology-4462285547
-- **[Ness Technologies | נס טכנולוגיות] Hardware Engineering Student** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/hardware-engineering-student-at-ness-technologies-%D7%A0%D7%A1-%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-4470923919
+- **[Intel] Layout Student** — Haifa District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/layout-student-at-intel-4463817627
+- **[Marvell] Digital IC Design Intern** — IL - Petah Tikva · מתאים ישירות
+  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/IL---Petah-Tikva/Digital-IC-Design-Intern_2604490
+- **[Quantum Machines] Quantum Computing Intern- IQCC** — Tel Aviv, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/quantum-computing-intern-iqcc-at-quantum-machines-4469457947
 
-## ❌ נסגרו (1)
+## ❌ נסגרו (9)
 
-- [AWS Annapurna] Verification Engineer
+- [NVIDIA] Physical Design Engineer
+- [NVIDIA] Ic Practical Engineer
+- [NVIDIA] Software Validation Engineer
+- [NVIDIA] Ic Reliability Practical Engineer
+- [CEVA] Formal verification engineer
+- [NVIDIA] Physical Design Backend Engineer
+- [NVIDIA] Chip Design Engineer
+- [NVIDIA] Chip Design Verification Engineer
+- [NVIDIA] Board Design Engineer Sustain
 
 ---
 ### מצב מקורות
@@ -44,12 +46,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 22 משרות
-- LinkedIn (מאגד — כל החברות): 486 משרות
-- Marvell (Workday): 0 משרות
+- Intel (Workday): 21 משרות
+- LinkedIn (מאגד — כל החברות): 489 משרות
+- Marvell (Workday): 3 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 151 משרות
-- NVIDIA (Workday sitemap — חלקי): 16 משרות
+- Mobileye (Lever): 147 משרות
+- NVIDIA (Workday sitemap — חלקי): 4 משרות
 - NVIDIA (jobs.nvidia.com): 425 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 7 משרות
