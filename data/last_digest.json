@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · 3 משרות חדשות",
- "body": "⏱ מצב מעודכן ל-23.09.2026 22:42\n\n⚡ יש שינוי במשרות:\n\n🆕 [Intel] Layout Student\n     Haifa District · מתאים ישירות\n🆕 [Marvell] Digital IC Design Intern\n     IL - Petah Tikva · מתאים ישירות\n🆕 [Quantum Machines] Quantum Computing Intern- IQCC\n     Tel Aviv · מתאים ישירות\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 15\n   📘 סטודנט / חומרה-EE: 17\n   🟠 ג'וניור — משרה מלאה: 11\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 145\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 12/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (23.09.2026 22:42), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "🔔 ChipWatch · 4 משרות נסגרו",
+ "body": "⏱ מצב מעודכן ל-24.09.2026 01:58\n\n⚡ יש שינוי במשרות:\n\n❌ נסגרה: [Apple] Verification Student- Jerusalem\n❌ נסגרה: [Apple] Formal Verification student\n❌ נסגרה: [Marvell] Design Verification Intern\n❌ נסגרה: [AWS Annapurna] Embedded Software Student , Annapurna Labs\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 15\n   📘 סטודנט / חומרה-EE: 17\n   🟠 ג'וניור — משרה מלאה: 12\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 145\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 12/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (24.09.2026 01:58), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "rotating_light",
- "run_id": "23-09-2026_2242",
- "created": "23.09.2026 22:42",
+ "run_id": "24-09-2026_0158",
+ "created": "24.09.2026 01:58",
  "attach": "report.html"
 }
