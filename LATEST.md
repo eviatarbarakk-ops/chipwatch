@@ -1,4 +1,4 @@
-# ChipWatch — עדכון 24.09.2026 23:01
+# ChipWatch — עדכון 25.09.2026 02:14
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
@@ -15,10 +15,10 @@
 
 ## ❌ נסגרו (4)
 
-- [NVIDIA] Physical Design Backend Engineer
-- [NVIDIA] Chip Design Engineer
-- [NVIDIA] Chip Design Verification Engineer
-- [Intel] Layout Student
+- [Sandisk] Experienced ASIC Verification Engineer 
+- [CEVA] CAD/Emulation Graduate Engineer
+- [מרטנס | Mertens – מקבוצת מלם תים] SOC Analyst (37622)
+- [Elbit Systems] Electro-Optics Operational Research Student
 
 ---
 ### מצב מקורות
@@ -36,7 +36,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 487 משרות
+- LinkedIn (מאגד — כל החברות): 486 משרות
 - Marvell (Workday): 7 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
