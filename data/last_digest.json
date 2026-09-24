@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · 4 משרות נסגרו",
- "body": "⏱ מצב מעודכן ל-24.09.2026 07:59\n\n⚡ יש שינוי במשרות:\n\n❌ נסגרה: [Intel] Layout Student\n❌ נסגרה: [Marvell] Digital IC Design Intern\n❌ נסגרה: [Marvell] AI Infrastructure Engineer Intern\n❌ נסגרה: [KLA] Operations Executive Assistant - Student Role\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 14\n   📘 סטודנט / חומרה-EE: 17\n   🟠 ג'וניור — משרה מלאה: 12\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 145\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 12/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (24.09.2026 07:59), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "🔔 ChipWatch · 4 משרות חדשות",
+ "body": "⏱ מצב מעודכן ל-24.09.2026 16:35\n\n⚡ יש שינוי במשרות:\n\n🆕 [Marvell] Design Verification Intern\n     Petah Tikva · מתאים ישירות\n🆕 [Mobileye] M.Sc Student Deep Learning Algorithm Developer\n     Ramat Gan · סטודנט — לא תכנון שבבים\n🆕 [Texas Instruments] Field Applications Engineering Intern\n     Raanana · סטודנט — לא תכנון שבבים\n🆕 [Tower Semiconductor] Industrial Engineering Student\n     Migdal HaEmek · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 16\n   📘 סטודנט / חומרה-EE: 20\n   🟠 ג'וניור — משרה מלאה: 10\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 147\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (24.09.2026 16:35), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "rotating_light",
- "run_id": "24-09-2026_0759",
- "created": "24.09.2026 07:59",
+ "run_id": "24-09-2026_1635",
+ "created": "24.09.2026 16:35",
  "attach": "report.html"
 }
