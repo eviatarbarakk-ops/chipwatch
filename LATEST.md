@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 24.09.2026 16:35
+# ChipWatch — עדכון 24.09.2026 23:01
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 946 משרות בישראל מ-22 מקורות · A=16 B=20 J=10 P=4 C=147
+נסרקו 933 משרות בישראל מ-22 מקורות · A=16 B=17 J=11 P=4 C=146
 
 ## 🎯 בקרת כיסוי
 
@@ -10,20 +10,15 @@
 - Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## 🆕 4 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Marvell] Design Verification Intern** — Petah Tikva · מתאים ישירות
-  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/Design-Verification-Intern_2604493
-- **[Mobileye] M.Sc Student Deep Learning Algorithm Developer** — Ramat Gan, Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/m-sc-student-deep-learning-algorithm-developer-at-mobileye-4469704781
-- **[Texas Instruments] Field Applications Engineering Intern** — Raanana, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/field-applications-engineering-intern-at-texas-instruments-europe-4469720049
-- **[Tower Semiconductor] Industrial Engineering Student** — Migdal HaEmek, North District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/industrial-engineering-student-at-tower-semiconductor-4469678172
 
-## ❌ נסגרו (1)
+## ❌ נסגרו (4)
 
-- [CEVA] Formal verification engineer
+- [NVIDIA] Physical Design Backend Engineer
+- [NVIDIA] Chip Design Engineer
+- [NVIDIA] Chip Design Verification Engineer
+- [Intel] Layout Student
 
 ---
 ### מצב מקורות
@@ -41,11 +36,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 489 משרות
+- LinkedIn (מאגד — כל החברות): 487 משרות
 - Marvell (Workday): 7 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 153 משרות
-- NVIDIA (Workday sitemap — חלקי): 6 משרות
+- Mobileye (Lever): 151 משרות
+- NVIDIA (Workday sitemap — חלקי): 2 משרות
 - NVIDIA (jobs.nvidia.com): 426 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
