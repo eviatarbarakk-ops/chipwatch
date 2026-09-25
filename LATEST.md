@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 25.09.2026 16:54
+# ChipWatch — עדכון 25.09.2026 23:02
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 938 משרות בישראל מ-22 מקורות · A=16 B=17 J=10 P=4 C=144
+נסרקו 937 משרות בישראל מ-22 מקורות · A=16 B=17 J=10 P=4 C=144
 
 ## 🎯 בקרת כיסוי
 
@@ -12,6 +12,10 @@
 
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
+
+## ❌ נסגרו (1)
+
+- [NVIDIA] Chip Design Engineer
 
 ---
 ### מצב מקורות
@@ -29,7 +33,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 492 משרות
+- LinkedIn (מאגד — כל החברות): 488 משרות
 - Marvell (Workday): 7 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
