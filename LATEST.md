@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 25.09.2026 02:14
+# ChipWatch — עדכון 25.09.2026 08:03
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 933 משרות בישראל מ-22 מקורות · A=16 B=17 J=11 P=4 C=146
+נסרקו 932 משרות בישראל מ-22 מקורות · A=16 B=17 J=11 P=4 C=146
 
 ## 🎯 בקרת כיסוי
 
@@ -13,12 +13,14 @@
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
 
-## ❌ נסגרו (4)
+## ❌ נסגרו (6)
 
-- [Sandisk] Experienced ASIC Verification Engineer 
-- [CEVA] CAD/Emulation Graduate Engineer
-- [מרטנס | Mertens – מקבוצת מלם תים] SOC Analyst (37622)
-- [Elbit Systems] Electro-Optics Operational Research Student
+- [proteanTecs] VLSI Verification Engineer
+- [Google] DDR Validation Engineer
+- [Tower Semiconductor] Equipment Technician Student
+- [Cadence] Application Engineer - Physical Design (Back-End)
+- [Mobileye] M.Sc Student Deep Learning Algorithm Developer
+- [Tower Semiconductor] Industrial Engineering Student
 
 ---
 ### מצב מקורות
@@ -41,7 +43,7 @@
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
 - NVIDIA (Workday sitemap — חלקי): 2 משרות
-- NVIDIA (jobs.nvidia.com): 426 משרות
-- Qualcomm (Eightfold): 36 משרות
+- NVIDIA (jobs.nvidia.com): 425 משרות
+- Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
