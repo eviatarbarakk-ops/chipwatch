@@ -1,10 +1,10 @@
 {
  "subject": "⚠️ ChipWatch · אזהרת כיסוי",
- "body": "⏱ מצב מעודכן ל-25.09.2026 23:02\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 16\n   📘 סטודנט / חומרה-EE: 17\n   🟠 ג'וניור — משרה מלאה: 10\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 144\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (25.09.2026 23:02), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "body": "⏱ מצב מעודכן ל-26.09.2026 02:20\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 16\n   📘 סטודנט / חומרה-EE: 17\n   🟠 ג'וניור — משרה מלאה: 10\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 144\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (26.09.2026 02:20), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "warning",
- "run_id": "25-09-2026_2302",
- "created": "25.09.2026 23:02",
+ "run_id": "26-09-2026_0220",
+ "created": "26.09.2026 02:20",
  "attach": "report.html"
 }

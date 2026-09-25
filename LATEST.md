@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 25.09.2026 23:02
+# ChipWatch — עדכון 26.09.2026 02:20
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 937 משרות בישראל מ-22 מקורות · A=16 B=17 J=10 P=4 C=144
+נסרקו 936 משרות בישראל מ-22 מקורות · A=16 B=17 J=10 P=4 C=144
 
 ## 🎯 בקרת כיסוי
 
@@ -13,9 +13,12 @@
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
 
-## ❌ נסגרו (1)
+## ❌ נסגרו (4)
 
-- [NVIDIA] Chip Design Engineer
+- [QuamCore] RFIC / Quantum Hardware Design Engineer
+- [Variscite LTD.] PCB Layout Designer | High-Speed & Complex Boards
+- [Google] Junior RTL Design Engineer, Google Cloud
+- [AWS Annapurna] Post Silicon Dev Engineer
 
 ---
 ### מצב מקורות
@@ -33,7 +36,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 488 משרות
+- LinkedIn (מאגד — כל החברות): 489 משרות
 - Marvell (Workday): 7 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
