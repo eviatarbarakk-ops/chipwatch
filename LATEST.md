@@ -1,4 +1,4 @@
-# ChipWatch — עדכון 26.09.2026 16:10
+# ChipWatch — עדכון 26.09.2026 22:14
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
@@ -10,10 +10,16 @@
 - Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Texas Instruments] Field Applications Engineering Intern** — Raanana, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/field-applications-engineering-intern-at-texas-instruments-europe-4469719139
+
+## ❌ נסגרו (5)
+
+- [NVIDIA] Physical Design Engineer
+- [NVIDIA] Chip Design Engineer
+- [NVIDIA] Firmware Design Engineer
+- [Cisco] HW Post-Silicon Validation Engineer
+- [NVIDIA] Chip Design Verification Engineer
 
 ---
 ### מצב מקורות
@@ -31,7 +37,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 494 משרות
+- LinkedIn (מאגד — כל החברות): 491 משרות
 - Marvell (Workday): 7 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
