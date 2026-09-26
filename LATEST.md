@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 26.09.2026 08:06
+# ChipWatch — עדכון 26.09.2026 16:10
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 937 משרות בישראל מ-22 מקורות · A=16 B=17 J=10 P=4 C=143
+נסרקו 936 משרות בישראל מ-22 מקורות · A=16 B=17 J=11 P=4 C=143
 
 ## 🎯 בקרת כיסוי
 
@@ -10,8 +10,10 @@
 - Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Texas Instruments] Field Applications Engineering Intern** — Raanana, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/field-applications-engineering-intern-at-texas-instruments-europe-4469719139
 
 ---
 ### מצב מקורות
@@ -29,7 +31,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 488 משרות
+- LinkedIn (מאגד — כל החברות): 494 משרות
 - Marvell (Workday): 7 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
