@@ -1,4 +1,4 @@
-# ChipWatch — עדכון 27.09.2026 01:56
+# ChipWatch — עדכון 27.09.2026 08:24
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
@@ -12,10 +12,6 @@
 
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-
-## ❌ נסגרו (1)
-
-- [Texas Instruments] Field Applications Engineering Intern
 
 ---
 ### מצב מקורות
@@ -33,7 +29,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 492 משרות
+- LinkedIn (מאגד — כל החברות): 491 משרות
 - Marvell (Workday): 7 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
