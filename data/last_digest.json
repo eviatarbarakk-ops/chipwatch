@@ -1,10 +1,10 @@
 {
- "subject": "⚠️ ChipWatch · אזהרת כיסוי",
- "body": "⏱ מצב מעודכן ל-27.09.2026 17:02\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 16\n   📘 סטודנט / חומרה-EE: 18\n   🟠 ג'וניור — משרה מלאה: 10\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 142\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (27.09.2026 17:02), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "🔔 ChipWatch · משרה נסגרה",
+ "body": "⏱ מצב מעודכן ל-27.09.2026 22:47\n\n⚡ יש שינוי במשרות:\n\n❌ נסגרה: [Texas Instruments] Field Applications Engineering Intern\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 16\n   📘 סטודנט / חומרה-EE: 18\n   🟠 ג'וניור — משרה מלאה: 11\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 142\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (27.09.2026 22:47), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Applied Materials, Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
- "tags": "warning",
- "run_id": "27-09-2026_1702",
- "created": "27.09.2026 17:02",
+ "tags": "rotating_light",
+ "run_id": "27-09-2026_2247",
+ "created": "27.09.2026 22:47",
  "attach": "report.html"
 }
