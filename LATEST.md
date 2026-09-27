@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 27.09.2026 08:24
+# ChipWatch — עדכון 27.09.2026 17:02
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 940 משרות בישראל מ-22 מקורות · A=16 B=17 J=10 P=4 C=143
+נסרקו 929 משרות בישראל מ-22 מקורות · A=16 B=18 J=10 P=4 C=142
 
 ## 🎯 בקרת כיסוי
 
@@ -12,6 +12,10 @@
 
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
+
+## ❌ נסגרו (1)
+
+- [Google] Junior RTL Design Engineer, Google Cloud
 
 ---
 ### מצב מקורות
@@ -28,11 +32,11 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 21 משרות
+- Intel (Workday): 19 משרות
 - LinkedIn (מאגד — כל החברות): 491 משרות
 - Marvell (Workday): 7 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 151 משרות
+- Mobileye (Lever): 145 משרות
 - NVIDIA (Workday sitemap — חלקי): 2 משרות
 - NVIDIA (jobs.nvidia.com): 425 משרות
 - Qualcomm (Eightfold): 37 משרות
