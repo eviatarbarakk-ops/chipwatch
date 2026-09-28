@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 28.09.2026 02:06
+# ChipWatch — עדכון 28.09.2026 08:31
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 925 משרות בישראל מ-22 מקורות · A=16 B=18 J=11 P=4 C=142
+נסרקו 928 משרות בישראל מ-22 מקורות · A=16 B=18 J=10 P=4 C=141
 
 ## 🎯 בקרת כיסוי
 
@@ -13,15 +13,9 @@
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
 
-## ❌ נסגרו (7)
+## ❌ נסגרו (1)
 
-- [Arago] Mixed-Signal IC Design Engineer
-- [Gotfriends] Verification Engineer
-- [Gotfriends] Board design
-- [AWS Annapurna] Verification Engineer
-- [AWS Annapurna] Technical Leader Physical Design
-- [Rafael] Layout Designer
-- [Quantum Machines] Validation Engineer- Quantum Control Systems
+- [KLA] Board Design Engineer
 
 ---
 ### מצב מקורות
@@ -39,7 +33,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 483 משרות
+- LinkedIn (מאגד — כל החברות): 484 משרות
 - Marvell (Workday): 7 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 145 משרות
