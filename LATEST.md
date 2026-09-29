@@ -1,24 +1,25 @@
-# ChipWatch — עדכון 28.09.2026 19:47
+# ChipWatch — עדכון 29.09.2026 03:24
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 932 משרות בישראל מ-22 מקורות · A=16 B=20 J=11 P=4 C=142
+נסרקו 946 משרות בישראל מ-22 מקורות · A=16 B=21 J=10 P=4 C=143
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 11/21 (יעד 10)
-- Tier-1 שלא הופיעו: Applied Materials, Infineon, NXP, Renesas, Synopsys
+- Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Applied Materials] Industrial Engineer - Student** — Rehovot, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/industrial-engineer-student-at-applied-materials-israel-4470893553
 
-## ❌ נסגרו (4)
+## ❌ נסגרו (3)
 
-- [NVIDIA] Chip Design Verification Engineer
-- [NVIDIA] Physical Design Engineer
-- [NVIDIA] Chip Design Engineer
-- [SolarEdge] Analog Hardware Team Leader
+- [Dialog] Chip Design Engineer
+- [Anyon Systems Inc.] Quantum Calibration & Benchmarking Engineer (Quantum Processor)
+- [Qarakal Quantum] Quantum Theory and Simulation Scientist
 
 ---
 ### מצב מקורות
@@ -35,12 +36,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 22 משרות
-- LinkedIn (מאגד — כל החברות): 487 משרות
+- Intel (Workday): 21 משרות
+- LinkedIn (מאגד — כל החברות): 490 משרות
 - Marvell (Workday): 7 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 142 משרות
-- NVIDIA (Workday sitemap — חלקי): 8 משרות
+- Mobileye (Lever): 141 משרות
+- NVIDIA (Workday sitemap — חלקי): 19 משרות
 - NVIDIA (jobs.nvidia.com): 425 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
