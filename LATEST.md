@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 30.09.2026 17:58
+# ChipWatch — עדכון 30.09.2026 23:50
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 945 משרות בישראל מ-22 מקורות · A=16 B=19 J=10 P=4 C=145
+נסרקו 944 משרות בישראל מ-22 מקורות · A=16 B=18 J=10 P=4 C=143
 
 ## 🎯 בקרת כיסוי
 
@@ -10,12 +10,19 @@
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## 🆕 2 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Marvell] Signal Integrity Intern** — Yokneam · מתאים ישירות
-  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604464
-- **[Marvell] Design Verification - Intern** — Petah-Tikva · מתאים ישירות
-  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/Design-Verification---Intern_2604481-1
+
+## ❌ נסגרו (8)
+
+- [NVIDIA] Ic Test Program Validation And Verification Engineer
+- [NVIDIA] Chip Design Engineer
+- [NVIDIA] Physical Design Engineer
+- [NVIDIA] Hardware Board Design Engineer
+- [NVIDIA] Firmware Design Engineer
+- [NVIDIA] Chip Design Verification Engineer
+- [Google] Junior RTL Design Engineer, Google Cloud
+- [NVIDIA] Automation Infrastructure Student
 
 ---
 ### מצב מקורות
@@ -36,8 +43,8 @@
 - LinkedIn (מאגד — כל החברות): 500 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 153 משרות
-- NVIDIA (Workday sitemap — חלקי): 11 משרות
+- Mobileye (Lever): 152 משרות
+- NVIDIA (Workday sitemap — חלקי): 9 משרות
 - NVIDIA (jobs.nvidia.com): 417 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
