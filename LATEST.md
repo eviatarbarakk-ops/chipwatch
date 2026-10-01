@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 01.10.2026 18:29
+# ChipWatch — עדכון 02.10.2026 00:04
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 938 משרות בישראל מ-22 מקורות · A=16 B=19 J=9 P=4 C=144
+נסרקו 936 משרות בישראל מ-22 מקורות · A=16 B=18 J=10 P=3 C=146
 
 ## 🎯 בקרת כיסוי
 
@@ -13,12 +13,11 @@
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
 
-## ❌ נסגרו (4)
+## ❌ נסגרו (3)
 
-- [Siemens EDA] Student position - Engineer for Applications Team
-- [Altera] Post-si LAB support
-- [Texas Instruments] Field Applications Engineering Intern
-- [Yael Korentec Technologies] FPGA Verification Engineer
+- [NVIDIA] Physical Design Engineer
+- [NVIDIA] Firmware Design Engineer
+- [CEVA] Formal verification engineer
 
 ---
 ### מצב מקורות
@@ -35,12 +34,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 22 משרות
-- LinkedIn (מאגד — כל החברות): 495 משרות
+- Intel (Workday): 20 משרות
+- LinkedIn (מאגד — כל החברות): 497 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
-- NVIDIA (Workday sitemap — חלקי): 8 משרות
+- NVIDIA (Workday sitemap — חלקי): 6 משרות
 - NVIDIA (jobs.nvidia.com): 416 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
