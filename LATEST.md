@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 02.10.2026 17:46
+# ChipWatch — עדכון 02.10.2026 23:47
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 933 משרות בישראל מ-22 מקורות · A=15 B=22 J=9 P=3 C=143
+נסרקו 928 משרות בישראל מ-22 מקורות · A=15 B=23 J=10 P=4 C=143
 
 ## 🎯 בקרת כיסוי
 
@@ -10,18 +10,18 @@
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## 🆕 2 משרות סטודנט חדשות
+## 🆕 1 משרות סטודנט חדשות
 
-- **[Qualcomm] FY27 Intern - Digital Design Intern - Hod Hasharon** — Hod HaSharon, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/fy27-intern-digital-design-intern-hod-hasharon-at-qualcomm-4473341603
-- **[Qualcomm] FY27 Intern - SW Engineering Intern - Haifa** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/fy27-intern-sw-engineering-intern-haifa-at-qualcomm-4473344558
+- **[Google] Hardware/Electrical Engineering BS/MS Intern, 2027** — Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/hardware-electrical-engineering-bs-ms-intern-2027-at-google-4473348906
 
-## ❌ נסגרו (3)
+## ❌ נסגרו (5)
 
-- [Intel] Software Student for x86 Validation Tools
-- [Google] Signal/Power Integrity Engineer, PhD Graduate
-- [Texas Instruments] Field Applications Engineering Intern
+- [Altera] Post Silicon and System Validation Engineer
+- [AWS Annapurna] Post Silicon Dev Engineer
+- [JobsSeek] ‫Hardware Verification Engineer
+- [NVIDIA] Physical Design Engineer
+- [NVIDIA] IC Test Lab Shift Specialist
 
 ---
 ### מצב מקורות
@@ -39,11 +39,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 20 משרות
-- LinkedIn (מאגד — כל החברות): 496 משרות
+- LinkedIn (מאגד — כל החברות): 494 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
-- NVIDIA (Workday sitemap — חלקי): 6 משרות
+- NVIDIA (Workday sitemap — חלקי): 5 משרות
 - NVIDIA (jobs.nvidia.com): 414 משרות
 - Qualcomm (Eightfold): 40 משרות
 - Sandisk (SmartRecruiters): 0 משרות

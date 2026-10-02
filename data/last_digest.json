@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · 2 משרות חדשות · 2 משרות נסגרו",
- "body": "⏱ מצב מעודכן ל-02.10.2026 17:46\n\n⚡ יש שינוי במשרות:\n\n🆕 [Qualcomm] FY27 Intern - Digital Design Intern - Hod Hasharon\n     Hod HaSharon · סטודנט — לא תכנון שבבים\n🆕 [Qualcomm] FY27 Intern - SW Engineering Intern - Haifa\n     Haifa · סטודנט — לא תכנון שבבים\n❌ נסגרה: [Intel] Software Student for x86 Validation Tools\n❌ נסגרה: [Texas Instruments] Field Applications Engineering Intern\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 15\n   📘 סטודנט / חומרה-EE: 22\n   🟠 ג'וניור — משרה מלאה: 9\n   🎓 דורש דוקטורט: 3\n   ⚪ לא מסומן סטודנט: 143\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (02.10.2026 17:46), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "🔔 ChipWatch · משרה חדשה אחת",
+ "body": "⏱ מצב מעודכן ל-02.10.2026 23:47\n\n⚡ יש שינוי במשרות:\n\n🆕 [Google] Hardware/Electrical Engineering BS/MS Intern, 2027\n     Haifa District · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 15\n   📘 סטודנט / חומרה-EE: 23\n   🟠 ג'וניור — משרה מלאה: 10\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 143\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (02.10.2026 23:47), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP, Renesas, Synopsys\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "rotating_light",
- "run_id": "02-10-2026_1746",
- "created": "02.10.2026 17:46",
+ "run_id": "02-10-2026_2347",
+ "created": "02.10.2026 23:47",
  "attach": "report.html"
 }
