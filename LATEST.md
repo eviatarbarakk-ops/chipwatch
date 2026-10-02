@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 02.10.2026 00:04
+# ChipWatch — עדכון 02.10.2026 08:47
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 936 משרות בישראל מ-22 מקורות · A=16 B=18 J=10 P=3 C=146
+נסרקו 935 משרות בישראל מ-22 מקורות · A=16 B=20 J=9 P=3 C=143
 
 ## 🎯 בקרת כיסוי
 
@@ -10,13 +10,16 @@
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 2 משרות סטודנט חדשות
 
+- **[Qualcomm] FY27 Intern Sw Engineering Intern** — ישראל · סטודנט — לא תכנון שבבים
+  https://careers.qualcomm.com/careers/job/446721335989-fy27-intern-sw-engineering-intern-haifa-haifa-haifa-district-israel?domain=qualcomm.com
+- **[Qualcomm] FY27 Intern Digital Design Intern** — ישראל · סטודנט — לא תכנון שבבים
+  https://careers.qualcomm.com/careers/job/446721361544-fy27-intern-digital-design-intern-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com
 
-## ❌ נסגרו (3)
+## ❌ נסגרו (2)
 
-- [NVIDIA] Physical Design Engineer
-- [NVIDIA] Firmware Design Engineer
+- [Cisco] Junior DFT Engineer ETR Israel
 - [CEVA] Formal verification engineer
 
 ---
@@ -35,12 +38,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 20 משרות
-- LinkedIn (מאגד — כל החברות): 497 משרות
+- LinkedIn (מאגד — כל החברות): 498 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
 - NVIDIA (Workday sitemap — חלקי): 6 משרות
-- NVIDIA (jobs.nvidia.com): 416 משרות
-- Qualcomm (Eightfold): 37 משרות
+- NVIDIA (jobs.nvidia.com): 414 משרות
+- Qualcomm (Eightfold): 40 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
