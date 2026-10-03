@@ -1,4 +1,4 @@
-# ChipWatch — עדכון 03.10.2026 16:28
+# ChipWatch — עדכון 03.10.2026 22:16
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
@@ -13,9 +13,11 @@
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
 
-## ❌ נסגרו (1)
+## ❌ נסגרו (3)
 
-- [Google] Part-Time Research Scientist PhD Intern, 2027
+- [NVIDIA] Physical Design Engineer
+- [NVIDIA] Chip Design Verification Engineer
+- [NVIDIA] Firmware Design Engineer
 
 ---
 ### מצב מקורות
@@ -33,10 +35,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 20 משרות
-- LinkedIn (מאגד — כל החברות): 490 משרות
+- LinkedIn (מאגד — כל החברות): 492 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 150 משרות
+- Mobileye (Lever): 149 משרות
 - NVIDIA (Workday sitemap — חלקי): 1 משרות
 - NVIDIA (jobs.nvidia.com): 412 משרות
 - Qualcomm (Eightfold): 40 משרות
