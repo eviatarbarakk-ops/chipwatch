@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 02.10.2026 23:47
+# ChipWatch — עדכון 03.10.2026 08:24
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 928 משרות בישראל מ-22 מקורות · A=15 B=23 J=10 P=4 C=143
+נסרקו 933 משרות בישראל מ-22 מקורות · A=15 B=23 J=9 P=4 C=143
 
 ## 🎯 בקרת כיסוי
 
@@ -10,18 +10,13 @@
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Google] Hardware/Electrical Engineering BS/MS Intern, 2027** — Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/hardware-electrical-engineering-bs-ms-intern-2027-at-google-4473348906
 
-## ❌ נסגרו (5)
+## ❌ נסגרו (2)
 
-- [Altera] Post Silicon and System Validation Engineer
-- [AWS Annapurna] Post Silicon Dev Engineer
-- [JobsSeek] ‫Hardware Verification Engineer
-- [NVIDIA] Physical Design Engineer
-- [NVIDIA] IC Test Lab Shift Specialist
+- [Tower Semiconductor] Device Engineer Student
+- [AWS Annapurna] Technical Leader Physical Design
 
 ---
 ### מצב מקורות
@@ -39,12 +34,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 20 משרות
-- LinkedIn (מאגד — כל החברות): 494 משרות
+- LinkedIn (מאגד — כל החברות): 495 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
-- NVIDIA (Workday sitemap — חלקי): 5 משרות
-- NVIDIA (jobs.nvidia.com): 414 משרות
+- NVIDIA (Workday sitemap — חלקי): 1 משרות
+- NVIDIA (jobs.nvidia.com): 412 משרות
 - Qualcomm (Eightfold): 40 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
