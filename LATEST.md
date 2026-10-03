@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 03.10.2026 08:24
+# ChipWatch — עדכון 03.10.2026 16:28
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 933 משרות בישראל מ-22 מקורות · A=15 B=23 J=9 P=4 C=143
+נסרקו 924 משרות בישראל מ-22 מקורות · A=15 B=23 J=10 P=4 C=143
 
 ## 🎯 בקרת כיסוי
 
@@ -13,10 +13,9 @@
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
 
-## ❌ נסגרו (2)
+## ❌ נסגרו (1)
 
-- [Tower Semiconductor] Device Engineer Student
-- [AWS Annapurna] Technical Leader Physical Design
+- [Google] Part-Time Research Scientist PhD Intern, 2027
 
 ---
 ### מצב מקורות
@@ -34,7 +33,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 20 משרות
-- LinkedIn (מאגד — כל החברות): 495 משרות
+- LinkedIn (מאגד — כל החברות): 490 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
