@@ -286,7 +286,8 @@ def src_workday(name, company, host, tenant, site, queries, base):
     """Workday CXS search API (Marvell, Intel...)."""
     jobs, seen = [], set()
     for q in queries:
-        for offset in (0, 20, 40):
+        offset = 0
+        while offset < 1000:
             try:
                 d = json.loads(http_post_json(
                     f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
@@ -324,6 +325,7 @@ def src_workday(name, company, host, tenant, site, queries, base):
                 })
             if offset + 20 >= d.get("total", 0):
                 break
+            offset += 20
     return jobs
 
 def src_apple_newest():
@@ -647,7 +649,7 @@ def src_linkedin(cfg=None):
     keywords = _uniq_keep_order(LI_KEYWORDS + li_cfg.get("extra_keywords", []))
     companies = _uniq_keep_order(LI_COMPANIES + li_cfg.get("extra_companies", []))
     backfill_queries = _uniq_keep_order(LI_BACKFILL_QUERIES + li_cfg.get("backfill_queries", []))
-    starts = [int(s) for s in li_cfg.get("starts", [0, 10])]
+    starts = [int(s) for s in li_cfg.get("starts", [0, 10, 20])]
     seen, out = {}, []
     def absorb(items):
         for j in items:
@@ -669,17 +671,23 @@ def src_linkedin(cfg=None):
             time.sleep(LI_DELAY)
     for co in companies:
         for term in ("student", "intern"):
-            got = _li_query({"keywords": f"{co} {term}", "start": 0})
-            # keep only cards that really belong to the company we asked for
-            token = co.split()[0].lower()
-            got = [g for g in got
-                   if token in (g["company"] or "").lower() or token in g["title"].lower()]
-            absorb(got)
-            time.sleep(LI_DELAY)
+            for start in starts:
+                got = _li_query({"keywords": f"{co} {term}", "start": start})
+                # keep only cards that really belong to the company we asked for
+                token = co.split()[0].lower()
+                got = [g for g in got
+                       if token in (g["company"] or "").lower() or token in g["title"].lower()]
+                absorb(got)
+                if not got:
+                    break
+                time.sleep(LI_DELAY)
     for q in backfill_queries:
-        got = _li_query({"keywords": q, "start": 0})
-        absorb(got)
-        time.sleep(LI_DELAY)
+        for start in starts:
+            got = _li_query({"keywords": q, "start": start})
+            absorb(got)
+            if not got:
+                break
+            time.sleep(LI_DELAY)
     return out
 
 # --------------------------------------------------------------------------- #
@@ -1191,25 +1199,29 @@ def collect(cfg, verbose=False):
         j["company"] = canon_company(j.get("company"))
         j["title"] = clean_title(j.get("title"))
         j["location"] = normalize_location(j.get("location"))
-    # dedupe: first by key, then by (company, normalized title) to collapse
-    # multi-city variants of the same requisition (e.g. "X - Haifa" / "X - Tel Aviv")
-    # and the same job seen via both the employer's ATS and LinkedIn.
+    # dedupe: first by key. Then, only suppress LinkedIn cards when we already have
+    # the same company+title from a direct employer source.
+    #
+    # Important: do NOT collapse direct-source jobs by title alone. Companies often
+    # open multiple distinct requisitions with the same title, and collapsing them
+    # hides real openings.
     uniq = {}
     for j in jobs:
         uniq.setdefault(j["key"], j)
-    by_title = {}
+    has_direct_by_title = set()
     for j in uniq.values():
+        if j.get("source", "").startswith("LinkedIn"):
+            continue
         norm = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", j["title"].lower())).strip()
-        nk = (j["company"], norm)
-        prev = by_title.get(nk)
-        if prev is None:
-            by_title[nk] = j
-        else:
-            # Prefer the employer's own ATS over the LinkedIn aggregator: it
-            # carries weekly hours and scope, which LinkedIn does not.
-            if prev.get("source", "").startswith("LinkedIn") and not j.get("source", "").startswith("LinkedIn"):
-                by_title[nk] = j
-    return list(by_title.values()), status
+        has_direct_by_title.add((j["company"], norm))
+    out = []
+    for j in uniq.values():
+        if j.get("source", "").startswith("LinkedIn"):
+            norm = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", j["title"].lower())).strip()
+            if (j["company"], norm) in has_direct_by_title:
+                continue
+        out.append(j)
+    return out, status
 
 def main():
     ap = argparse.ArgumentParser()
@@ -1301,6 +1313,9 @@ def main():
     if cov_audit["critical_issues"]:
         print("  ⚠️ מקורות קריטיים חלשים/ריקים ברצף: " +
               "; ".join(s for s, _c, _z, _w in cov_audit["critical_issues"]))
+    closure_guard = (not cov_audit["active_ok"]) or bool(cov_audit["missing_tier1"]) or bool(cov_audit["critical_issues"])
+    if closure_guard:
+        print("  🛡️ השהיית סגירת משרות: איכות כיסוי לא יציבה בסריקה הזו")
 
     # pipeline detection (only for Cisco — expensive, cached)
     for j in jobs:
@@ -1331,6 +1346,10 @@ def main():
         if k in live_keys:
             if meta.get("miss_count"):
                 db[k]["miss_count"] = 0
+            continue
+        if closure_guard:
+            # Coverage is degraded (missing Tier-1 / weak critical source / direct-source
+            # target missed). Avoid declaring closures from partial visibility.
             continue
         # Some feeds are rolling windows (Apple shows only the 20 newest jobs), so a
         # job can vanish for one scan and come back. Require CLOSE_GRACE consecutive
