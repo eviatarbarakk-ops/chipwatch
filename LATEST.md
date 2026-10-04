@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 04.10.2026 18:08
+# ChipWatch — עדכון 04.10.2026 21:41
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1279 משרות בישראל מ-22 מקורות · A=18 B=30 J=10 P=8 C=201
+נסרקו 1284 משרות בישראל מ-22 מקורות · A=18 B=30 J=10 P=8 C=201
 
 ## 🎯 בקרת כיסוי
 
@@ -74,18 +74,8 @@
 - Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 5 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[AWS Annapurna] SW Automation Student, Annapurna Labs** — Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/sw-automation-student-annapurna-labs-at-amazon-web-services-aws-4455910198
-- **[AWS Annapurna] Software Development Student , Machine Learning Israel (MLIL) — Firmware** — Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/software-development-student-machine-learning-israel-mlil-%E2%80%94-firmware-at-amazon-web-services-aws-4464033350
-- **[Google] Hardware/Electrical Engineering BS/MS Intern, 2027** — Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/hardware-electrical-engineering-bs-ms-intern-2027-at-google-4473366173
-- **[IAI] Electrical Engineering Intern** — Lod, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/electrical-engineering-intern-at-iai-israel-aerospace-industries-4461811570
-- **[IAI] סטודנט/ית להנדסת חשמל ואלקטרוניקה** — Ashdod, South District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%9C%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%97%D7%A9%D7%9E%D7%9C-%D7%95%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%95%D7%A0%D7%99%D7%A7%D7%94-at-iai-israel-aerospace-industries-4470402443
 
 ---
 ### מצב מקורות
@@ -98,12 +88,12 @@
 - Ashby (sela): 0 משרות
 - Ashby (sierra): 0 משרות
 - Cisco (Phenom): 1 משרות
-- Greenhouse (asteralabs): 27 משרות
+- Greenhouse (asteralabs): 28 משרות
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 20 משרות
-- LinkedIn (מאגד — כל החברות): 707 משרות
+- Intel (Workday): 21 משרות
+- LinkedIn (מאגד — כל החברות): 711 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
