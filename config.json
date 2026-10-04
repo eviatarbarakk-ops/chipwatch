@@ -37,11 +37,20 @@
   ],
 
   "coverage": {
-    "_howto": "בקרת כיסוי אוטומטית + הרחבת מקורות. מגדירים חברות חובה, יעדי מינימום, ורשימות הרחבה למקורות ישירים ול-LinkedIn.",
+    "_howto": "בקרת כיסוי אוטומטית + הרחבת מקורות. מגדירים Tier-1, רשימת חברות חובה, יעדי מינימום, ורשימות הרחבה למקורות ישירים ול-LinkedIn.",
     "tier1_companies": [
       "Intel", "NVIDIA", "Apple", "Qualcomm", "Marvell", "Mobileye", "Micron",
       "AWS Annapurna", "Google", "Synopsys", "Cadence", "Tower Semiconductor",
       "Texas Instruments", "Infineon", "Renesas", "NXP", "Applied Materials", "KLA"
+    ],
+    "must_cover_companies": [
+      "Intel", "NVIDIA", "Apple", "Qualcomm", "Marvell", "Mobileye", "Micron",
+      "AWS Annapurna", "Google", "Synopsys", "Cadence", "Tower Semiconductor",
+      "Texas Instruments", "Infineon", "Renesas", "NXP", "Applied Materials", "KLA",
+      "AMD", "Broadcom", "MediaTek", "Hailo", "Vayyar", "Annapurna Labs",
+      "Siemens EDA", "Samsung Semiconductor", "Analog Devices", "Astera Labs",
+      "Altera", "CEVA", "NextSilicon", "Sandisk", "Western Digital",
+      "Quantum Machines", "proteanTecs", "Xsight Labs", "Elbit Systems", "IAI", "Rafael"
     ],
     "min_active_direct_sources": 10,
     "weak_source_threshold": 1,
@@ -61,7 +70,7 @@
     "extra_lever_boards": [],
     "extra_career_sitemaps": [],
     "linkedin": {
-      "starts": [0, 10],
+      "starts": [0, 10, 20],
       "extra_keywords": [
         "asic verification intern",
         "soc intern",

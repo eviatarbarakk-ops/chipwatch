@@ -286,7 +286,8 @@ def src_workday(name, company, host, tenant, site, queries, base):
     """Workday CXS search API (Marvell, Intel...)."""
     jobs, seen = [], set()
     for q in queries:
-        for offset in (0, 20, 40):
+        offset = 0
+        while offset < 1000:
             try:
                 d = json.loads(http_post_json(
                     f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
@@ -324,6 +325,7 @@ def src_workday(name, company, host, tenant, site, queries, base):
                 })
             if offset + 20 >= d.get("total", 0):
                 break
+            offset += 20
     return jobs
 
 def src_apple_newest():
@@ -645,9 +647,11 @@ def src_linkedin(cfg=None):
     cov = (cfg or {}).get("coverage", {})
     li_cfg = cov.get("linkedin", {})
     keywords = _uniq_keep_order(LI_KEYWORDS + li_cfg.get("extra_keywords", []))
-    companies = _uniq_keep_order(LI_COMPANIES + li_cfg.get("extra_companies", []))
+    companies = _uniq_keep_order(
+        LI_COMPANIES + li_cfg.get("extra_companies", []) + cov.get("must_cover_companies", [])
+    )
     backfill_queries = _uniq_keep_order(LI_BACKFILL_QUERIES + li_cfg.get("backfill_queries", []))
-    starts = [int(s) for s in li_cfg.get("starts", [0, 10])]
+    starts = [int(s) for s in li_cfg.get("starts", [0, 10, 20])]
     seen, out = {}, []
     def absorb(items):
         for j in items:
@@ -669,17 +673,23 @@ def src_linkedin(cfg=None):
             time.sleep(LI_DELAY)
     for co in companies:
         for term in ("student", "intern"):
-            got = _li_query({"keywords": f"{co} {term}", "start": 0})
-            # keep only cards that really belong to the company we asked for
-            token = co.split()[0].lower()
-            got = [g for g in got
-                   if token in (g["company"] or "").lower() or token in g["title"].lower()]
-            absorb(got)
-            time.sleep(LI_DELAY)
+            for start in starts:
+                got = _li_query({"keywords": f"{co} {term}", "start": start})
+                # keep only cards that really belong to the company we asked for
+                token = co.split()[0].lower()
+                got = [g for g in got
+                       if token in (g["company"] or "").lower() or token in g["title"].lower()]
+                absorb(got)
+                if not got:
+                    break
+                time.sleep(LI_DELAY)
     for q in backfill_queries:
-        got = _li_query({"keywords": q, "start": 0})
-        absorb(got)
-        time.sleep(LI_DELAY)
+        for start in starts:
+            got = _li_query({"keywords": q, "start": start})
+            absorb(got)
+            if not got:
+                break
+            time.sleep(LI_DELAY)
     return out
 
 # --------------------------------------------------------------------------- #
@@ -808,6 +818,7 @@ def save_source_health(health):
 def coverage_audit(jobs, status, cfg, health_prev):
     cov = cfg.get("coverage", {})
     tier1 = [canon_company(x) for x in cov.get("tier1_companies", [])]
+    must_cover = [canon_company(x) for x in cov.get("must_cover_companies", [])]
     min_direct = int(cov.get("min_active_direct_sources", 0) or 0)
     weak_threshold = int(cov.get("weak_source_threshold", 1) or 1)
     zero_streak_limit = int(cov.get("critical_zero_streak_limit", 2) or 2)
@@ -820,6 +831,19 @@ def coverage_audit(jobs, status, cfg, health_prev):
 
     present_companies = {canon_company(j.get("company")) for j in jobs if j.get("tier") != "D"}
     missing_tier1 = sorted([c for c in tier1 if c not in present_companies])
+    missing_must_cover = sorted([c for c in must_cover if c not in present_companies])
+
+    company_coverage = {}
+    for j in jobs:
+        if j.get("tier") == "D":
+            continue
+        co = canon_company(j.get("company"))
+        row = company_coverage.setdefault(co, {"direct": 0, "linkedin": 0, "total": 0})
+        if str(j.get("source", "")).startswith("LinkedIn"):
+            row["linkedin"] += 1
+        else:
+            row["direct"] += 1
+        row["total"] += 1
 
     health = {}
     weak_or_zero_critical = []
@@ -837,6 +861,8 @@ def coverage_audit(jobs, status, cfg, health_prev):
                       f"(יעד מינימום: {min_direct})")
     if missing_tier1:
         alerts.append("⚠️ חברות Tier-1 שלא הופיעו בריצה: " + ", ".join(missing_tier1))
+    if missing_must_cover:
+        alerts.append("🚨 חברות חובה שלא הופיעו בריצה: " + ", ".join(missing_must_cover))
     if weak_or_zero_critical:
         alerts.append("⚠️ מקורות קריטיים חלשים/ריקים ברצף: " +
                       "; ".join(f"{s} (count={c}, zero_streak={z}, weak_streak={w})"
@@ -847,6 +873,9 @@ def coverage_audit(jobs, status, cfg, health_prev):
         "min_direct": min_direct,
         "active_ok": active_ok,
         "missing_tier1": missing_tier1,
+        "missing_must_cover": missing_must_cover,
+        "must_cover_total": len(must_cover),
+        "company_coverage": company_coverage,
         "critical_issues": weak_or_zero_critical,
         "alerts": alerts,
         "health": health,
@@ -1067,11 +1096,15 @@ def render_html(jobs, new_keys, now, closed=None, run_id="", coverage=None):
     cov_box = ""
     if coverage:
         miss = coverage.get("missing_tier1") or []
+        miss_required = coverage.get("missing_must_cover") or []
         crit = coverage.get("critical_issues") or []
         lines = [f"🎯 כיסוי ישיר פעיל: {coverage.get('active_direct', 0)}/{coverage.get('total_direct', 0)}"]
         if coverage.get("min_direct"):
             lines[0] += f" (יעד מינימום: {coverage.get('min_direct')})"
         lines.append("🏢 Tier-1 שלא הופיעו: " + (", ".join(miss) if miss else "אין"))
+        if coverage.get("must_cover_total"):
+            lines.append("📌 חברות חובה שלא הופיעו: " +
+                         (", ".join(miss_required) if miss_required else "אין"))
         if crit:
             lines.append("🚨 מקורות קריטיים חלשים/ריקים ברצף: " +
                          "; ".join(f"{s} (count={c})" for s, c, _z, _w in crit))
@@ -1191,25 +1224,29 @@ def collect(cfg, verbose=False):
         j["company"] = canon_company(j.get("company"))
         j["title"] = clean_title(j.get("title"))
         j["location"] = normalize_location(j.get("location"))
-    # dedupe: first by key, then by (company, normalized title) to collapse
-    # multi-city variants of the same requisition (e.g. "X - Haifa" / "X - Tel Aviv")
-    # and the same job seen via both the employer's ATS and LinkedIn.
+    # dedupe: first by key. Then, only suppress LinkedIn cards when we already have
+    # the same company+title from a direct employer source.
+    #
+    # Important: do NOT collapse direct-source jobs by title alone. Companies often
+    # open multiple distinct requisitions with the same title, and collapsing them
+    # hides real openings.
     uniq = {}
     for j in jobs:
         uniq.setdefault(j["key"], j)
-    by_title = {}
+    has_direct_by_title = set()
     for j in uniq.values():
+        if j.get("source", "").startswith("LinkedIn"):
+            continue
         norm = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", j["title"].lower())).strip()
-        nk = (j["company"], norm)
-        prev = by_title.get(nk)
-        if prev is None:
-            by_title[nk] = j
-        else:
-            # Prefer the employer's own ATS over the LinkedIn aggregator: it
-            # carries weekly hours and scope, which LinkedIn does not.
-            if prev.get("source", "").startswith("LinkedIn") and not j.get("source", "").startswith("LinkedIn"):
-                by_title[nk] = j
-    return list(by_title.values()), status
+        has_direct_by_title.add((j["company"], norm))
+    out = []
+    for j in uniq.values():
+        if j.get("source", "").startswith("LinkedIn"):
+            norm = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", j["title"].lower())).strip()
+            if (j["company"], norm) in has_direct_by_title:
+                continue
+        out.append(j)
+    return out, status
 
 def main():
     ap = argparse.ArgumentParser()
@@ -1227,6 +1264,7 @@ def main():
         cfg = json.load(f)
     cfg.setdefault("coverage", {})
     cfg["coverage"].setdefault("tier1_companies", [])
+    cfg["coverage"].setdefault("must_cover_companies", [])
     cfg["coverage"].setdefault("min_active_direct_sources", 0)
     cfg["coverage"].setdefault("weak_source_threshold", 1)
     cfg["coverage"].setdefault("critical_zero_streak_limit", 2)
@@ -1298,9 +1336,19 @@ def main():
           + (f" (יעד: {cov_audit['min_direct']})" if cov_audit["min_direct"] else ""))
     if cov_audit["missing_tier1"]:
         print("  ⚠️ חסרות Tier-1 בריצה: " + ", ".join(cov_audit["missing_tier1"]))
+    if cov_audit["missing_must_cover"]:
+        print("  🚨 חסרות חברות חובה בריצה: " + ", ".join(cov_audit["missing_must_cover"]))
     if cov_audit["critical_issues"]:
         print("  ⚠️ מקורות קריטיים חלשים/ריקים ברצף: " +
               "; ".join(s for s, _c, _z, _w in cov_audit["critical_issues"]))
+    closure_guard = (
+        (not cov_audit["active_ok"])
+        or bool(cov_audit["missing_tier1"])
+        or bool(cov_audit["missing_must_cover"])
+        or bool(cov_audit["critical_issues"])
+    )
+    if closure_guard:
+        print("  🛡️ השהיית סגירת משרות: איכות כיסוי לא יציבה בסריקה הזו")
 
     # pipeline detection (only for Cisco — expensive, cached)
     for j in jobs:
@@ -1331,6 +1379,10 @@ def main():
         if k in live_keys:
             if meta.get("miss_count"):
                 db[k]["miss_count"] = 0
+            continue
+        if closure_guard:
+            # Coverage is degraded (missing Tier-1 / weak critical source / direct-source
+            # target missed). Avoid declaring closures from partial visibility.
             continue
         # Some feeds are rolling windows (Apple shows only the 20 newest jobs), so a
         # job can vanish for one scan and come back. Require CLOSE_GRACE consecutive
@@ -1373,12 +1425,21 @@ def main():
     lines.append(f"- מקורות ישירים פעילים: {cov_audit['active_direct']}/{cov_audit['total_direct']}"
                  + (f" (יעד {cov_audit['min_direct']})" if cov_audit["min_direct"] else ""))
     lines.append("- Tier-1 שלא הופיעו: " + (", ".join(cov_audit["missing_tier1"]) if cov_audit["missing_tier1"] else "אין"))
+    if cov_audit["must_cover_total"]:
+        lines.append("- חברות חובה שלא הופיעו: " +
+                     (", ".join(cov_audit["missing_must_cover"]) if cov_audit["missing_must_cover"] else "אין"))
     if cov_audit["critical_issues"]:
         lines.append("- מקורות קריטיים חלשים/ריקים ברצף: " +
                      "; ".join(f"{s} (count={c}, zero={z}, weak={w})"
                                for s, c, z, w in cov_audit["critical_issues"]))
     else:
         lines.append("- מקורות קריטיים חלשים/ריקים ברצף: אין")
+    rows = sorted((cov_audit.get("company_coverage") or {}).items())
+    if rows:
+        lines.append("")
+        lines.append("### כיסוי פר חברה")
+        for co, meta in rows:
+            lines.append(f"- {co}: סה\"כ {meta.get('total', 0)} · ישיר {meta.get('direct', 0)} · LinkedIn {meta.get('linkedin', 0)}")
     lines.append("")
     if relevant_new:
         lines.append(f"## 🆕 {len(relevant_new)} משרות סטודנט חדשות\n")
@@ -1450,6 +1511,9 @@ def main():
              f"   מקורות ישירים פעילים: {cov_audit['active_direct']}/{cov_audit['total_direct']}"
              + (f" (יעד {cov_audit['min_direct']})" if cov_audit["min_direct"] else ""),
              "   Tier-1 שלא הופיעו: " + (", ".join(cov_audit["missing_tier1"]) if cov_audit["missing_tier1"] else "אין"),
+             ("   חברות חובה שלא הופיעו: " +
+             (", ".join(cov_audit["missing_must_cover"]) if cov_audit["missing_must_cover"] else "אין"))
+             if cov_audit["must_cover_total"] else "   חברות חובה שלא הופיעו: לא הוגדר",
              "",
              "📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.",
              "   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.",
