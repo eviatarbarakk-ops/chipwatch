@@ -1983,9 +1983,9 @@
   "company": "AWS Annapurna",
   "url": "https://il.linkedin.com/jobs/view/post-silicon-dev-engineer-at-amazon-web-services-aws-4464644587",
   "tier": "C",
-  "miss_count": 9,
-  "closed_notified": true,
-  "closed_at": "02.10.2026 23:47"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "LI|4471817390": {
   "first_seen": "25.09.2026 08:03",
@@ -2739,6 +2739,13 @@
   "title": "System Integration Engineer, SERDES",
   "company": "AWS Annapurna",
   "url": "https://il.linkedin.com/jobs/view/system-integration-engineer-serdes-at-amazon-web-services-aws-4456341914",
+  "tier": "C"
+ },
+ "LI|4474238922": {
+  "first_seen": "05.10.2026 10:15",
+  "title": "Radio Frequency Design Engineer",
+  "company": "NoCompany1",
+  "url": "https://il.linkedin.com/jobs/view/radio-frequency-design-engineer-at-nocompany1-4474238922",
   "tier": "C"
  }
 }
