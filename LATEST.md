@@ -1,18 +1,18 @@
-# ChipWatch — עדכון 05.10.2026 16:43
+# ChipWatch — עדכון 05.10.2026 19:14
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1269 משרות בישראל מ-22 מקורות · A=18 B=30 J=13 P=8 C=203
+נסרקו 1288 משרות בישראל מ-22 מקורות · A=18 B=27 J=11 P=8 C=202
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 10/21 (יעד 10)
+- מקורות ישירים פעילים: 11/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 31 · ישיר 0 · LinkedIn 31
+- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -33,13 +33,13 @@
 - DSIT SOLUTIONS Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 3 · ישיר 0 · LinkedIn 3
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Elbit Systems: סה"כ 10 · ישיר 0 · LinkedIn 10
+- Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 23 · ישיר 0 · LinkedIn 23
+- Google: סה"כ 21 · ישיר 0 · LinkedIn 21
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
-- Intel: סה"כ 7 · ישיר 0 · LinkedIn 7
+- Intel: סה"כ 6 · ישיר 6 · LinkedIn 0
 - JobsSeek: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
@@ -53,8 +53,9 @@
 - NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Ogen MedTech HR: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Optima Design Automation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 12 · ישיר 8 · LinkedIn 4
+- Qualcomm: סה"כ 10 · ישיר 8 · LinkedIn 2
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Art: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 6 · ישיר 0 · LinkedIn 6
@@ -78,12 +79,8 @@
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 2 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Intel] Haifa Lab technician - Student** — Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/haifa-lab-technician-student-at-intel-4474220052
-- **[Intel] Practical Engineering Student - Kiryat Gat** — Kiryat Gat, South District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/practical-engineering-student-kiryat-gat-at-intel-4471538512
 
 ---
 ### מצב מקורות
@@ -100,12 +97,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 704 משרות
+- Intel (Workday): 21 משרות
+- LinkedIn (מאגד — כל החברות): 711 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 149 משרות
-- NVIDIA (Workday sitemap — חלקי): 14 משרות
+- Mobileye (Lever): 150 משרות
+- NVIDIA (Workday sitemap — חלקי): 13 משרות
 - NVIDIA (jobs.nvidia.com): 409 משרות
 - Qualcomm (Eightfold): 40 משרות
 - Sandisk (SmartRecruiters): 0 משרות
