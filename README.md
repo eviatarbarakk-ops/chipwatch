@@ -101,6 +101,8 @@ python3 chipwatch.py -v           # פירוט לפי מקור
 1. צור repo פרטי, העלה את תיקיית `chipwatch/`
 2. Settings → Secrets → הוסף את הסודות (למשל `NTFY_TOPIC`)
 3. הקובץ `.github/workflows/chipwatch.yml` כבר מוכן — הוא רץ **כל 30 דקות**
+   ובנוסף `.github/workflows/chipwatch-watchdog.yml` בודק כל 10 דקות ומפעיל fallback
+   אוטומטי אם לא הייתה ריצה מעל ~70 דקות.
 4. חשוב: ה-DB (`data/jobs_db.json`) נשמר ב-commit אוטומטי בתוך ה-workflow
 
 ### אופציה ב': cron על מחשב / Raspberry Pi
