@@ -1,0 +1,64 @@
+name: ChipWatch — watchdog
+
+on:
+  schedule:
+    # בדיקה כל 10 דקות אם ה-scheduler פספס את workflow הסריקה.
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger fallback run if stale
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const workflow_id = "chipwatch.yml";
+            const staleMinutes = 70;
+
+            const { data } = await github.rest.actions.listWorkflowRuns({
+              owner,
+              repo,
+              workflow_id,
+              branch: "main",
+              per_page: 20,
+            });
+
+            if (!data.workflow_runs.length) {
+              core.warning("לא נמצאו ריצות קודמות; מפעיל הרצה ידנית ראשונה.");
+              await github.rest.actions.createWorkflowDispatch({
+                owner,
+                repo,
+                workflow_id,
+                ref: "main",
+              });
+              return;
+            }
+
+            const latest = data.workflow_runs[0];
+            const latestAt = Date.parse(latest.created_at);
+            const ageMinutes = (Date.now() - latestAt) / 60000;
+
+            core.info(`Last run: #${latest.run_number} (${latest.event}, ${latest.status}) at ${latest.created_at}`);
+            core.info(`Age: ${ageMinutes.toFixed(1)} minutes (threshold ${staleMinutes})`);
+
+            if (ageMinutes <= staleMinutes) {
+              core.info("✅ schedule נראה תקין; לא נדרשת פעולה.");
+              return;
+            }
+
+            core.warning("⚠️ זוהתה השהיה בלו\"ז; מפעיל fallback ידני.");
+            await github.rest.actions.createWorkflowDispatch({
+              owner,
+              repo,
+              workflow_id,
+              ref: "main",
+            });
+            core.info("✅ נשלחה בקשת workflow_dispatch ל-chipwatch.yml");
