@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 05.10.2026 01:03
+# ChipWatch — עדכון 05.10.2026 04:03
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1282 משרות בישראל מ-22 מקורות · A=18 B=30 J=10 P=8 C=203
+נסרקו 1285 משרות בישראל מ-22 מקורות · A=18 B=30 J=10 P=8 C=204
 
 ## 🎯 בקרת כיסוי
 
@@ -67,6 +67,7 @@
 - Sigal Dori (Tepper): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Silicom Ltd. - Connectivity Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SpearUAV: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Telsys Ltd. Electronic Engineering | טלסיס: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Tower Semiconductor: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Variscite LTD.: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -99,7 +100,7 @@
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
-- NVIDIA (Workday sitemap — חלקי): 3 משרות
+- NVIDIA (Workday sitemap — חלקי): 5 משרות
 - NVIDIA (jobs.nvidia.com): 411 משרות
 - Qualcomm (Eightfold): 40 משרות
 - Sandisk (SmartRecruiters): 0 משרות
