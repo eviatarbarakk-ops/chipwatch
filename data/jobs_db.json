@@ -1591,9 +1591,9 @@
   "company": "Google",
   "url": "https://il.linkedin.com/jobs/view/junior-rtl-design-engineer-google-cloud-at-google-4463898480",
   "tier": "J",
-  "miss_count": 3,
-  "closed_notified": true,
-  "closed_at": "04.10.2026 17:08"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "LI|4466512619": {
   "first_seen": "21.09.2026 15:30",
@@ -1881,9 +1881,9 @@
   "company": "Intel",
   "url": "https://il.linkedin.com/jobs/view/layout-student-at-intel-4463817627",
   "tier": "A",
-  "miss_count": 38,
-  "closed_notified": true,
-  "closed_at": "24.09.2026 23:01"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "LI|4469457947": {
   "first_seen": "23.09.2026 22:42",
@@ -2137,9 +2137,9 @@
   "company": "Apple",
   "url": "https://il.linkedin.com/jobs/view/experienced-soc-system-validation-engineer-at-apple-4462979848",
   "tier": "C",
-  "miss_count": 17,
-  "closed_notified": true,
-  "closed_at": "30.09.2026 08:39"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "LI|4469464207": {
   "first_seen": "29.09.2026 13:44",
@@ -2747,5 +2747,159 @@
   "company": "NoCompany1",
   "url": "https://il.linkedin.com/jobs/view/radio-frequency-design-engineer-at-nocompany1-4474238922",
   "tier": "C"
+ },
+ "Apple|200687183": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Analog Layout Automation Engineer",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200687183-1451/analog-layout-automation-engineer",
+  "tier": "C"
+ },
+ "NVIDIA|JR2020207": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Hardware Board Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Hardware-Board-Design-Engineer_JR2020207",
+  "tier": "C"
+ },
+ "mobileye|92113388-2b09-41dd-95d9-9291d4bb8648": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "ASIC Design Engineer",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/92113388-2b09-41dd-95d9-9291d4bb8648",
+  "tier": "C"
+ },
+ "LI|4473644040": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Verification Engineer",
+  "company": "Dialog",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-dialog-4473644040",
+  "tier": "C"
+ },
+ "LI|4405968389": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "CPU Circuit Design Engineer",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/cpu-circuit-design-engineer-at-intel-4405968389",
+  "tier": "C"
+ },
+ "LI|4473628598": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Chip Design Engineer",
+  "company": "Dialog",
+  "url": "https://il.linkedin.com/jobs/view/chip-design-engineer-at-dialog-4473628598",
+  "tier": "C"
+ },
+ "LI|4460019337": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Physical Design for PPA Optimization Engineer",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-for-ppa-optimization-engineer-at-intel-4460019337",
+  "tier": "C"
+ },
+ "LI|4359056956": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Physical Design (Backend) Technical Leader",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-backend-technical-leader-at-intel-4359056956",
+  "tier": "C"
+ },
+ "LI|4475568265": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Verification Engineer (37561)",
+  "company": "מרטנס | Mertens – מקבוצת מלם תים",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-37561-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4475568265",
+  "tier": "C"
+ },
+ "LI|4473639110": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Board Designer",
+  "company": "Dialog",
+  "url": "https://il.linkedin.com/jobs/view/board-designer-at-dialog-4473639110",
+  "tier": "C"
+ },
+ "LI|4462990737": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Experienced SoC System Validation Engineer",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/experienced-soc-system-validation-engineer-at-apple-4462990737",
+  "tier": "C"
+ },
+ "LI|4462977927": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Experienced SoC System Validation Engineer",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/experienced-soc-system-validation-engineer-at-apple-4462977927",
+  "tier": "C"
+ },
+ "LI|4405977266": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "CPU Circuit Design Engineer",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/cpu-circuit-design-engineer-at-intel-4405977266",
+  "tier": "C"
+ },
+ "LI|4475563802": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "System Validation Engineer",
+  "company": "DriveNets",
+  "url": "https://il.linkedin.com/jobs/view/system-validation-engineer-at-drivenets-4475563802",
+  "tier": "C"
+ },
+ "LI|4474220052": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Haifa Lab technician - Student",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/haifa-lab-technician-student-at-intel-4474220052",
+  "tier": "B"
+ },
+ "LI|4474285276": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Hardware Design Engineer (Board Design)",
+  "company": "Sales Experts Executive Recruiters",
+  "url": "https://il.linkedin.com/jobs/view/hardware-design-engineer-board-design-at-sales-experts-executive-recruiters-4474285276",
+  "tier": "C"
+ },
+ "LI|4475557700": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Board Design Engineer",
+  "company": "DriveNets",
+  "url": "https://il.linkedin.com/jobs/view/board-design-engineer-at-drivenets-4475557700",
+  "tier": "C"
+ },
+ "LI|4463511690": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Mechanical Design Engineer II",
+  "company": "SIG SAUER, Inc.",
+  "url": "https://il.linkedin.com/jobs/view/mechanical-design-engineer-ii-at-sig-sauer-inc-4463511690",
+  "tier": "C"
+ },
+ "LI|4463891489": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Junior RTL Design Engineer, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/junior-rtl-design-engineer-google-cloud-at-google-4463891489",
+  "tier": "J"
+ },
+ "LI|4473635997": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Junior SOC Analyst",
+  "company": "Experis Israel",
+  "url": "https://il.linkedin.com/jobs/view/junior-soc-analyst-at-experis-israel-4473635997",
+  "tier": "J"
+ },
+ "LI|4473623494": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "SOC Analyst Tier 1",
+  "company": "Confidential Careers",
+  "url": "https://il.linkedin.com/jobs/view/soc-analyst-tier-1-at-confidential-careers-4473623494",
+  "tier": "C"
+ },
+ "LI|4471538512": {
+  "first_seen": "05.10.2026 16:43",
+  "title": "Practical Engineering Student - Kiryat Gat",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/practical-engineering-student-kiryat-gat-at-intel-4471538512",
+  "tier": "B"
  }
 }
