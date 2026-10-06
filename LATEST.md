@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 06.10.2026 19:20
+# ChipWatch — עדכון 06.10.2026 23:25
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1280 משרות בישראל מ-22 מקורות · A=18 B=26 J=14 P=7 C=198
+נסרקו 1287 משרות בישראל מ-22 מקורות · A=17 B=26 J=14 P=7 C=198
 
 ## 🎯 בקרת כיסוי
 
@@ -37,7 +37,7 @@
 - Google: סה"כ 23 · ישיר 0 · LinkedIn 23
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 6 · ישיר 0 · LinkedIn 6
-- Intel: סה"כ 8 · ישיר 8 · LinkedIn 0
+- Intel: סה"כ 7 · ישיר 7 · LinkedIn 0
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
 - JobsSeek: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
@@ -77,10 +77,8 @@
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Elbit Systems] Student for the Control & Servo domain** — Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/student-for-the-control-servo-domain-at-elbit-systems-israel-4474088128
 
 ---
 ### מצב מקורות
@@ -97,8 +95,8 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 24 משרות
-- LinkedIn (מאגד — כל החברות): 707 משרות
+- Intel (Workday): 23 משרות
+- LinkedIn (מאגד — כל החברות): 714 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 152 משרות
