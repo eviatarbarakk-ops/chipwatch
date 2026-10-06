@@ -2922,5 +2922,26 @@
   "company": "CEVA",
   "url": "https://il.linkedin.com/jobs/view/cad-emulation-engineer-at-hillcrest-labs-acquired-by-ceva-4474001297",
   "tier": "C"
+ },
+ "mobileye|a63c9e92-7a60-4366-b853-ed3f33777abb": {
+  "first_seen": "06.10.2026 11:11",
+  "title": "Test Automation Developer- Student Position",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/a63c9e92-7a60-4366-b853-ed3f33777abb",
+  "tier": "B"
+ },
+ "Intel|/job/Israel-Haifa/Formal-Verification-Engineer_JR0287702": {
+  "first_seen": "06.10.2026 11:11",
+  "title": "Formal Verification Engineer",
+  "company": "Intel",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Formal-Verification-Engineer_JR0287702",
+  "tier": "C"
+ },
+ "LI|4476147791": {
+  "first_seen": "06.10.2026 11:11",
+  "title": "SOC Tier 2",
+  "company": "MalamTeam",
+  "url": "https://il.linkedin.com/jobs/view/soc-tier-2-at-malamteam-4476147791",
+  "tier": "C"
  }
 }
