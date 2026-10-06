@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 06.10.2026 01:47
+# ChipWatch — עדכון 06.10.2026 04:47
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1280 משרות בישראל מ-22 מקורות · A=18 B=26 J=13 P=8 C=203
+נסרקו 1279 משרות בישראל מ-22 מקורות · A=18 B=24 J=13 P=8 C=202
 
 ## 🎯 בקרת כיסוי
 
@@ -23,7 +23,7 @@
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
 - BIRD Aerosystems: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Broadcom: סה"כ 1 · ישיר 0 · LinkedIn 1
-- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
+- CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
 - CONTROP Precision Technologies Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cadence: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -46,17 +46,16 @@
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
-- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Mobileye: סה"כ 15 · ישיר 15 · LinkedIn 0
-- NVIDIA: סה"כ 47 · ישיר 47 · LinkedIn 0
+- NVIDIA: סה"כ 46 · ישיר 46 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Ogen MedTech HR: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Optima Design Automation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 10 · ישיר 8 · LinkedIn 2
+- Qualcomm: סה"כ 8 · ישיר 6 · LinkedIn 2
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Art: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 6 · ישיר 0 · LinkedIn 6
@@ -98,12 +97,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 702 משרות
+- LinkedIn (מאגד — כל החברות): 704 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
 - NVIDIA (Workday sitemap — חלקי): 14 משרות
-- NVIDIA (jobs.nvidia.com): 409 משרות
-- Qualcomm (Eightfold): 40 משרות
+- NVIDIA (jobs.nvidia.com): 408 משרות
+- Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות

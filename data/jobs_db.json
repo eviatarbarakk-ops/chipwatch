@@ -580,9 +580,9 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396048531-hardware-board-design-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 15,
-  "closed_notified": true,
-  "closed_at": "30.09.2026 23:50"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "NVIDIA|893392931372": {
   "first_seen": "20.09.2026 18:26",
@@ -2914,6 +2914,13 @@
   "title": "CAD/Emulation Engineer",
   "company": "CEVA",
   "url": "https://il.linkedin.com/jobs/view/cad-emulation-engineer-at-ceva-inc-4475847023",
+  "tier": "C"
+ },
+ "LI|4474001297": {
+  "first_seen": "06.10.2026 04:47",
+  "title": "CAD/Emulation Engineer",
+  "company": "CEVA",
+  "url": "https://il.linkedin.com/jobs/view/cad-emulation-engineer-at-hillcrest-labs-acquired-by-ceva-4474001297",
   "tier": "C"
  }
 }
