@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 06.10.2026 18:18
+# ChipWatch — עדכון 06.10.2026 19:20
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1282 משרות בישראל מ-22 מקורות · A=18 B=25 J=12 P=7 C=200
+נסרקו 1280 משרות בישראל מ-22 מקורות · A=18 B=26 J=14 P=7 C=198
 
 ## 🎯 בקרת כיסוי
 
@@ -12,7 +12,7 @@
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 28 · ישיר 0 · LinkedIn 28
+- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -26,15 +26,15 @@
 - CONTROP Precision Technologies Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 12 · ישיר 1 · LinkedIn 11
+- Cisco: סה"כ 11 · ישיר 1 · LinkedIn 10
 - Commit: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DSIT SOLUTIONS Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 3 · ישיר 0 · LinkedIn 3
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
+- Elbit Systems: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 21 · ישיר 0 · LinkedIn 21
+- Google: סה"כ 23 · ישיר 0 · LinkedIn 23
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Intel: סה"כ 8 · ישיר 8 · LinkedIn 0
@@ -45,10 +45,9 @@
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
-- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Mobileye: סה"כ 15 · ישיר 15 · LinkedIn 0
-- NVIDIA: סה"כ 46 · ישיר 46 · LinkedIn 0
+- NVIDIA: סה"כ 45 · ישיר 45 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -80,8 +79,8 @@
 
 ## 🆕 1 משרות סטודנט חדשות
 
-- **[Intel] Project Analyst Student** — ישראל, Jerusalem · סטודנט — לא תכנון שבבים
-  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Jerusalem/Project-Analyst-Student_JR0287840
+- **[Elbit Systems] Student for the Control & Servo domain** — Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/student-for-the-control-servo-domain-at-elbit-systems-israel-4474088128
 
 ---
 ### מצב מקורות
@@ -103,7 +102,7 @@
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 152 משרות
-- NVIDIA (Workday sitemap — חלקי): 17 משרות
+- NVIDIA (Workday sitemap — חלקי): 13 משרות
 - NVIDIA (jobs.nvidia.com): 408 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
