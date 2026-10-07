@@ -7,37 +7,37 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 40
+  "weak_streak": 41
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 71,
-  "weak_streak": 71
+  "zero_streak": 72,
+  "weak_streak": 72
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 71,
-  "weak_streak": 71
+  "zero_streak": 72,
+  "weak_streak": 72
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 71,
-  "weak_streak": 71
+  "zero_streak": 72,
+  "weak_streak": 72
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 71,
-  "weak_streak": 71
+  "zero_streak": 72,
+  "weak_streak": 72
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 71,
-  "weak_streak": 71
+  "zero_streak": 72,
+  "weak_streak": 72
  },
  "Cisco (Phenom)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 33
+  "weak_streak": 34
  },
  "Greenhouse (asteralabs)": {
   "last_count": 29,
@@ -46,18 +46,18 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 71,
-  "weak_streak": 71
+  "zero_streak": 72,
+  "weak_streak": 72
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 71,
-  "weak_streak": 71
+  "zero_streak": 72,
+  "weak_streak": 72
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 71,
-  "weak_streak": 71
+  "zero_streak": 72,
+  "weak_streak": 72
  },
  "Intel (Workday)": {
   "last_count": 24,
@@ -75,12 +75,12 @@
   "weak_streak": 0
  },
  "Mobileye (Lever)": {
-  "last_count": 158,
+  "last_count": 159,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 14,
+  "last_count": 13,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 59,
-  "weak_streak": 59
+  "zero_streak": 60,
+  "weak_streak": 60
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 71,
-  "weak_streak": 71
+  "zero_streak": 72,
+  "weak_streak": 72
  }
 }
