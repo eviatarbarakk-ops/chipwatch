@@ -1956,9 +1956,9 @@
   "company": "Tower Semiconductor",
   "url": "https://il.linkedin.com/jobs/view/industrial-engineering-student-at-tower-semiconductor-4469678172",
   "tier": "B",
-  "miss_count": 36,
-  "closed_notified": true,
-  "closed_at": "25.09.2026 08:03"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "LI|4471469147": {
   "first_seen": "24.09.2026 16:35",
@@ -2999,5 +2999,26 @@
   "company": "Elbit Systems",
   "url": "https://il.linkedin.com/jobs/view/student-for-the-control-servo-domain-at-elbit-systems-israel-4474088128",
   "tier": "B"
+ },
+ "Apple|200687696": {
+  "first_seen": "07.10.2026 16:04",
+  "title": "Wireless SoC Design Verification Engineer",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200687696-0881/wireless-soc-design-verification-engineer",
+  "tier": "C"
+ },
+ "NVIDIA|JR2022657": {
+  "first_seen": "07.10.2026 16:04",
+  "title": "IC Practical Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/IC-Practical-Engineer_JR2022657",
+  "tier": "C"
+ },
+ "LI|4476596439": {
+  "first_seen": "07.10.2026 16:04",
+  "title": "Junior VLSI/FPGA/Verification (GPA 90+, Universities only)",
+  "company": "Ethosia",
+  "url": "https://il.linkedin.com/jobs/view/junior-vlsi-fpga-verification-gpa-90%2B-universities-only-at-ethosia-4476596439",
+  "tier": "J"
  }
 }
