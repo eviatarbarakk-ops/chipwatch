@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 07.10.2026 03:51
+# ChipWatch — עדכון 07.10.2026 08:54
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1275 משרות בישראל מ-22 מקורות · A=17 B=26 J=14 P=8 C=199
+נסרקו 1279 משרות בישראל מ-22 מקורות · A=17 B=26 J=14 P=8 C=198
 
 ## 🎯 בקרת כיסוי
 
@@ -56,7 +56,7 @@
 - Ogen MedTech HR: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 7 · ישיר 6 · LinkedIn 1
+- Qualcomm: סה"כ 6 · ישיר 5 · LinkedIn 1
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Art: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 6 · ישיר 0 · LinkedIn 6
@@ -98,12 +98,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 708 משרות
+- LinkedIn (מאגד — כל החברות): 705 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 152 משרות
-- NVIDIA (Workday sitemap — חלקי): 12 משרות
-- NVIDIA (jobs.nvidia.com): 408 משרות
-- Qualcomm (Eightfold): 37 משרות
+- NVIDIA (Workday sitemap — חלקי): 11 משרות
+- NVIDIA (jobs.nvidia.com): 418 משרות
+- Qualcomm (Eightfold): 35 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
