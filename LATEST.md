@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 07.10.2026 22:19
+# ChipWatch — עדכון 07.10.2026 23:02
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1291 משרות בישראל מ-22 מקורות · A=19 B=25 J=13 P=8 C=200
+נסרקו 1280 משרות בישראל מ-22 מקורות · A=19 B=25 J=13 P=8 C=200
 
 ## 🎯 בקרת כיסוי
 
@@ -78,12 +78,8 @@
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 2 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Google] Junior CAD Engineer, University Graduate, Google Cloud** — Haifa District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/junior-cad-engineer-university-graduate-google-cloud-at-google-4475452638
-- **[Google] Junior CAD Engineer, University Graduate, Google Cloud** — Tel Aviv, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/junior-cad-engineer-university-graduate-google-cloud-at-google-4475467065
 
 ---
 ### מצב מקורות
@@ -101,11 +97,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 22 משרות
-- LinkedIn (מאגד — כל החברות): 710 משרות
+- LinkedIn (מאגד — כל החברות): 701 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 159 משרות
-- NVIDIA (Workday sitemap — חלקי): 7 משרות
+- NVIDIA (Workday sitemap — חלקי): 5 משרות
 - NVIDIA (jobs.nvidia.com): 418 משרות
 - Qualcomm (Eightfold): 35 משרות
 - Sandisk (SmartRecruiters): 0 משרות
