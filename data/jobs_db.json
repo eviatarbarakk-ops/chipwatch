@@ -2147,9 +2147,9 @@
   "company": "Apple",
   "url": "https://il.linkedin.com/jobs/view/hardware-engineering-student-at-apple-4469464207",
   "tier": "B",
-  "miss_count": 17,
-  "closed_notified": true,
-  "closed_at": "30.09.2026 08:39"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "Apple|200686347": {
   "first_seen": "29.09.2026 21:07",
@@ -3104,5 +3104,61 @@
   "company": "IAI",
   "url": "https://il.linkedin.com/jobs/view/pcb-layout-designer-at-iai-israel-aerospace-industries-4477109818",
   "tier": "C"
+ },
+ "NVIDIA|JR2015270": {
+  "first_seen": "08.10.2026 16:46",
+  "title": "Board Design Engineer NVLINK",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Board-Design-Engineer--NVLINK_JR2015270",
+  "tier": "C"
+ },
+ "mobileye|bbeb4626-09ea-4975-b5a2-56e4441b8784": {
+  "first_seen": "08.10.2026 16:46",
+  "title": "Algorithm SW Developer Student - Calibration Team",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/bbeb4626-09ea-4975-b5a2-56e4441b8784",
+  "tier": "B"
+ },
+ "LI|4455913309": {
+  "first_seen": "08.10.2026 16:46",
+  "title": "Chip Design Engineer, Graviton Chip Design Team",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/chip-design-engineer-graviton-chip-design-team-at-amazon-4455913309",
+  "tier": "C"
+ },
+ "LI|4455797191": {
+  "first_seen": "08.10.2026 16:46",
+  "title": "Verification Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-amazon-web-services-aws-4455797191",
+  "tier": "C"
+ },
+ "LI|4455905284": {
+  "first_seen": "08.10.2026 16:46",
+  "title": "Verification Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-amazon-4455905284",
+  "tier": "C"
+ },
+ "LI|4455783839": {
+  "first_seen": "08.10.2026 16:46",
+  "title": "Pre-Silicon Verification Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/pre-silicon-verification-engineer-at-amazon-4455783839",
+  "tier": "C"
+ },
+ "LI|4469442742": {
+  "first_seen": "08.10.2026 16:46",
+  "title": "Hardware Engineering Student",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/hardware-engineering-student-at-apple-4469442742",
+  "tier": "B"
+ },
+ "LI|4469621612": {
+  "first_seen": "08.10.2026 16:46",
+  "title": "Hardware Engineering Student",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/hardware-engineering-student-at-apple-4469621612",
+  "tier": "B"
  }
 }
