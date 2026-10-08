@@ -1,18 +1,18 @@
-# ChipWatch — עדכון 08.10.2026 20:33
+# ChipWatch — עדכון 08.10.2026 22:33
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1296 משרות בישראל מ-22 מקורות · A=19 B=27 J=13 P=8 C=202
+נסרקו 1281 משרות בישראל מ-22 מקורות · A=19 B=28 J=15 P=8 C=204
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 10/21 (יעד 10)
 - Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
+- AWS Annapurna: סה"כ 31 · ישיר 0 · LinkedIn 31
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -35,14 +35,13 @@
 - Ethosia: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 24 · ישיר 0 · LinkedIn 24
+- Google: סה"כ 26 · ישיר 0 · LinkedIn 26
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
-- Intel: סה"כ 5 · ישיר 5 · LinkedIn 0
+- Intel: סה"כ 7 · ישיר 0 · LinkedIn 7
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
 - JobsSeek: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Kela Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
@@ -78,10 +77,12 @@
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## 🆕 2 משרות סטודנט חדשות
 
-- **[Qualcomm] FY26 Intern - Camera Algorithm and Architecture Intern - Haifa** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/fy26-intern-camera-algorithm-and-architecture-intern-haifa-at-qualcomm-4475964201
+- **[AWS Annapurna] SW Automation Student, Annapurna Labs** — Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/sw-automation-student-annapurna-labs-at-amazon-web-services-aws-4477437288
+- **[Intel] Project Analyst Student** — Jerusalem District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/project-analyst-student-at-intel-4474952714
 
 ---
 ### מצב מקורות
@@ -98,11 +99,11 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 707 משרות
+- Intel (Workday): 0 משרות
+- LinkedIn (מאגד — כל החברות): 700 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 162 משרות
+- Mobileye (Lever): 160 משרות
 - NVIDIA (Workday sitemap — חלקי): 20 משרות
 - NVIDIA (jobs.nvidia.com): 414 משרות
 - Qualcomm (Eightfold): 36 משרות

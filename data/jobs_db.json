@@ -3195,5 +3195,40 @@
   "company": "Google",
   "url": "https://il.linkedin.com/jobs/view/power-delivery-design-engineer-google-cloud-at-google-4475986191",
   "tier": "C"
+ },
+ "NVIDIA|JR2027412": {
+  "first_seen": "08.10.2026 22:33",
+  "title": "VLSI Design Automation Software Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/VLSI-Design-Automation-Software-Engineer_JR2027412",
+  "tier": "C"
+ },
+ "LI|4477437288": {
+  "first_seen": "08.10.2026 22:33",
+  "title": "SW Automation Student, Annapurna Labs",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/sw-automation-student-annapurna-labs-at-amazon-web-services-aws-4477437288",
+  "tier": "B"
+ },
+ "LI|4474952714": {
+  "first_seen": "08.10.2026 22:33",
+  "title": "Project Analyst Student",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/project-analyst-student-at-intel-4474952714",
+  "tier": "B"
+ },
+ "LI|4474688243": {
+  "first_seen": "08.10.2026 22:33",
+  "title": "Formal Verification Engineer",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/formal-verification-engineer-at-intel-4474688243",
+  "tier": "C"
+ },
+ "LI|4474668923": {
+  "first_seen": "08.10.2026 22:33",
+  "title": "Formal Verification Engineer",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/formal-verification-engineer-at-intel-4474668923",
+  "tier": "C"
  }
 }
