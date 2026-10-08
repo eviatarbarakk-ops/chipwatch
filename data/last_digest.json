@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · 3 משרות חדשות",
- "body": "⏱ מצב מעודכן ל-08.10.2026 16:46\n\n⚡ יש שינוי במשרות:\n\n🆕 [Apple] Hardware Engineering Student\n     Jerusalem District · סטודנט — לא תכנון שבבים\n🆕 [Apple] Hardware Engineering Student\n     Herzliya · סטודנט — לא תכנון שבבים\n🆕 [Mobileye] Algorithm SW Developer Student - Calibration Team\n     Jerusalem · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 19\n   📘 סטודנט / חומרה-EE: 27\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 8\n   ⚪ לא מסומן סטודנט: 199\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (08.10.2026 16:46), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Cadence, Infineon, NXP, Renesas, Synopsys\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "🔔 ChipWatch · משרה חדשה אחת",
+ "body": "⏱ מצב מעודכן ל-08.10.2026 20:33\n\n⚡ יש שינוי במשרות:\n\n🆕 [Qualcomm] FY26 Intern - Camera Algorithm and Architecture Intern - Haifa\n     Haifa · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 19\n   📘 סטודנט / חומרה-EE: 27\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 8\n   ⚪ לא מסומן סטודנט: 202\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (08.10.2026 20:33), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Cadence, Infineon, NXP, Renesas, Synopsys\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "rotating_light",
- "run_id": "08-10-2026_1646",
- "created": "08.10.2026 16:46",
+ "run_id": "08-10-2026_2033",
+ "created": "08.10.2026 20:33",
  "attach": "report.html"
 }

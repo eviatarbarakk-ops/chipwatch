@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 08.10.2026 16:46
+# ChipWatch — עדכון 08.10.2026 20:33
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1301 משרות בישראל מ-22 מקורות · A=19 B=27 J=13 P=8 C=199
+נסרקו 1296 משרות בישראל מ-22 מקורות · A=19 B=27 J=13 P=8 C=202
 
 ## 🎯 בקרת כיסוי
 
@@ -12,7 +12,7 @@
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
+- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -49,19 +49,19 @@
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Mobileye: סה"כ 16 · ישיר 16 · LinkedIn 0
-- NVIDIA: סה"כ 48 · ישיר 48 · LinkedIn 0
+- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Ogen MedTech HR: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 7 · ישיר 6 · LinkedIn 1
+- Qualcomm: סה"כ 9 · ישיר 6 · LinkedIn 3
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Art: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Rafael: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SIG SAUER, Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 4 · ישיר 0 · LinkedIn 4
@@ -78,14 +78,10 @@
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 3 משרות סטודנט חדשות
+## 🆕 1 משרות סטודנט חדשות
 
-- **[Apple] Hardware Engineering Student** — Jerusalem District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/hardware-engineering-student-at-apple-4469442742
-- **[Apple] Hardware Engineering Student** — Herzliya, Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/hardware-engineering-student-at-apple-4469621612
-- **[Mobileye] Algorithm SW Developer Student - Calibration Team** — Jerusalem, ישראל · סטודנט — לא תכנון שבבים
-  https://jobs.eu.lever.co/mobileye/bbeb4626-09ea-4975-b5a2-56e4441b8784
+- **[Qualcomm] FY26 Intern - Camera Algorithm and Architecture Intern - Haifa** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/fy26-intern-camera-algorithm-and-architecture-intern-haifa-at-qualcomm-4475964201
 
 ---
 ### מצב מקורות
@@ -103,7 +99,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 711 משרות
+- LinkedIn (מאגד — כל החברות): 707 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 162 משרות

@@ -3160,5 +3160,40 @@
   "company": "Apple",
   "url": "https://il.linkedin.com/jobs/view/hardware-engineering-student-at-apple-4469621612",
   "tier": "B"
+ },
+ "NVIDIA|JR2027031": {
+  "first_seen": "08.10.2026 20:33",
+  "title": "Solution Validation Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Solution-Validation-Engineer_JR2027031",
+  "tier": "C"
+ },
+ "LI|4475961416": {
+  "first_seen": "08.10.2026 20:33",
+  "title": "Design Verification Engineer - Haifa",
+  "company": "Qualcomm",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-engineer%C2%A0-haifa-at-qualcomm-4475961416",
+  "tier": "C"
+ },
+ "LI|4469483161": {
+  "first_seen": "08.10.2026 20:33",
+  "title": "Electronics Engineer, PCB Design",
+  "company": "SIG SAUER, Inc.",
+  "url": "https://il.linkedin.com/jobs/view/electronics-engineer-pcb-design-at-sig-sauer-inc-4469483161",
+  "tier": "C"
+ },
+ "LI|4475964201": {
+  "first_seen": "08.10.2026 20:33",
+  "title": "FY26 Intern - Camera Algorithm and Architecture Intern - Haifa",
+  "company": "Qualcomm",
+  "url": "https://il.linkedin.com/jobs/view/fy26-intern-camera-algorithm-and-architecture-intern-haifa-at-qualcomm-4475964201",
+  "tier": "B"
+ },
+ "LI|4475986191": {
+  "first_seen": "08.10.2026 20:33",
+  "title": "Power Delivery Design Engineer, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/power-delivery-design-engineer-google-cloud-at-google-4475986191",
+  "tier": "C"
  }
 }
