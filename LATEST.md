@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 08.10.2026 03:16
+# ChipWatch — עדכון 08.10.2026 05:58
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1281 משרות בישראל מ-22 מקורות · A=19 B=25 J=15 P=8 C=201
+נסרקו 1284 משרות בישראל מ-22 מקורות · A=19 B=25 J=15 P=8 C=200
 
 ## 🎯 בקרת כיסוי
 
@@ -17,7 +17,7 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 9 · ישיר 6 · LinkedIn 3
+- Apple: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
@@ -55,7 +55,7 @@
 - Ogen MedTech HR: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 6 · ישיר 5 · LinkedIn 1
+- Qualcomm: סה"כ 7 · ישיר 6 · LinkedIn 1
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Art: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 6 · ישיר 0 · LinkedIn 6
@@ -76,6 +76,7 @@
 - Weebit Nano Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
+- kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
@@ -97,12 +98,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 22 משרות
-- LinkedIn (מאגד — כל החברות): 704 משרות
+- LinkedIn (מאגד — כל החברות): 713 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 159 משרות
 - NVIDIA (Workday sitemap — חלקי): 4 משרות
-- NVIDIA (jobs.nvidia.com): 418 משרות
-- Qualcomm (Eightfold): 35 משרות
+- NVIDIA (jobs.nvidia.com): 414 משרות
+- Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות

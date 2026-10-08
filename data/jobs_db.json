@@ -570,9 +570,9 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893396961728-ic-practical-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 42,
-  "closed_notified": true,
-  "closed_at": "23.09.2026 22:42"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "NVIDIA|893396048531": {
   "first_seen": "20.09.2026 18:26",
@@ -3075,6 +3075,13 @@
   "title": "SOC Analyst Tier 1 לארגון בריאות מוביל באזור המרכז",
   "company": "Jobist",
   "url": "https://il.linkedin.com/jobs/view/soc-analyst-tier-1-%D7%9C%D7%90%D7%A8%D7%92%D7%95%D7%9F-%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA-%D7%9E%D7%95%D7%91%D7%99%D7%9C-%D7%91%D7%90%D7%96%D7%95%D7%A8-%D7%94%D7%9E%D7%A8%D7%9B%D7%96-at-jobist-4474446681",
+  "tier": "C"
+ },
+ "Qualcomm|446720932891": {
+  "first_seen": "08.10.2026 05:58",
+  "title": "Design Engineer Hod Hasharon",
+  "company": "Qualcomm",
+  "url": "https://careers.qualcomm.com/careers/job/446720932891-design-engineer-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com",
   "tier": "C"
  }
 }
