@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 08.10.2026 09:21
+# ChipWatch — עדכון 08.10.2026 13:25
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1278 משרות בישראל מ-22 מקורות · A=19 B=25 J=15 P=8 C=199
+נסרקו 1301 משרות בישראל מ-22 מקורות · A=19 B=25 J=13 P=8 C=201
 
 ## 🎯 בקרת כיסוי
 
@@ -12,12 +12,12 @@
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 32 · ישיר 0 · LinkedIn 32
+- AWS Annapurna: סה"כ 31 · ישיר 0 · LinkedIn 31
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 6 · ישיר 6 · LinkedIn 0
+- Apple: סה"כ 7 · ישיר 7 · LinkedIn 0
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
@@ -35,10 +35,10 @@
 - Ethosia: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 26 · ישיר 0 · LinkedIn 26
+- Google: סה"כ 24 · ישיר 0 · LinkedIn 24
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
-- IAI: סה"כ 6 · ישיר 0 · LinkedIn 6
-- Intel: סה"כ 6 · ישיר 6 · LinkedIn 0
+- IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
+- Intel: סה"כ 6 · ישיר 5 · LinkedIn 1
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
 - JobsSeek: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -48,7 +48,7 @@
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Mobileye: סה"כ 15 · ישיר 15 · LinkedIn 0
-- NVIDIA: סה"כ 46 · ישיר 46 · LinkedIn 0
+- NVIDIA: סה"כ 47 · ישיר 47 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -85,7 +85,7 @@
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 11 משרות
+- Apple (חדשות בישראל): 12 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
@@ -97,12 +97,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 708 משרות
+- Intel (Workday): 20 משרות
+- LinkedIn (מאגד — כל החברות): 716 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 158 משרות
-- NVIDIA (Workday sitemap — חלקי): 4 משרות
+- Mobileye (Lever): 162 משרות
+- NVIDIA (Workday sitemap — חלקי): 17 משרות
 - NVIDIA (jobs.nvidia.com): 414 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
