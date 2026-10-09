@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 09.10.2026 05:30
+# ChipWatch — עדכון 09.10.2026 09:23
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1297 משרות בישראל מ-22 מקורות · A=19 B=29 J=15 P=8 C=206
+נסרקו 1303 משרות בישראל מ-22 מקורות · A=19 B=29 J=15 P=8 C=205
 
 ## 🎯 בקרת כיסוי
 
@@ -50,7 +50,6 @@
 - NVIDIA: סה"כ 53 · ישיר 53 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Ogen MedTech HR: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
@@ -76,10 +75,8 @@
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Qualcomm] FY26 Intern Camera Algorithm And Architecture Intern** — ישראל · סטודנט — לא תכנון שבבים
-  https://careers.qualcomm.com/careers/job/446717394546-fy26-intern-camera-algorithm-and-architecture-intern-haifa-haifa-haifa-district-israel?domain=qualcomm.com
 
 ---
 ### מצב מקורות
@@ -97,7 +94,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 697 משרות
+- LinkedIn (מאגד — כל החברות): 703 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 160 משרות
