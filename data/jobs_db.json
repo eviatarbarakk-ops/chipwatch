@@ -3230,5 +3230,47 @@
   "company": "Intel",
   "url": "https://il.linkedin.com/jobs/view/formal-verification-engineer-at-intel-4474668923",
   "tier": "C"
+ },
+ "NVIDIA|893391885651": {
+  "first_seen": "09.10.2026 05:30",
+  "title": "Software Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893391885651-software-verification-engineer-israel-raanana?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893394336806": {
+  "first_seen": "09.10.2026 05:30",
+  "title": "Board Design Engineer Nvlink",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893394336806-board-design-engineer-nvlink-israel-raanana?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893398063626": {
+  "first_seen": "09.10.2026 05:30",
+  "title": "Solution Validation Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398063626-solution-validation-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893398072067": {
+  "first_seen": "09.10.2026 05:30",
+  "title": "Vlsi Design Automation Software Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398072067-vlsi-design-automation-software-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "Qualcomm|446717394546": {
+  "first_seen": "09.10.2026 05:30",
+  "title": "FY26 Intern Camera Algorithm And Architecture Intern",
+  "company": "Qualcomm",
+  "url": "https://careers.qualcomm.com/careers/job/446717394546-fy26-intern-camera-algorithm-and-architecture-intern-haifa-haifa-haifa-district-israel?domain=qualcomm.com",
+  "tier": "B"
+ },
+ "Qualcomm|446721455859": {
+  "first_seen": "09.10.2026 05:30",
+  "title": "Design Verification Engineer%C2%A0",
+  "company": "Qualcomm",
+  "url": "https://careers.qualcomm.com/careers/job/446721455859-design-verification-engineer%C2%A0-haifa-haifa-haifa-district-israel?domain=qualcomm.com",
+  "tier": "C"
  }
 }
