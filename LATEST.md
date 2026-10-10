@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 10.10.2026 11:47
+# ChipWatch — עדכון 10.10.2026 16:37
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1281 משרות בישראל מ-22 מקורות · A=19 B=29 J=13 P=8 C=200
+נסרקו 1286 משרות בישראל מ-22 מקורות · A=19 B=28 J=13 P=8 C=202
 
 ## 🎯 בקרת כיסוי
 
@@ -50,6 +50,7 @@
 - NVIDIA: סה"כ 51 · ישיר 51 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Q-Factor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 12 · ישיר 9 · LinkedIn 3
@@ -93,7 +94,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 697 משרות
+- LinkedIn (מאגד — כל החברות): 702 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 160 משרות
