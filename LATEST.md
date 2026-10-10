@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 10.10.2026 04:02
+# ChipWatch — עדכון 10.10.2026 05:28
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1283 משרות בישראל מ-22 מקורות · A=19 B=28 J=13 P=8 C=204
+נסרקו 1298 משרות בישראל מ-22 מקורות · A=19 B=29 J=13 P=8 C=201
 
 ## 🎯 בקרת כיסוי
 
@@ -12,7 +12,7 @@
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
+- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -45,15 +45,14 @@
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
-- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Mobileye: סה"כ 16 · ישיר 16 · LinkedIn 0
-- NVIDIA: סה"כ 53 · ישיר 53 · LinkedIn 0
+- NVIDIA: סה"כ 52 · ישיר 52 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
+- Qualcomm: סה"כ 12 · ישיר 9 · LinkedIn 3
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Art: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 6 · ישיר 0 · LinkedIn 6
@@ -75,8 +74,10 @@
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Qualcomm] FY26 Intern Sw Architecture** — ישראל · סטודנט — לא תכנון שבבים
+  https://careers.qualcomm.com/careers/job/446719918906-fy26-intern-sw-architecture-hod-hasharon-israel-hod-hasharon-haifa-district-israel?domain=qualcomm.com
 
 ---
 ### מצב מקורות
@@ -94,12 +95,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 687 משרות
+- LinkedIn (מאגד — כל החברות): 702 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 160 משרות
-- NVIDIA (Workday sitemap — חלקי): 21 משרות
-- NVIDIA (jobs.nvidia.com): 421 משרות
+- NVIDIA (Workday sitemap — חלקי): 19 משרות
+- NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
