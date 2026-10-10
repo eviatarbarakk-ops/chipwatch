@@ -1,4 +1,4 @@
-# ChipWatch — עדכון 10.10.2026 21:01
+# ChipWatch — עדכון 10.10.2026 22:01
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
@@ -76,10 +76,8 @@
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Arm] AI/ML Hardware Design and Verification Intern Engineer** — Raanana, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/ai-ml-hardware-design-and-verification-intern-engineer-at-arm-4477233047
 
 ---
 ### מצב מקורות
