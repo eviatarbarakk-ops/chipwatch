@@ -1826,9 +1826,9 @@
   "company": "Marvell",
   "url": "https://il.linkedin.com/jobs/view/digital-ic-design-intern-at-marvell-technology-4468990645",
   "tier": "A",
-  "miss_count": 40,
-  "closed_notified": true,
-  "closed_at": "24.09.2026 07:59"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "LI|4470923919": {
   "first_seen": "23.09.2026 16:41",
@@ -3286,5 +3286,82 @@
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/job/446719918906-fy26-intern-sw-architecture-hod-hasharon-israel-hod-hasharon-haifa-district-israel?domain=qualcomm.com",
   "tier": "B"
+ },
+ "LI|4469766099": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "Physical design CAD engineer",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-cad-engineer-at-marvell-technology-4469766099",
+  "tier": "C"
+ },
+ "LI|4469760385": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "Physical design CAD engineer",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-cad-engineer-at-marvell-technology-4469760385",
+  "tier": "C"
+ },
+ "LI|4474052128": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "Digital IC Design- Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/digital-ic-design-intern-at-marvell-technology-4474052128",
+  "tier": "A"
+ },
+ "LI|4474041644": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "Digital IC Design- Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/digital-ic-design-intern-at-marvell-technology-4474041644",
+  "tier": "A"
+ },
+ "LI|4469750897": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "Design Verification Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4469750897",
+  "tier": "A"
+ },
+ "LI|4469761250": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "Design Verification Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4469761250",
+  "tier": "A"
+ },
+ "LI|4474055013": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "Digital IC Design- Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/digital-ic-design-intern-at-marvell-technology-4474055013",
+  "tier": "A"
+ },
+ "LI|4473476566": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "Physical Design Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-intern-at-marvell-technology-4473476566",
+  "tier": "A"
+ },
+ "LI|4472156740": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "Design Verification - Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4472156740",
+  "tier": "A"
+ },
+ "LI|4466247393": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "System Chip Validation Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/system-chip-validation-intern-at-marvell-technology-4466247393",
+  "tier": "A"
+ },
+ "LI|4472603140": {
+  "first_seen": "10.10.2026 10:02",
+  "title": "Signal Integrity Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/signal-integrity-intern-at-marvell-technology-4472603140",
+  "tier": "A"
  }
 }

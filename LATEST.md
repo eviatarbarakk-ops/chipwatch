@@ -1,18 +1,18 @@
-# ChipWatch — עדכון 10.10.2026 05:28
+# ChipWatch — עדכון 10.10.2026 10:02
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1298 משרות בישראל מ-22 מקורות · A=19 B=29 J=13 P=8 C=201
+נסרקו 1259 משרות בישראל מ-22 מקורות · A=22 B=29 J=13 P=8 C=203
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
+- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -38,16 +38,17 @@
 - Google: סה"כ 24 · ישיר 0 · LinkedIn 24
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
-- Intel: סה"כ 5 · ישיר 5 · LinkedIn 0
+- Intel: סה"כ 7 · ישיר 0 · LinkedIn 7
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
 - JobsSeek: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
+- Marvell: סה"כ 12 · ישיר 0 · LinkedIn 12
+- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Mobileye: סה"כ 16 · ישיר 16 · LinkedIn 0
-- NVIDIA: סה"כ 52 · ישיר 52 · LinkedIn 0
+- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -74,10 +75,26 @@
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## 🆕 9 משרות סטודנט חדשות
 
-- **[Qualcomm] FY26 Intern Sw Architecture** — ישראל · סטודנט — לא תכנון שבבים
-  https://careers.qualcomm.com/careers/job/446719918906-fy26-intern-sw-architecture-hod-hasharon-israel-hod-hasharon-haifa-district-israel?domain=qualcomm.com
+- **[Marvell] Digital IC Design- Intern** — Petah Tikva, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/digital-ic-design-intern-at-marvell-technology-4474052128
+- **[Marvell] Digital IC Design- Intern** — Petah Tikva, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/digital-ic-design-intern-at-marvell-technology-4474041644
+- **[Marvell] Design Verification Intern** — Yokneam Ilit, North District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4469750897
+- **[Marvell] Design Verification Intern** — Petah Tikva, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4469761250
+- **[Marvell] Digital IC Design- Intern** — Yokneam Ilit, North District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/digital-ic-design-intern-at-marvell-technology-4474055013
+- **[Marvell] Physical Design Intern** — Petah Tikva, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/physical-design-intern-at-marvell-technology-4473476566
+- **[Marvell] Design Verification - Intern** — Petah Tikva, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4472156740
+- **[Marvell] System Chip Validation Intern** — Petah Tikva, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/system-chip-validation-intern-at-marvell-technology-4466247393
+- **[Marvell] Signal Integrity Intern** — Yokneam Ilit, North District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/signal-integrity-intern-at-marvell-technology-4472603140
 
 ---
 ### מצב מקורות
@@ -94,12 +111,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 702 משרות
-- Marvell (Workday): 9 משרות
+- Intel (Workday): 0 משרות
+- LinkedIn (מאגד — כל החברות): 687 משרות
+- Marvell (Workday): 0 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 160 משרות
-- NVIDIA (Workday sitemap — חלקי): 19 משרות
+- NVIDIA (Workday sitemap — חלקי): 0 משרות
 - NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
