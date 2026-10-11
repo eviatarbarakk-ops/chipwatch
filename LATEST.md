@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 11.10.2026 17:14
+# ChipWatch — עדכון 11.10.2026 21:22
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1279 משרות בישראל מ-22 מקורות · A=20 B=28 J=13 P=8 C=206
+נסרקו 1272 משרות בישראל מ-22 מקורות · A=20 B=27 J=13 P=8 C=206
 
 ## 🎯 בקרת כיסוי
 
@@ -12,7 +12,8 @@
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
+- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
+- Altair Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -47,8 +48,8 @@
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
-- Mobileye: סה"כ 18 · ישיר 17 · LinkedIn 1
-- NVIDIA: סה"כ 50 · ישיר 50 · LinkedIn 0
+- Mobileye: סה"כ 17 · ישיר 17 · LinkedIn 0
+- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Partner: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -59,7 +60,7 @@
 - Quantum Machines: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Rafael: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SIG SAUER, Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 4 · ישיר 0 · LinkedIn 4
@@ -94,12 +95,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 695 משרות
+- Intel (Workday): 22 משרות
+- LinkedIn (מאגד — כל החברות): 694 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 157 משרות
-- NVIDIA (Workday sitemap — חלקי): 7 משרות
+- Mobileye (Lever): 154 משרות
+- NVIDIA (Workday sitemap — חלקי): 6 משרות
 - NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
