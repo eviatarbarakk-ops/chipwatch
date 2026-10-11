@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 11.10.2026 09:26
+# ChipWatch — עדכון 11.10.2026 10:24
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1282 משרות בישראל מ-22 מקורות · A=20 B=31 J=13 P=8 C=202
+נסרקו 1285 משרות בישראל מ-22 מקורות · A=20 B=30 J=13 P=8 C=203
 
 ## 🎯 בקרת כיסוי
 
@@ -39,8 +39,8 @@
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 24 · ישיר 0 · LinkedIn 24
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
-- IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
-- Intel: סה"כ 5 · ישיר 4 · LinkedIn 1
+- IAI: סה"כ 8 · ישיר 0 · LinkedIn 8
+- Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
 - JobsSeek: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -77,10 +77,8 @@
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Airobotics] Electronics Student** — Petah Tikva, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/electronics-student-at-airobotics-4477259038
 
 ---
 ### מצב מקורות
@@ -98,10 +96,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 22 משרות
-- LinkedIn (מאגד — כל החברות): 700 משרות
+- LinkedIn (מאגד — כל החברות): 702 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 163 משרות
+- Mobileye (Lever): 162 משרות
 - NVIDIA (Workday sitemap — חלקי): 4 משרות
 - NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 37 משרות
