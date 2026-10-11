@@ -3384,5 +3384,26 @@
   "company": "Arm",
   "url": "https://il.linkedin.com/jobs/view/ai-ml-hardware-design-and-verification-intern-engineer-at-arm-4477233047",
   "tier": "A"
+ },
+ "mobileye|f405d1be-1fde-4d92-8710-96d8ed0cc620": {
+  "first_seen": "11.10.2026 09:26",
+  "title": "IC Package Layout Engineer",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/f405d1be-1fde-4d92-8710-96d8ed0cc620",
+  "tier": "C"
+ },
+ "mobileye|0540e217-a692-4847-8c81-46d1c9c02c6e": {
+  "first_seen": "11.10.2026 09:26",
+  "title": "Semiconductor Quality & Reliability Engineer",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/0540e217-a692-4847-8c81-46d1c9c02c6e",
+  "tier": "C"
+ },
+ "LI|4477259038": {
+  "first_seen": "11.10.2026 09:26",
+  "title": "Electronics Student",
+  "company": "Airobotics",
+  "url": "https://il.linkedin.com/jobs/view/electronics-student-at-airobotics-4477259038",
+  "tier": "B"
  }
 }
