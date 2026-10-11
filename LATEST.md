@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 11.10.2026 16:23
+# ChipWatch — עדכון 11.10.2026 17:14
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1283 משרות בישראל מ-22 מקורות · A=20 B=28 J=13 P=8 C=205
+נסרקו 1279 משרות בישראל מ-22 מקורות · A=20 B=28 J=13 P=8 C=206
 
 ## 🎯 בקרת כיסוי
 
@@ -12,7 +12,7 @@
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
+- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -76,10 +76,8 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Mobileye] Algorithm SW Developer Student - Calibration Team** — Jerusalem District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/algorithm-sw-developer-student-calibration-team-at-mobileye-4475953570
 
 ---
 ### מצב מקורות
@@ -97,10 +95,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 698 משרות
+- LinkedIn (מאגד — כל החברות): 695 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 158 משרות
+- Mobileye (Lever): 157 משרות
 - NVIDIA (Workday sitemap — חלקי): 7 משרות
 - NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 37 משרות
