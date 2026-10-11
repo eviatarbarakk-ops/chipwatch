@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 11.10.2026 10:24
+# ChipWatch — עדכון 11.10.2026 16:23
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1285 משרות בישראל מ-22 מקורות · A=20 B=30 J=13 P=8 C=203
+נסרקו 1283 משרות בישראל מ-22 מקורות · A=20 B=28 J=13 P=8 C=205
 
 ## 🎯 בקרת כיסוי
 
@@ -13,12 +13,11 @@
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
-- Airobotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 8 · ישיר 5 · LinkedIn 3
+- Apple: סה"כ 9 · ישיר 5 · LinkedIn 4
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arm: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -38,21 +37,20 @@
 - Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 24 · ישיר 0 · LinkedIn 24
-- Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 8 · ישיר 0 · LinkedIn 8
-- Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
-- Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Intel: סה"כ 3 · ישיר 3 · LinkedIn 0
 - JobsSeek: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
+- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
-- Mobileye: סה"כ 18 · ישיר 18 · LinkedIn 0
+- Mobileye: סה"כ 18 · ישיר 17 · LinkedIn 1
 - NVIDIA: סה"כ 50 · ישיר 50 · LinkedIn 0
-- Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Q-Factor: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Partner: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 13 · ישיר 9 · LinkedIn 4
@@ -75,10 +73,13 @@
 - Weebit Nano Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
+- abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Mobileye] Algorithm SW Developer Student - Calibration Team** — Jerusalem District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/algorithm-sw-developer-student-calibration-team-at-mobileye-4475953570
 
 ---
 ### מצב מקורות
@@ -91,16 +92,16 @@
 - Ashby (sela): 0 משרות
 - Ashby (sierra): 0 משרות
 - Cisco (Phenom): 1 משרות
-- Greenhouse (asteralabs): 28 משרות
+- Greenhouse (asteralabs): 30 משרות
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 22 משרות
-- LinkedIn (מאגד — כל החברות): 702 משרות
+- Intel (Workday): 23 משרות
+- LinkedIn (מאגד — כל החברות): 698 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 162 משרות
-- NVIDIA (Workday sitemap — חלקי): 4 משרות
+- Mobileye (Lever): 158 משרות
+- NVIDIA (Workday sitemap — חלקי): 7 משרות
 - NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
