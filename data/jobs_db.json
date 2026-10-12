@@ -401,7 +401,7 @@
   "company": "Marvell",
   "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/AI-Infrastructure-Engineer-Intern_2604499",
   "tier": "B",
-  "miss_count": 1
+  "miss_count": 0
  },
  "Intel|/job/Israel-Haifa/Layout-Student_JR0287070": {
   "first_seen": "19.09.2026 13:08",
@@ -3523,6 +3523,20 @@
   "title": "Analog Electronic Engineer",
   "company": "Dialog",
   "url": "https://il.linkedin.com/jobs/view/analog-electronic-engineer-at-dialog-4475697026",
+  "tier": "C"
+ },
+ "Intel|/job/Israel-Haifa/Physical-Design-Engineering-Student_JR0287877": {
+  "first_seen": "12.10.2026 12:55",
+  "title": "Physical Design Engineering Student",
+  "company": "Intel",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Physical-Design-Engineering-Student_JR0287877",
+  "tier": "A"
+ },
+ "LI|4478397457": {
+  "first_seen": "12.10.2026 12:55",
+  "title": "Signal Integrity Engineer",
+  "company": "Rafael",
+  "url": "https://il.linkedin.com/jobs/view/signal-integrity-engineer-at-rafael-advanced-defense-systems-4478397457",
   "tier": "C"
  }
 }
