@@ -1,10 +1,10 @@
 {
  "subject": "⚠️ ChipWatch · אזהרת כיסוי",
- "body": "⏱ מצב מעודכן ל-12.10.2026 02:00\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 20\n   📘 סטודנט / חומרה-EE: 27\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 8\n   ⚪ לא מסומן סטודנט: 207\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (12.10.2026 02:00), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Cadence, Infineon, NXP, Renesas, Synopsys\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "body": "⏱ מצב מעודכן ל-12.10.2026 04:38\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 20\n   📘 סטודנט / חומרה-EE: 27\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 8\n   ⚪ לא מסומן סטודנט: 206\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 10/21 (יעד 10)\n   Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (12.10.2026 04:38), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Cadence, Infineon, NXP, Renesas, Synopsys\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "warning",
- "run_id": "12-10-2026_0200",
- "created": "12.10.2026 02:00",
+ "run_id": "12-10-2026_0438",
+ "created": "12.10.2026 04:38",
  "attach": "report.html"
 }
