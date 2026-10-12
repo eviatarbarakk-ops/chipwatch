@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 12.10.2026 05:31
+# ChipWatch — עדכון 12.10.2026 11:01
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1270 משרות בישראל מ-22 מקורות · A=20 B=27 J=13 P=8 C=207
+נסרקו 1283 משרות בישראל מ-22 מקורות · A=20 B=27 J=12 P=8 C=206
 
 ## 🎯 בקרת כיסוי
 
@@ -31,11 +31,11 @@
 - Cisco: סה"כ 11 · ישיר 1 · LinkedIn 10
 - Commit: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DSIT SOLUTIONS Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Dialog: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Dialog: סה"כ 2 · ישיר 0 · LinkedIn 2
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Ethosia: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 24 · ישיר 0 · LinkedIn 24
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
@@ -44,12 +44,12 @@
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
 - JobsSeek: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Kela Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
-- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
-- Mobileye: סה"כ 17 · ישיר 17 · LinkedIn 0
+- Mobileye: סה"כ 18 · ישיר 18 · LinkedIn 0
 - NVIDIA: סה"כ 48 · ישיר 48 · LinkedIn 0
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Partner: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -77,7 +77,6 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
-- kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
@@ -98,11 +97,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 22 משרות
-- LinkedIn (מאגד — כל החברות): 697 משרות
+- LinkedIn (מאגד — כל החברות): 702 משרות
 - Marvell (Workday): 9 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 154 משרות
-- NVIDIA (Workday sitemap — חלקי): 3 משרות
+- Mobileye (Lever): 155 משרות
+- NVIDIA (Workday sitemap — חלקי): 6 משרות
 - NVIDIA (jobs.nvidia.com): 417 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
