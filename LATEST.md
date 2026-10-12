@@ -1,24 +1,24 @@
-# ChipWatch — עדכון 12.10.2026 20:51
+# ChipWatch — עדכון 12.10.2026 22:29
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1262 משרות בישראל מ-22 מקורות · A=20 B=27 J=13 P=8 C=209
+נסרקו 1276 משרות בישראל מ-22 מקורות · A=20 B=27 J=13 P=8 C=209
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 10/21 (יעד 10)
+- מקורות ישירים פעילים: 11/21 (יעד 10)
 - Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
+- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
 - Altair Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 8 · ישיר 1 · LinkedIn 7
+- Apple: סה"כ 10 · ישיר 6 · LinkedIn 4
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
@@ -37,7 +37,7 @@
 - Ethosia: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 24 · ישיר 0 · LinkedIn 24
+- Google: סה"כ 23 · ישיר 0 · LinkedIn 23
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
@@ -85,7 +85,7 @@
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 0 משרות
+- Apple (חדשות בישראל): 13 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
@@ -97,8 +97,8 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 689 משרות
+- Intel (Workday): 22 משרות
+- LinkedIn (מאגד — כל החברות): 694 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
