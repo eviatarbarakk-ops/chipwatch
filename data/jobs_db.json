@@ -3566,5 +3566,12 @@
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200591952-0881/soc-physical-design-engineer",
   "tier": "C"
+ },
+ "NVIDIA|JR2017515": {
+  "first_seen": "13.10.2026 03:27",
+  "title": "Software Verification Engineer DOCA",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Verification-Engineer--DOCA_JR2017515",
+  "tier": "C"
  }
 }
