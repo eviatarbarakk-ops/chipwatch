@@ -1,10 +1,10 @@
 {
  "subject": "🔔 ChipWatch · משרה חדשה אחת",
- "body": "⏱ מצב מעודכן ל-13.10.2026 10:02\n\n⚡ יש שינוי במשרות:\n\n🆕 [Mobileye] NOC Service Analyst (Student Position)\n     Jerusalem · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 21\n   📘 סטודנט / חומרה-EE: 26\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 8\n   ⚪ לא מסומן סטודנט: 199\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 10/21 (יעד 10)\n   Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (13.10.2026 10:02), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Cadence, Infineon, NXP, Renesas, Synopsys\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "body": "⏱ מצב מעודכן ל-13.10.2026 11:38\n\n⚡ יש שינוי במשרות:\n\n🆕 [Intel] Engineering Student for Intel Kiryat Gat\n     ישראל · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 21\n   📘 סטודנט / חומרה-EE: 27\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 8\n   ⚪ לא מסומן סטודנט: 206\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (13.10.2026 11:38), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Cadence, Infineon, NXP, Renesas, Synopsys\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "rotating_light",
- "run_id": "13-10-2026_1002",
- "created": "13.10.2026 10:02",
+ "run_id": "13-10-2026_1138",
+ "created": "13.10.2026 11:38",
  "attach": "report.html"
 }
