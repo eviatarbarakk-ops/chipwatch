@@ -3601,5 +3601,89 @@
   "company": "Intel",
   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Engineering-Student-for-Intel-Kiryat-Gat_JR0287013",
   "tier": "B"
+ },
+ "NVIDIA|JR2021397": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "Network Solution Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Network-Solution-Verification-Engineer_JR2021397",
+  "tier": "C"
+ },
+ "NVIDIA|JR2011728": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "Chip Design Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Chip-Design-Verification-Engineer_JR2011728",
+  "tier": "C"
+ },
+ "Marvell|/job/Petah-Tikva/Design-Verification--Intern_2604479": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "Design Verification- Intern",
+  "company": "Marvell",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/Design-Verification--Intern_2604479",
+  "tier": "A"
+ },
+ "LI|4457956436": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "RTL Verification Engineer - Haifa",
+  "company": "Qualcomm",
+  "url": "https://il.linkedin.com/jobs/view/rtl-verification-engineer-haifa-at-qualcomm-4457956436",
+  "tier": "C"
+ },
+ "LI|4479003290": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "Logic Design Engineer",
+  "company": "proteanTecs",
+  "url": "https://il.linkedin.com/jobs/view/logic-design-engineer-at-proteantecs-4479003290",
+  "tier": "C"
+ },
+ "LI|4436034431": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "System Validation Engineer - Haifa",
+  "company": "Astera Labs",
+  "url": "https://il.linkedin.com/jobs/view/system-validation-engineer-haifa-at-astera-labs-4436034431",
+  "tier": "C"
+ },
+ "LI|4454238735": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "Post-Silicon Validation Engineer",
+  "company": "Astera Labs",
+  "url": "https://il.linkedin.com/jobs/view/post-silicon-validation-engineer-at-astera-labs-4454238735",
+  "tier": "C"
+ },
+ "LI|4454254676": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "System Validation Engineer",
+  "company": "Astera Labs",
+  "url": "https://il.linkedin.com/jobs/view/system-validation-engineer-at-astera-labs-4454254676",
+  "tier": "C"
+ },
+ "LI|4477985706": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "System Validation Engineer",
+  "company": "DriveNets",
+  "url": "https://il.linkedin.com/jobs/view/system-validation-engineer-at-drivenets-4477985706",
+  "tier": "C"
+ },
+ "LI|4424004052": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "Physical Design Student",
+  "company": "Astera Labs",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-student-at-astera-labs-4424004052",
+  "tier": "A"
+ },
+ "LI|4478104015": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "Board Design Engineer",
+  "company": "DriveNets",
+  "url": "https://il.linkedin.com/jobs/view/board-design-engineer-at-drivenets-4478104015",
+  "tier": "C"
+ },
+ "LI|4479007277": {
+  "first_seen": "13.10.2026 18:00",
+  "title": "Experienced Board & FPGA designer JB-5399",
+  "company": "Recruitx",
+  "url": "https://il.linkedin.com/jobs/view/experienced-board-fpga-designer-jb-5399-at-recruitx-4479007277",
+  "tier": "C"
  }
 }
