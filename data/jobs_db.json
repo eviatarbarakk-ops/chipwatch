@@ -3580,5 +3580,19 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893395003759-software-verification-engineer-doca-israel-yokneam?domain=nvidia.com",
   "tier": "C"
+ },
+ "NVIDIA|JR1998055": {
+  "first_seen": "13.10.2026 10:02",
+  "title": "DFT ATPG Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/DFT-ATPG-Engineer_JR1998055",
+  "tier": "C"
+ },
+ "mobileye|79781651-55c8-427f-852a-ca132a5d8a44": {
+  "first_seen": "13.10.2026 10:02",
+  "title": "NOC Service Analyst (Student Position)",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/79781651-55c8-427f-852a-ca132a5d8a44",
+  "tier": "B"
  }
 }
