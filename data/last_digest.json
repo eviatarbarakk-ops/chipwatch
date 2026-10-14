@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · משרה חדשה אחת",
- "body": "⏱ מצב מעודכן ל-14.10.2026 17:43\n\n⚡ יש שינוי במשרות:\n\n🆕 [Qualcomm] FY27 - AI Driven Test Automation Engineering Intern\n     Hod HaSharon · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 20\n   📘 סטודנט / חומרה-EE: 31\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 8\n   ⚪ לא מסומן סטודנט: 205\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 10/21 (יעד 10)\n   Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (14.10.2026 17:43), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Cadence, Infineon, NXP, Renesas, Synopsys\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "⚠️ ChipWatch · אזהרת כיסוי",
+ "body": "⏱ מצב מעודכן ל-14.10.2026 18:36\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 20\n   📘 סטודנט / חומרה-EE: 31\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 6\n   ⚪ לא מסומן סטודנט: 205\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (14.10.2026 18:36), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Cadence, Infineon, NXP, Renesas, Synopsys\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
- "tags": "rotating_light",
- "run_id": "14-10-2026_1743",
- "created": "14.10.2026 17:43",
+ "tags": "warning",
+ "run_id": "14-10-2026_1836",
+ "created": "14.10.2026 18:36",
  "attach": "report.html"
 }
