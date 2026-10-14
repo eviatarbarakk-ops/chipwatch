@@ -3741,5 +3741,47 @@
   "company": "AWS Annapurna",
   "url": "https://il.linkedin.com/jobs/view/system-integration-student-nitro-team-annapurna-labs-at-amazon-4479220769",
   "tier": "B"
+ },
+ "Qualcomm|446720747145": {
+  "first_seen": "14.10.2026 07:41",
+  "title": "Rtl Verification Engineer",
+  "company": "Qualcomm",
+  "url": "https://careers.qualcomm.com/careers/job/446720747145-rtl-verification-engineer-haifa-haifa-haifa-district-israel?domain=qualcomm.com",
+  "tier": "C"
+ },
+ "NVIDIA|893398147472": {
+  "first_seen": "14.10.2026 07:41",
+  "title": "Hardware Validation Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398147472-hardware-validation-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893382622388": {
+  "first_seen": "14.10.2026 07:41",
+  "title": "Dft Atpg Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893382622388-dft-atpg-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "LI|4477255634": {
+  "first_seen": "14.10.2026 07:41",
+  "title": "Validation Engineer",
+  "company": "Parallel Wireless",
+  "url": "https://il.linkedin.com/jobs/view/validation-engineer-at-parallel-wireless-4477255634",
+  "tier": "C"
+ },
+ "LI|4473617363": {
+  "first_seen": "14.10.2026 07:41",
+  "title": "3D Graphic Designer",
+  "company": "Strauss Group",
+  "url": "https://il.linkedin.com/jobs/view/3d-graphic-designer-at-strauss-group-4473617363",
+  "tier": "C"
+ },
+ "LI|4477261103": {
+  "first_seen": "14.10.2026 07:41",
+  "title": "BOARD DESIGN - Electro-Optical Systems",
+  "company": "Allpha Innovation",
+  "url": "https://il.linkedin.com/jobs/view/board-design-electro-optical-systems-at-allpha-innovation-4477261103",
+  "tier": "C"
  }
 }
