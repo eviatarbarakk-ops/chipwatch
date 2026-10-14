@@ -1,24 +1,25 @@
-# ChipWatch — עדכון 14.10.2026 13:46
+# ChipWatch — עדכון 14.10.2026 17:43
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1291 משרות בישראל מ-22 מקורות · A=20 B=30 J=12 P=6 C=203
+נסרקו 1275 משרות בישראל מ-22 מקורות · A=20 B=31 J=13 P=8 C=205
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 10/21 (יעד 10)
 - Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 27 · ישיר 0 · LinkedIn 27
-- Altair Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
+- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
+- Allpha Innovation: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Altair Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Altera: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 10 · ישיר 6 · LinkedIn 4
+- Apple: סה"כ 8 · ישיר 1 · LinkedIn 7
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arm: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -26,9 +27,9 @@
 - BDO Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - BIRD Aerosystems: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Broadcom: סה"כ 1 · ישיר 0 · LinkedIn 1
-- CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
+- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 9 · ישיר 1 · LinkedIn 8
+- Cisco: סה"כ 10 · ישיר 1 · LinkedIn 9
 - Commit: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DSIT SOLUTIONS Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -37,26 +38,29 @@
 - Ethosia: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 20 · ישיר 0 · LinkedIn 20
+- Google: סה"כ 21 · ישיר 0 · LinkedIn 21
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
-- IAI: סה"כ 9 · ישיר 0 · LinkedIn 9
+- IAI: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
-- JobsSeek: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Jungo Connectivity Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 10 · ישיר 10 · LinkedIn 0
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
+- Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 21 · ישיר 21 · LinkedIn 0
-- NVIDIA: סה"כ 52 · ישיר 52 · LinkedIn 0
+- NVIDIA: סה"כ 53 · ישיר 53 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Partner: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 10 · ישיר 7 · LinkedIn 3
+- Qualcomm: סה"כ 11 · ישיר 7 · LinkedIn 4
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
+- QuamCore: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -72,18 +76,20 @@
 - Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Weebit Nano Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Qualcomm] FY27 - AI Driven Test Automation Engineering Intern** — Hod HaSharon, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/fy27-ai-driven-test-automation-engineering-intern-at-qualcomm-4472554872
 
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 13 משרות
+- Apple (חדשות בישראל): 0 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
@@ -96,11 +102,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 702 משרות
+- LinkedIn (מאגד — כל החברות): 686 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 152 משרות
-- NVIDIA (Workday sitemap — חלקי): 17 משרות
+- Mobileye (Lever): 153 משרות
+- NVIDIA (Workday sitemap — חלקי): 20 משרות
 - NVIDIA (jobs.nvidia.com): 418 משרות
 - Qualcomm (Eightfold): 34 משרות
 - Sandisk (SmartRecruiters): 0 משרות
