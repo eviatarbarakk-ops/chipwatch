@@ -1843,9 +1843,9 @@
   "company": "Marvell",
   "url": "https://il.linkedin.com/jobs/view/ai-infrastructure-engineer-intern-at-marvell-technology-4462285547",
   "tier": "B",
-  "miss_count": 40,
-  "closed_notified": true,
-  "closed_at": "24.09.2026 07:59"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "LI|4455990168": {
   "first_seen": "23.09.2026 16:41",
@@ -3993,5 +3993,12 @@
   "company": "NVIDIA",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/IC-Post-Silicon-Test-Engineer_JR2027533",
   "tier": "C"
+ },
+ "LI|4476461344": {
+  "first_seen": "16.10.2026 03:52",
+  "title": "Design Verification- Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4476461344",
+  "tier": "A"
  }
 }
