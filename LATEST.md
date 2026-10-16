@@ -1,18 +1,18 @@
-# ChipWatch — עדכון 16.10.2026 03:52
+# ChipWatch — עדכון 16.10.2026 07:55
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1328 משרות בישראל מ-22 מקורות · A=23 B=32 J=13 P=6 C=217
+נסרקו 1294 משרות בישראל מ-22 מקורות · A=20 B=33 J=13 P=8 C=214
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 10/21 (יעד 10)
-- Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys
-- חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital
+- מקורות ישירים פעילים: 11/21 (יעד 10)
+- Tier-1 שלא הופיעו: Cadence, Infineon, NXP, Renesas, Synopsys
+- חברות חובה שלא הופיעו: AMD, Analog Devices, Cadence, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 32 · ישיר 0 · LinkedIn 32
+- AWS Annapurna: סה"כ 33 · ישיר 0 · LinkedIn 33
 - Altair Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Altera: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -26,8 +26,7 @@
 - BDO Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - BIRD Aerosystems: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Broadcom: סה"כ 1 · ישיר 0 · LinkedIn 1
-- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
-- Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
+- CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 12 · ישיר 1 · LinkedIn 11
 - Commit: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -38,34 +37,33 @@
 - Ethosia: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 22 · ישיר 0 · LinkedIn 22
+- Google: סה"כ 23 · ישיר 0 · LinkedIn 23
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 8 · ישיר 0 · LinkedIn 8
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
+- JobsSeek: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Jungo Connectivity Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 14 · ישיר 0 · LinkedIn 14
+- Marvell: סה"כ 10 · ישיר 10 · LinkedIn 0
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 20 · ישיר 20 · LinkedIn 0
-- NVIDIA: סה"כ 50 · ישיר 50 · LinkedIn 0
+- NVIDIA: סה"כ 51 · ישיר 51 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Partner: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qarakal Quantum: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 12 · ישיר 8 · LinkedIn 4
+- Qualcomm: סה"כ 13 · ישיר 9 · LinkedIn 4
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - QuamCore: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 6 · ישיר 0 · LinkedIn 6
-- Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
+- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -79,13 +77,10 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 2 · ישיר 0 · LinkedIn 2
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
-- kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Marvell] Design Verification- Intern** — Petah Tikva, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4476461344
 
 ---
 ### מצב מקורות
@@ -103,12 +98,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 741 משרות
-- Marvell (Workday): 0 משרות
+- LinkedIn (מאגד — כל החברות): 712 משרות
+- Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 154 משרות
-- NVIDIA (Workday sitemap — חלקי): 8 משרות
-- NVIDIA (jobs.nvidia.com): 419 משרות
-- Qualcomm (Eightfold): 35 משרות
+- NVIDIA (Workday sitemap — חלקי): 7 משרות
+- NVIDIA (jobs.nvidia.com): 418 משרות
+- Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות

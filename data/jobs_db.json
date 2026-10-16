@@ -4000,5 +4000,19 @@
   "company": "Marvell",
   "url": "https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4476461344",
   "tier": "A"
+ },
+ "NVIDIA|893398191442": {
+  "first_seen": "16.10.2026 07:55",
+  "title": "Software Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398191442-software-verification-engineer-israel-raanana?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893398196717": {
+  "first_seen": "16.10.2026 07:55",
+  "title": "Ic Post Silicon Test Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398196717-ic-post-silicon-test-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
  }
 }
