@@ -1,12 +1,12 @@
-# ChipWatch — עדכון 17.10.2026 07:43
+# ChipWatch — עדכון 17.10.2026 09:14
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1327 משרות בישראל מ-22 מקורות · A=20 B=33 J=13 P=8 C=213
+נסרקו 1300 משרות בישראל מ-22 מקורות · A=23 B=33 J=13 P=8 C=213
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital
 - מקורות קריטיים חלשים/ריקים ברצף: אין
@@ -40,16 +40,16 @@
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 8 · ישיר 0 · LinkedIn 8
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
+- Intel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Jungo Connectivity Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 10 · ישיר 10 · LinkedIn 0
+- Marvell: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 20 · ישיר 20 · LinkedIn 0
-- NVIDIA: סה"כ 50 · ישיר 50 · LinkedIn 0
+- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -97,12 +97,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 745 משרות
-- Marvell (Workday): 11 משרות
+- Intel (Workday): 0 משרות
+- LinkedIn (מאגד — כל החברות): 729 משרות
+- Marvell (Workday): 0 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 154 משרות
-- NVIDIA (Workday sitemap — חלקי): 6 משרות
+- NVIDIA (Workday sitemap — חלקי): 0 משרות
 - NVIDIA (jobs.nvidia.com): 418 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
