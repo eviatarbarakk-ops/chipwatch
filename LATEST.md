@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 17.10.2026 09:14
+# ChipWatch — עדכון 17.10.2026 11:54
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1300 משרות בישראל מ-22 מקורות · A=23 B=33 J=13 P=8 C=213
+נסרקו 1319 משרות בישראל מ-22 מקורות · A=23 B=33 J=13 P=8 C=213
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 8/21 (יעד 10)
+- מקורות ישירים פעילים: 9/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital
-- מקורות קריטיים חלשים/ריקים ברצף: אין
+- מקורות קריטיים חלשים/ריקים ברצף: Marvell (Workday) (count=0, zero=2, weak=2)
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 32 · ישיר 0 · LinkedIn 32
@@ -19,7 +19,7 @@
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Apple: סה"כ 10 · ישיר 6 · LinkedIn 4
-- Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Applied Materials: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arm: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
@@ -40,7 +40,7 @@
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 8 · ישיר 0 · LinkedIn 8
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 4 · ישיר 0 · LinkedIn 4
+- Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
 - Jungo Connectivity Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -69,7 +69,6 @@
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Siemens EDA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Silicom Ltd. - Connectivity Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SpearUAV: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Weebit Nano Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -97,8 +96,8 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 729 משרות
+- Intel (Workday): 21 משרות
+- LinkedIn (מאגד — כל החברות): 739 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 154 משרות
