@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 18.10.2026 00:06
+# ChipWatch — עדכון 18.10.2026 02:14
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1326 משרות בישראל מ-22 מקורות · A=20 B=33 J=13 P=7 C=210
+נסרקו 1304 משרות בישראל מ-22 מקורות · A=20 B=33 J=13 P=8 C=212
 
 ## 🎯 בקרת כיסוי
 
@@ -15,6 +15,7 @@
 - AWS Annapurna: סה"כ 32 · ישיר 0 · LinkedIn 32
 - Altair Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Altera: סה"כ 10 · ישיר 0 · LinkedIn 10
+- Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Apple: סה"כ 10 · ישיר 6 · LinkedIn 4
@@ -44,10 +45,11 @@
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 10 · ישיר 10 · LinkedIn 0
+- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 20 · ישיר 20 · LinkedIn 0
-- NVIDIA: סה"כ 50 · ישיר 50 · LinkedIn 0
+- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -61,11 +63,13 @@
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Siemens EDA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Silicom Ltd. - Connectivity Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Strauss Group: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Weebit Nano Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -94,11 +98,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 744 משרות
+- LinkedIn (מאגד — כל החברות): 725 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 154 משרות
-- NVIDIA (Workday sitemap — חלקי): 6 משרות
+- NVIDIA (Workday sitemap — חלקי): 3 משרות
 - NVIDIA (jobs.nvidia.com): 418 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
