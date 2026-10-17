@@ -1,12 +1,12 @@
-# ChipWatch — עדכון 17.10.2026 15:32
+# ChipWatch — עדכון 17.10.2026 17:09
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1311 משרות בישראל מ-22 מקורות · A=20 B=33 J=13 P=7 C=208
+נסרקו 1326 משרות בישראל מ-22 מקורות · A=20 B=33 J=13 P=7 C=213
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 10/21 (יעד 10)
+- מקורות ישירים פעילים: 11/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Synopsys
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Synopsys, Vayyar, WesternDigital
 - מקורות קריטיים חלשים/ריקים ברצף: אין
@@ -17,7 +17,7 @@
 - Altera: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 8 · ישיר 1 · LinkedIn 7
+- Apple: סה"כ 10 · ישיר 6 · LinkedIn 4
 - Applied Materials: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arm: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -44,6 +44,7 @@
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 10 · ישיר 10 · LinkedIn 0
+- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 20 · ישיר 20 · LinkedIn 0
@@ -61,11 +62,13 @@
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Siemens EDA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Silicom Ltd. - Connectivity Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Strauss Group: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Weebit Nano Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -81,7 +84,7 @@
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 0 משרות
+- Apple (חדשות בישראל): 13 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
@@ -94,7 +97,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 736 משרות
+- LinkedIn (מאגד — כל החברות): 744 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 154 משרות
