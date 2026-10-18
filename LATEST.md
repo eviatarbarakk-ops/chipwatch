@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 18.10.2026 17:43
+# ChipWatch — עדכון 18.10.2026 20:38
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1318 משרות בישראל מ-22 מקורות · A=19 B=32 J=13 P=8 C=212
+נסרקו 1320 משרות בישראל מ-22 מקורות · A=19 B=32 J=13 P=8 C=212
 
 ## 🎯 בקרת כיסוי
 
@@ -98,11 +98,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 738 משרות
+- LinkedIn (מאגד — כל החברות): 737 משרות
 - Marvell (Workday): 13 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 153 משרות
-- NVIDIA (Workday sitemap — חלקי): 5 משרות
+- Mobileye (Lever): 154 משרות
+- NVIDIA (Workday sitemap — חלקי): 7 משרות
 - NVIDIA (jobs.nvidia.com): 417 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
