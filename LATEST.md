@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 19.10.2026 05:54
+# ChipWatch — עדכון 19.10.2026 08:14
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1324 משרות בישראל מ-22 מקורות · A=19 B=33 J=13 P=8 C=210
+נסרקו 1332 משרות בישראל מ-22 מקורות · A=19 B=33 J=13 P=8 C=211
 
 ## 🎯 בקרת כיסוי
 
@@ -44,9 +44,10 @@
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 10 · ישיר 10 · LinkedIn 0
+- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Mobileye: סה"כ 20 · ישיר 20 · LinkedIn 0
+- Mobileye: סה"כ 20 · ישיר 19 · LinkedIn 1
 - NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -77,8 +78,10 @@
 - kramer: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Mobileye] Data Analysis Engineer - Student Position** — Jerusalem District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/data-analysis-engineer-student-position-at-mobileye-4479939169
 
 ---
 ### מצב מקורות
@@ -96,11 +99,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 18 משרות
-- LinkedIn (מאגד — כל החברות): 740 משרות
+- LinkedIn (מאגד — כל החברות): 746 משרות
 - Marvell (Workday): 13 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 154 משרות
-- NVIDIA (Workday sitemap — חלקי): 6 משרות
+- Mobileye (Lever): 153 משרות
+- NVIDIA (Workday sitemap — חלקי): 8 משרות
 - NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
