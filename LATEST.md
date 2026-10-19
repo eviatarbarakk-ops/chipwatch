@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 19.10.2026 18:45
+# ChipWatch — עדכון 19.10.2026 20:25
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1343 משרות בישראל מ-22 מקורות · A=21 B=32 J=12 P=8 C=217
+נסרקו 1322 משרות בישראל מ-22 מקורות · A=20 B=32 J=12 P=6 C=215
 
 ## 🎯 בקרת כיסוי
 
@@ -18,7 +18,7 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 11 · ישיר 7 · LinkedIn 4
+- Apple: סה"כ 10 · ישיר 6 · LinkedIn 4
 - Applied Materials: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arm: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -37,16 +37,15 @@
 - Ethosia: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 25 · ישיר 0 · LinkedIn 25
+- Google: סה"כ 22 · ישיר 0 · LinkedIn 22
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 8 · ישיר 0 · LinkedIn 8
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 5 · ישיר 5 · LinkedIn 0
+- Intel: סה"כ 5 · ישיר 4 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 10 · ישיר 10 · LinkedIn 0
-- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 18 · ישיר 18 · LinkedIn 0
@@ -83,14 +82,8 @@
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 3 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Elbit Systems] SOC Analyst - Student position** — Haifa District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/soc-analyst-student-position-at-elbit-systems-israel-4478297565
-- **[Texas Instruments] Design Emulation/Validation Intern** — Raanana, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/design-emulation-validation-intern-at-texas-instruments-europe-4480227583
-- **[NVIDIA] Advanced Development Engineering Student GPU Networking** — ישראל-Tel-Aviv · סטודנט — לא תכנון שבבים
-  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Advanced-Development-Engineering-Student--GPU-Networking_JR2027311
 
 ---
 ### מצב מקורות
@@ -107,8 +100,8 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 20 משרות
-- LinkedIn (מאגד — כל החברות): 746 משרות
+- Intel (Workday): 19 משרות
+- LinkedIn (מאגד — כל החברות): 728 משרות
 - Marvell (Workday): 13 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 153 משרות
