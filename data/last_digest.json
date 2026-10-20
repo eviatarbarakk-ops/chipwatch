@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · 2 משרות חדשות",
- "body": "⏱ מצב מעודכן ל-20.10.2026 18:13\n\n⚡ יש שינוי במשרות:\n\n🆕 [Intel] Capital Strategic Planning Business Analyst Student\n     Kiryat Gat · סטודנט — לא תכנון שבבים\n🆕 [Ness Technologies | נס טכנולוגיות] Hardware Engineering Student\n     Haifa · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 20\n   📘 סטודנט / חומרה-EE: 31\n   🟠 ג'וניור — משרה מלאה: 10\n   🎓 דורש דוקטורט: 8\n   ⚪ לא מסומן סטודנט: 222\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP, Renesas\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (20.10.2026 18:13), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP, Renesas\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "⚠️ ChipWatch · אזהרת כיסוי",
+ "body": "⏱ מצב מעודכן ל-20.10.2026 22:24\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 20\n   📘 סטודנט / חומרה-EE: 30\n   🟠 ג'וניור — משרה מלאה: 12\n   🎓 דורש דוקטורט: 8\n   ⚪ לא מסומן סטודנט: 223\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP, Renesas\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (20.10.2026 22:24), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP, Renesas\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
- "tags": "rotating_light",
- "run_id": "20-10-2026_1813",
- "created": "20.10.2026 18:13",
+ "tags": "warning",
+ "run_id": "20-10-2026_2224",
+ "created": "20.10.2026 22:24",
  "attach": "report.html"
 }

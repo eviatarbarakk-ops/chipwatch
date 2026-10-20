@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 20.10.2026 18:13
+# ChipWatch — עדכון 20.10.2026 22:24
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1340 משרות בישראל מ-22 מקורות · A=20 B=31 J=10 P=8 C=222
+נסרקו 1343 משרות בישראל מ-22 מקורות · A=20 B=30 J=12 P=8 C=223
 
 ## 🎯 בקרת כיסוי
 
@@ -25,7 +25,7 @@
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
 - BIRD Aerosystems: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Broadcom: סה"כ 1 · ישיר 0 · LinkedIn 1
-- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
+- CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 9 · ישיר 1 · LinkedIn 8
@@ -41,7 +41,7 @@
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 8 · ישיר 0 · LinkedIn 8
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 4 · ישיר 3 · LinkedIn 1
+- Intel: סה"כ 3 · ישיר 3 · LinkedIn 0
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -50,7 +50,7 @@
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 18 · ישיר 18 · LinkedIn 0
-- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
+- NVIDIA: סה"כ 50 · ישיר 50 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -71,6 +71,7 @@
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Siemens EDA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Silicom Ltd. - Connectivity Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SolarEdge: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SpearUAV: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tata Consultancy Services: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -86,12 +87,8 @@
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 2 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Intel] Capital Strategic Planning Business Analyst Student** — Kiryat Gat, South District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/capital-strategic-planning-business-analyst-student-at-intel-4480219666
-- **[Ness Technologies | נס טכנולוגיות] Hardware Engineering Student** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/hardware-engineering-student-at-ness-technologies-%D7%A0%D7%A1-%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-4481563388
 
 ---
 ### מצב מקורות
@@ -109,11 +106,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 18 משרות
-- LinkedIn (מאגד — כל החברות): 755 משרות
+- LinkedIn (מאגד — כל החברות): 756 משרות
 - Marvell (Workday): 13 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 153 משרות
-- NVIDIA (Workday sitemap — חלקי): 12 משרות
+- NVIDIA (Workday sitemap — חלקי): 14 משרות
 - NVIDIA (jobs.nvidia.com): 416 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
