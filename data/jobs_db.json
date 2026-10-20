@@ -4273,5 +4273,12 @@
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200690124-1451/design-engineer",
   "tier": "C"
+ },
+ "NVIDIA|893398120821": {
+  "first_seen": "20.10.2026 08:03",
+  "title": "Advanced Development Engineering Student Gpu Networking",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398120821-advanced-development-engineering-student-gpu-networking-israel-tel-aviv?domain=nvidia.com",
+  "tier": "B"
  }
 }
