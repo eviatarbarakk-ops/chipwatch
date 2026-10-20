@@ -4280,5 +4280,26 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893398120821-advanced-development-engineering-student-gpu-networking-israel-tel-aviv?domain=nvidia.com",
   "tier": "B"
+ },
+ "Apple|200690337": {
+  "first_seen": "20.10.2026 13:13",
+  "title": "Automation Engineer - HW Validation Group",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200690337-0865/automation-engineer-hw-validation-group",
+  "tier": "C"
+ },
+ "LI|4481544485": {
+  "first_seen": "20.10.2026 13:13",
+  "title": "Board Designer",
+  "company": "Recruitx",
+  "url": "https://il.linkedin.com/jobs/view/board-designer-at-recruitx-4481544485",
+  "tier": "C"
+ },
+ "LI|4480448266": {
+  "first_seen": "20.10.2026 13:13",
+  "title": "Embedded AI Software Student (Computer Vision & Edge AI)",
+  "company": "Gentex Corporation",
+  "url": "https://il.linkedin.com/jobs/view/embedded-ai-software-student-computer-vision-edge-ai-at-gentex-corporation-4480448266",
+  "tier": "B"
  }
 }
