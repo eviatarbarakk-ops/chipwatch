@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 21.10.2026 18:27
+# ChipWatch — עדכון 21.10.2026 22:26
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1365 משרות בישראל מ-22 מקורות · A=22 B=26 J=12 P=7 C=220
+נסרקו 1333 משרות בישראל מ-22 מקורות · A=22 B=27 J=14 P=7 C=219
 
 ## 🎯 בקרת כיסוי
 
@@ -35,7 +35,7 @@
 - Experis Israel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 25 · ישיר 0 · LinkedIn 25
+- Google: סה"כ 27 · ישיר 0 · LinkedIn 27
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 8 · ישיר 0 · LinkedIn 8
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -44,11 +44,11 @@
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 10 · ישיר 10 · LinkedIn 0
-- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
-- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
+- NVIDIA: סה"כ 47 · ישיר 47 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -62,6 +62,7 @@
 - Recruitx: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -85,8 +86,8 @@
 
 ## 🆕 1 משרות סטודנט חדשות
 
-- **[Mobileye] SOC Analyst (Student position)** — Jerusalem, ישראל · מתאים ישירות
-  https://jobs.eu.lever.co/mobileye/fa8e04f5-58b3-49be-87a3-5dcc561fd48c
+- **[AWS Annapurna] 2027 Applied Scientist Internship – Masters, Amazon University Talent Acquisition** — Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/2027-applied-scientist-internship-%E2%80%93-masters-amazon-university-talent-acquisition-at-amazon-4482156021
 
 ---
 ### מצב מקורות
@@ -104,11 +105,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 18 משרות
-- LinkedIn (מאגד — כל החברות): 768 משרות
+- LinkedIn (מאגד — כל החברות): 749 משרות
 - Marvell (Workday): 13 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 160 משרות
-- NVIDIA (Workday sitemap — חלקי): 15 משרות
+- Mobileye (Lever): 156 משרות
+- NVIDIA (Workday sitemap — חלקי): 6 משרות
 - NVIDIA (jobs.nvidia.com): 421 משרות
 - Qualcomm (Eightfold): 35 משרות
 - Sandisk (SmartRecruiters): 0 משרות
