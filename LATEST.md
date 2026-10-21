@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 21.10.2026 08:29
+# ChipWatch — עדכון 21.10.2026 13:27
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1336 משרות בישראל מ-22 מקורות · A=20 B=28 J=12 P=8 C=221
+נסרקו 1350 משרות בישראל מ-22 מקורות · A=21 B=28 J=12 P=8 C=218
 
 ## 🎯 בקרת כיסוי
 
@@ -29,12 +29,11 @@
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 9 · ישיר 1 · LinkedIn 8
-- Commit: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DSIT SOLUTIONS Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 11 · ישיר 0 · LinkedIn 11
 - Ethosia: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 25 · ישיר 0 · LinkedIn 25
@@ -45,8 +44,7 @@
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 10 · ישיר 10 · LinkedIn 0
-- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Marvell: סה"כ 11 · ישיר 10 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 18 · ישיר 18 · LinkedIn 0
@@ -62,10 +60,8 @@
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Recruitx: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Regulus: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -87,8 +83,10 @@
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Marvell] Design Engineer Intern** — Yokneam · מתאים ישירות
+  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Design-Engineer-Intern_2604491
 
 ---
 ### מצב מקורות
@@ -106,11 +104,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 18 משרות
-- LinkedIn (מאגד — כל החברות): 747 משרות
+- LinkedIn (מאגד — כל החברות): 755 משרות
 - Marvell (Workday): 13 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 153 משרות
-- NVIDIA (Workday sitemap — חלקי): 14 משרות
+- Mobileye (Lever): 159 משרות
+- NVIDIA (Workday sitemap — חלקי): 13 משרות
 - NVIDIA (jobs.nvidia.com): 421 משרות
 - Qualcomm (Eightfold): 35 משרות
 - Sandisk (SmartRecruiters): 0 משרות
