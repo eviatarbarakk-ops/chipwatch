@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 23.10.2026 23:39
+# ChipWatch — עדכון 24.10.2026 02:33
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1324 משרות בישראל מ-22 מקורות · A=16 B=20 J=14 P=7 C=214
+נסרקו 1317 משרות בישראל מ-22 מקורות · A=16 B=20 J=14 P=7 C=216
 
 ## 🎯 בקרת כיסוי
 
@@ -27,8 +27,7 @@
 - CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - CONTROP Precision Technologies Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 8 · ישיר 1 · LinkedIn 7
+- Cisco: סה"כ 9 · ישיר 1 · LinkedIn 8
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Ethosia: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -45,7 +44,7 @@
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Majestic Labs ai: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 9 · ישיר 9 · LinkedIn 0
-- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
@@ -63,6 +62,7 @@
 - Recruitx: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -100,11 +100,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 742 משרות
+- LinkedIn (מאגד — כל החברות): 738 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 159 משרות
-- NVIDIA (Workday sitemap — חלקי): 4 משרות
+- NVIDIA (Workday sitemap — חלקי): 1 משרות
 - NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 32 משרות
 - Sandisk (SmartRecruiters): 0 משרות
