@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 23.10.2026 10:27
+# ChipWatch — עדכון 23.10.2026 10:45
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1319 משרות בישראל מ-22 מקורות · A=16 B=23 J=14 P=8 C=212
+נסרקו 1326 משרות בישראל מ-22 מקורות · A=16 B=23 J=14 P=8 C=214
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 10/21 (יעד 10)
+- מקורות ישירים פעילים: 11/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital
-- מקורות קריטיים חלשים/ריקים ברצף: Apple (חדשות בישראל) (count=0, zero=2, weak=2)
+- מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 28 · ישיר 0 · LinkedIn 28
@@ -18,7 +18,7 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 13 · ישיר 1 · LinkedIn 12
+- Apple: סה"כ 15 · ישיר 9 · LinkedIn 6
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Asio Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -88,7 +88,7 @@
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 0 משרות
+- Apple (חדשות בישראל): 12 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
@@ -101,7 +101,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 734 משרות
+- LinkedIn (מאגד — כל החברות): 735 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 159 משרות
