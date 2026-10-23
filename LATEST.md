@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 23.10.2026 05:19
+# ChipWatch — עדכון 23.10.2026 10:27
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1317 משרות בישראל מ-22 מקורות · A=16 B=23 J=15 P=8 C=212
+נסרקו 1319 משרות בישראל מ-22 מקורות · A=16 B=23 J=14 P=8 C=212
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 10/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital
-- מקורות קריטיים חלשים/ריקים ברצף: אין
+- מקורות קריטיים חלשים/ריקים ברצף: Apple (חדשות בישראל) (count=0, zero=2, weak=2)
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 28 · ישיר 0 · LinkedIn 28
@@ -36,7 +36,7 @@
 - Experis Israel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 25 · ישיר 0 · LinkedIn 25
+- Google: סה"כ 24 · ישיר 0 · LinkedIn 24
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -101,11 +101,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 730 משרות
+- LinkedIn (מאגד — כל החברות): 734 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 159 משרות
-- NVIDIA (Workday sitemap — חלקי): 13 משרות
+- NVIDIA (Workday sitemap — חלקי): 11 משרות
 - NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 32 משרות
 - Sandisk (SmartRecruiters): 0 משרות
