@@ -1,12 +1,12 @@
-# ChipWatch — עדכון 24.10.2026 21:42
+# ChipWatch — עדכון 24.10.2026 21:52
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1309 משרות בישראל מ-22 מקורות · A=16 B=17 J=14 P=8 C=209
+נסרקו 1315 משרות בישראל מ-22 מקורות · A=16 B=17 J=14 P=8 C=211
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 10/21 (יעד 10)
+- מקורות ישירים פעילים: 11/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas, Tower Semiconductor
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Tower Semiconductor, Vayyar, WesternDigital
 - מקורות קריטיים חלשים/ריקים ברצף: אין
@@ -18,7 +18,7 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 10 · ישיר 1 · LinkedIn 9
+- Apple: סה"כ 12 · ישיר 9 · LinkedIn 3
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Asio Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -85,7 +85,7 @@
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 0 משרות
+- Apple (חדשות בישראל): 12 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
