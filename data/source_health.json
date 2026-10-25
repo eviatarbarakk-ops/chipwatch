@@ -7,37 +7,37 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 194
+  "weak_streak": 195
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 225,
-  "weak_streak": 225
+  "zero_streak": 226,
+  "weak_streak": 226
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 225,
-  "weak_streak": 225
+  "zero_streak": 226,
+  "weak_streak": 226
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 225,
-  "weak_streak": 225
+  "zero_streak": 226,
+  "weak_streak": 226
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 225,
-  "weak_streak": 225
+  "zero_streak": 226,
+  "weak_streak": 226
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 225,
-  "weak_streak": 225
+  "zero_streak": 226,
+  "weak_streak": 226
  },
  "Cisco (Phenom)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 187
+  "weak_streak": 188
  },
  "Greenhouse (asteralabs)": {
   "last_count": 29,
@@ -46,18 +46,18 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 225,
-  "weak_streak": 225
+  "zero_streak": 226,
+  "weak_streak": 226
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 225,
-  "weak_streak": 225
+  "zero_streak": 226,
+  "weak_streak": 226
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 225,
-  "weak_streak": 225
+  "zero_streak": 226,
+  "weak_streak": 226
  },
  "Intel (Workday)": {
   "last_count": 19,
@@ -80,9 +80,9 @@
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 2,
+  "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 0
+  "weak_streak": 1
  },
  "NVIDIA (jobs.nvidia.com)": {
   "last_count": 419,
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 213,
-  "weak_streak": 213
+  "zero_streak": 214,
+  "weak_streak": 214
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 225,
-  "weak_streak": 225
+  "zero_streak": 226,
+  "weak_streak": 226
  }
 }
