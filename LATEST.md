@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 26.10.2026 01:23
+# ChipWatch — עדכון 26.10.2026 03:24
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1325 משרות בישראל מ-22 מקורות · A=15 B=17 J=14 P=8 C=218
+נסרקו 1328 משרות בישראל מ-22 מקורות · A=15 B=17 J=14 P=8 C=216
 
 ## 🎯 בקרת כיסוי
 
@@ -12,7 +12,7 @@
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 26 · ישיר 0 · LinkedIn 26
+- AWS Annapurna: סה"כ 27 · ישיר 0 · LinkedIn 27
 - Altair Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Altera: סה"כ 11 · ישיר 0 · LinkedIn 11
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -48,7 +48,7 @@
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
-- NVIDIA: סה"כ 46 · ישיר 46 · LinkedIn 0
+- NVIDIA: סה"כ 43 · ישיר 43 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -98,12 +98,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 742 משרות
+- LinkedIn (מאגד — כל החברות): 745 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 155 משרות
 - NVIDIA (Workday sitemap — חלקי): 11 משרות
-- NVIDIA (jobs.nvidia.com): 419 משרות
+- NVIDIA (jobs.nvidia.com): 418 משרות
 - Qualcomm (Eightfold): 32 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
