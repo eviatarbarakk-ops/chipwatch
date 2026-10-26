@@ -4763,5 +4763,40 @@
   "company": "Intel",
   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Haifa-Lab-support-student_JR0288531",
   "tier": "B"
+ },
+ "Intel|/job/Israel-Kiryat-Gat/Engineering-Student-for-Intel-Kiryat-Gat_JR0288574": {
+  "first_seen": "26.10.2026 21:37",
+  "title": "Engineering Student for Intel Kiryat Gat",
+  "company": "Intel",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Engineering-Student-for-Intel-Kiryat-Gat_JR0288574",
+  "tier": "B"
+ },
+ "LI|4483213993": {
+  "first_seen": "26.10.2026 21:37",
+  "title": "Junior CAD Engineer, University Graduate, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/junior-cad-engineer-university-graduate-google-cloud-at-google-4483213993",
+  "tier": "A"
+ },
+ "LI|4483223257": {
+  "first_seen": "26.10.2026 21:37",
+  "title": "Junior CAD Engineer, University Graduate, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/junior-cad-engineer-university-graduate-google-cloud-at-google-4483223257",
+  "tier": "A"
+ },
+ "LI|4483714846": {
+  "first_seen": "26.10.2026 21:37",
+  "title": "SoC Power Analysis and Optimization Engineer, Graviton Team",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/soc-power-analysis-and-optimization-engineer-graviton-team-at-annapurna-labs-4483714846",
+  "tier": "C"
+ },
+ "LI|4480107737": {
+  "first_seen": "26.10.2026 21:37",
+  "title": "Junior Formal Verification Engineer, Annapurna Labs",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/junior-formal-verification-engineer-annapurna-labs-at-annapurna-labs-4480107737",
+  "tier": "J"
  }
 }
