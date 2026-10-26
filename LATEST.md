@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 26.10.2026 15:17
+# ChipWatch — עדכון 26.10.2026 15:41
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1323 משרות בישראל מ-22 מקורות · A=14 B=17 J=13 P=8 C=220
+נסרקו 1323 משרות בישראל מ-22 מקורות · A=14 B=18 J=13 P=8 C=220
 
 ## 🎯 בקרת כיסוי
 
@@ -39,11 +39,11 @@
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 3 · ישיר 3 · LinkedIn 0
+- Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
+- Marvell: סה"כ 8 · ישיר 7 · LinkedIn 1
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -82,8 +82,10 @@
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Intel] Haifa Lab support student** — ישראל, Haifa · סטודנט — לא תכנון שבבים
+  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Haifa-Lab-support-student_JR0288531
 
 ---
 ### מצב מקורות
@@ -102,7 +104,7 @@
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
 - LinkedIn (מאגד — כל החברות): 741 משרות
-- Marvell (Workday): 11 משרות
+- Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 154 משרות
 - NVIDIA (Workday sitemap — חלקי): 12 משרות
