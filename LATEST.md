@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 26.10.2026 21:37
+# ChipWatch — עדכון 27.10.2026 01:25
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1309 משרות בישראל מ-22 מקורות · A=15 B=19 J=14 P=8 C=218
+נסרקו 1301 משרות בישראל מ-22 מקורות · A=15 B=19 J=15 P=8 C=218
 
 ## 🎯 בקרת כיסוי
 
@@ -34,7 +34,7 @@
 - Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 26 · ישיר 0 · LinkedIn 26
+- Google: סה"כ 27 · ישיר 0 · LinkedIn 27
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -82,14 +82,8 @@
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 3 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Google] Junior CAD Engineer, University Graduate, Google Cloud** — Haifa District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/junior-cad-engineer-university-graduate-google-cloud-at-google-4483213993
-- **[Google] Junior CAD Engineer, University Graduate, Google Cloud** — Tel Aviv, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/junior-cad-engineer-university-graduate-google-cloud-at-google-4483223257
-- **[Intel] Engineering Student for Intel Kiryat Gat** — ישראל, Kiryat-Gat · סטודנט — לא תכנון שבבים
-  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Engineering-Student-for-Intel-Kiryat-Gat_JR0288574
 
 ---
 ### מצב מקורות
@@ -107,11 +101,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 731 משרות
+- LinkedIn (מאגד — כל החברות): 722 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 155 משרות
-- NVIDIA (Workday sitemap — חלקי): 13 משרות
+- NVIDIA (Workday sitemap — חלקי): 14 משרות
 - NVIDIA (jobs.nvidia.com): 418 משרות
 - Qualcomm (Eightfold): 32 משרות
 - Sandisk (SmartRecruiters): 0 משרות
