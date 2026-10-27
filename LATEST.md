@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 27.10.2026 21:43
+# ChipWatch — עדכון 28.10.2026 01:17
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1303 משרות בישראל מ-22 מקורות · A=15 B=19 J=15 P=8 C=218
+נסרקו 1304 משרות בישראל מ-22 מקורות · A=15 B=19 J=15 P=8 C=215
 
 ## 🎯 בקרת כיסוי
 
@@ -34,7 +34,7 @@
 - Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 27 · ישיר 0 · LinkedIn 27
+- Google: סה"כ 25 · ישיר 0 · LinkedIn 25
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -62,7 +62,6 @@
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -82,10 +81,8 @@
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Marvell] Design Verification- Intern** — IL - Petah Tikva · מתאים ישירות
-  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/IL---Petah-Tikva/Design-Verification--Intern_2604486
 
 ---
 ### מצב מקורות
@@ -103,11 +100,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 731 משרות
+- LinkedIn (מאגד — כל החברות): 733 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 159 משרות
-- NVIDIA (Workday sitemap — חלקי): 4 משרות
+- NVIDIA (Workday sitemap — חלקי): 6 משרות
 - NVIDIA (jobs.nvidia.com): 418 משרות
 - Qualcomm (Eightfold): 33 משרות
 - Sandisk (SmartRecruiters): 0 משרות
