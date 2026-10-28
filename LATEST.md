@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 28.10.2026 17:35
+# ChipWatch — עדכון 28.10.2026 19:23
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1329 משרות בישראל מ-22 מקורות · A=15 B=19 J=14 P=9 C=218
+נסרקו 1336 משרות בישראל מ-22 מקורות · A=15 B=19 J=14 P=9 C=220
 
 ## 🎯 בקרת כיסוי
 
@@ -27,7 +27,7 @@
 - Broadcom: סה"כ 1 · ישיר 0 · LinkedIn 1
 - CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Cadence: סה"כ 3 · ישיר 0 · LinkedIn 3
-- Cisco: סה"כ 9 · ישיר 1 · LinkedIn 8
+- Cisco: סה"כ 10 · ישיר 1 · LinkedIn 9
 - Dialog: סה"כ 4 · ישיר 0 · LinkedIn 4
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
@@ -39,7 +39,7 @@
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 5 · ישיר 4 · LinkedIn 1
+- Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -57,7 +57,7 @@
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 9 · ישיר 7 · LinkedIn 2
 - QualityAI: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Quantum Machines: סה"כ 4 · ישיר 0 · LinkedIn 4
+- Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Recruitx: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -73,7 +73,7 @@
 - SpearUAV: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tata Consultancy Services: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Texas Instruments: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Tower Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Variscite LTD.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Weebit Nano Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -83,8 +83,10 @@
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Texas Instruments] BLE System Test Intern** — Raanana, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/ble-system-test-intern-at-texas-instruments-europe-4483889965
 
 ---
 ### מצב מקורות
@@ -102,7 +104,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 18 משרות
-- LinkedIn (מאגד — כל החברות): 741 משרות
+- LinkedIn (מאגד — כל החברות): 749 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 158 משרות
