@@ -4854,5 +4854,47 @@
   "company": "Intel",
   "url": "https://il.linkedin.com/jobs/view/haifa-lab-support-student-at-intel-4483215115",
   "tier": "B"
+ },
+ "Apple|200692205": {
+  "first_seen": "28.10.2026 17:35",
+  "title": "IP Design Verification Engineer",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200692205-0881/ip-design-verification-engineer",
+  "tier": "C"
+ },
+ "NVIDIA|JR2028309": {
+  "first_seen": "28.10.2026 17:35",
+  "title": "Software Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Software-Verification-Engineer_JR2028309",
+  "tier": "C"
+ },
+ "NVIDIA|JR2011194": {
+  "first_seen": "28.10.2026 17:35",
+  "title": "System Validation Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/System-Validation-Engineer_JR2011194",
+  "tier": "C"
+ },
+ "LI|4484485150": {
+  "first_seen": "28.10.2026 17:35",
+  "title": "Design Verification Engineer",
+  "company": "Medulla",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-engineer-at-medulla-4484485150",
+  "tier": "C"
+ },
+ "LI|4482515240": {
+  "first_seen": "28.10.2026 17:35",
+  "title": "Analog Hardware Engineer 240689",
+  "company": "Experis Israel",
+  "url": "https://il.linkedin.com/jobs/view/analog-hardware-engineer-240689-at-experis-israel-4482515240",
+  "tier": "C"
+ },
+ "LI|4483876525": {
+  "first_seen": "28.10.2026 17:35",
+  "title": "Hardware Board Design",
+  "company": "NewPhotonics",
+  "url": "https://il.linkedin.com/jobs/view/hardware-board-design-at-newphotonics-4483876525",
+  "tier": "C"
  }
 }
