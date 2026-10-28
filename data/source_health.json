@@ -1,43 +1,43 @@
 {
  "Apple (חדשות בישראל)": {
-  "last_count": 12,
+  "last_count": 13,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 217
+  "weak_streak": 218
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 248,
-  "weak_streak": 248
+  "zero_streak": 249,
+  "weak_streak": 249
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 248,
-  "weak_streak": 248
+  "zero_streak": 249,
+  "weak_streak": 249
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 248,
-  "weak_streak": 248
+  "zero_streak": 249,
+  "weak_streak": 249
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 248,
-  "weak_streak": 248
+  "zero_streak": 249,
+  "weak_streak": 249
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 248,
-  "weak_streak": 248
+  "zero_streak": 249,
+  "weak_streak": 249
  },
  "Cisco (Phenom)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 210
+  "weak_streak": 211
  },
  "Greenhouse (asteralabs)": {
   "last_count": 29,
@@ -46,21 +46,21 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 248,
-  "weak_streak": 248
+  "zero_streak": 249,
+  "weak_streak": 249
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 248,
-  "weak_streak": 248
+  "zero_streak": 249,
+  "weak_streak": 249
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 248,
-  "weak_streak": 248
+  "zero_streak": 249,
+  "weak_streak": 249
  },
  "Intel (Workday)": {
-  "last_count": 21,
+  "last_count": 20,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -75,12 +75,12 @@
   "weak_streak": 0
  },
  "Mobileye (Lever)": {
-  "last_count": 159,
+  "last_count": 157,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 5,
+  "last_count": 8,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 236,
-  "weak_streak": 236
+  "zero_streak": 237,
+  "weak_streak": 237
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 248,
-  "weak_streak": 248
+  "zero_streak": 249,
+  "weak_streak": 249
  }
 }
