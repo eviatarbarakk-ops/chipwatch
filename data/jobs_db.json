@@ -4952,5 +4952,33 @@
   "company": "Mobileye",
   "url": "https://il.linkedin.com/jobs/view/asic-design-engineer-at-mobileye-4474285328",
   "tier": "C"
+ },
+ "Apple|200692416": {
+  "first_seen": "29.10.2026 15:25",
+  "title": "ASIC Logic Design Engineer for Wireless SoC Group",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200692416-0881/asic-logic-design-engineer-for-wireless-soc-group",
+  "tier": "C"
+ },
+ "mobileye|d067c94b-f63b-4100-bb3a-229427dd750c": {
+  "first_seen": "29.10.2026 15:25",
+  "title": "NOC Service Analyst (Student Position)",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/d067c94b-f63b-4100-bb3a-229427dd750c",
+  "tier": "B"
+ },
+ "LI|4484970020": {
+  "first_seen": "29.10.2026 15:25",
+  "title": "Design Verification Engineer",
+  "company": "Medulla",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-engineer-at-medulla-4484970020",
+  "tier": "C"
+ },
+ "LI|4483203602": {
+  "first_seen": "29.10.2026 15:25",
+  "title": "Engineering Student for Intel Kiryat Gat",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/engineering-student-for-intel-kiryat-gat-at-intel-4483203602",
+  "tier": "B"
  }
 }

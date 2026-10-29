@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 29.10.2026 09:41
+# ChipWatch — עדכון 29.10.2026 15:25
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1325 משרות בישראל מ-22 מקורות · A=15 B=19 J=14 P=9 C=223
+נסרקו 1338 משרות בישראל מ-22 מקורות · A=15 B=20 J=13 P=9 C=218
 
 ## 🎯 בקרת כיסוי
 
@@ -18,28 +18,28 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 14 · ישיר 11 · LinkedIn 3
+- Apple: סה"כ 14 · ישיר 9 · LinkedIn 5
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Asio Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
 - BIRD Aerosystems: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Broadcom: סה"כ 1 · ישיר 0 · LinkedIn 1
-- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
+- CEVA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Cadence: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Cisco: סה"כ 11 · ישיר 1 · LinkedIn 10
 - Dialog: סה"כ 4 · ישיר 0 · LinkedIn 4
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Ethosia: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 25 · ישיר 0 · LinkedIn 25
+- Google: סה"כ 24 · ישיר 0 · LinkedIn 24
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
+- Intel: סה"כ 4 · ישיר 3 · LinkedIn 1
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -47,7 +47,7 @@
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Mobileye: סה"כ 18 · ישיר 17 · LinkedIn 1
+- Mobileye: סה"כ 18 · ישיר 18 · LinkedIn 0
 - NVIDIA: סה"כ 47 · ישיר 47 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -63,7 +63,6 @@
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -81,10 +80,13 @@
 - Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
-- מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 2 משרות סטודנט חדשות
 
+- **[Intel] Engineering Student for Intel Kiryat Gat** — Kiryat Gat, South District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/engineering-student-for-intel-kiryat-gat-at-intel-4483203602
+- **[Mobileye] NOC Service Analyst (Student Position)** — Jerusalem, ישראל · סטודנט — לא תכנון שבבים
+  https://jobs.eu.lever.co/mobileye/d067c94b-f63b-4100-bb3a-229427dd750c
 
 ---
 ### מצב מקורות
@@ -102,11 +104,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 17 משרות
-- LinkedIn (מאגד — כל החברות): 739 משרות
+- LinkedIn (מאגד — כל החברות): 745 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 157 משרות
-- NVIDIA (Workday sitemap — חלקי): 12 משרות
+- Mobileye (Lever): 158 משרות
+- NVIDIA (Workday sitemap — חלקי): 15 משרות
 - NVIDIA (jobs.nvidia.com): 423 משרות
 - Qualcomm (Eightfold): 32 משרות
 - Sandisk (SmartRecruiters): 0 משרות
