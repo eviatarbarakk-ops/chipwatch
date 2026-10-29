@@ -331,9 +331,9 @@
   "company": "Cisco",
   "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2025235EXTERNALENGLOBAL/Junior-DFT-Engineer-ETR-Israel",
   "tier": "C",
-  "miss_count": 11,
-  "closed_notified": true,
-  "closed_at": "02.10.2026 08:47"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "Sandisk|744000140399931": {
   "first_seen": "19.09.2026 13:08",
@@ -4980,5 +4980,12 @@
   "company": "Intel",
   "url": "https://il.linkedin.com/jobs/view/engineering-student-for-intel-kiryat-gat-at-intel-4483203602",
   "tier": "B"
+ },
+ "Cisco|Junior-Physical-Design-Engineer-Israel-ETR": {
+  "first_seen": "29.10.2026 21:03",
+  "title": "Junior Physical Design Engineer Israel ETR",
+  "company": "Cisco",
+  "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2005727EXTERNALENGLOBAL/Junior-Physical-Design-Engineer-Israel-ETR",
+  "tier": "J"
  }
 }
