@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 31.10.2026 02:14
+# ChipWatch — עדכון 31.10.2026 07:59
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1333 משרות בישראל מ-22 מקורות · A=16 B=20 J=15 P=9 C=215
+נסרקו 1330 משרות בישראל מ-22 מקורות · A=16 B=20 J=14 P=9 C=216
 
 ## 🎯 בקרת כיסוי
 
@@ -35,7 +35,7 @@
 - Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 23 · ישיר 0 · LinkedIn 23
+- Google: סה"כ 22 · ישיר 0 · LinkedIn 22
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -55,7 +55,7 @@
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Partner: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 10 · ישיר 7 · LinkedIn 3
+- Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
 - QualityAI: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
@@ -105,7 +105,7 @@
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 158 משרות
 - NVIDIA (Workday sitemap — חלקי): 0 משרות
-- NVIDIA (jobs.nvidia.com): 427 משרות
-- Qualcomm (Eightfold): 33 משרות
+- NVIDIA (jobs.nvidia.com): 422 משרות
+- Qualcomm (Eightfold): 35 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
