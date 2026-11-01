@@ -5071,5 +5071,40 @@
   "company": "Ness Technologies | נס טכנולוגיות",
   "url": "https://il.linkedin.com/jobs/view/hardware-engineering-student-at-ness-technologies-%D7%A0%D7%A1-%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-4485933912",
   "tier": "B"
+ },
+ "GH:asteralabs|4749766005": {
+  "first_seen": "01.11.2026 15:43",
+  "title": "DFT Engineer",
+  "company": "Astera Labs",
+  "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4749766005",
+  "tier": "C"
+ },
+ "LI|4485953271": {
+  "first_seen": "01.11.2026 15:43",
+  "title": "Design Verification Engineer",
+  "company": "Medulla",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-engineer-at-medulla-4485953271",
+  "tier": "C"
+ },
+ "LI|4483986483": {
+  "first_seen": "01.11.2026 15:43",
+  "title": "FPGA Engineer",
+  "company": "Gotfriends",
+  "url": "https://il.linkedin.com/jobs/view/fpga-engineer-at-gotfriends-4483986483",
+  "tier": "C"
+ },
+ "LI|4483980769": {
+  "first_seen": "01.11.2026 15:43",
+  "title": "Analog Designer",
+  "company": "Gotfriends",
+  "url": "https://il.linkedin.com/jobs/view/analog-designer-at-gotfriends-4483980769",
+  "tier": "C"
+ },
+ "LI|4485957091": {
+  "first_seen": "01.11.2026 15:43",
+  "title": "SOC Analyst T1",
+  "company": "Check Point Software",
+  "url": "https://il.linkedin.com/jobs/view/soc-analyst-t1-at-check-point-software-4485957091",
+  "tier": "C"
  }
 }
