@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 01.11.2026 22:42
+# ChipWatch — עדכון 02.11.2026 00:26
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1343 משרות בישראל מ-22 מקורות · A=15 B=21 J=14 P=10 C=211
+נסרקו 1256 משרות בישראל מ-22 מקורות · A=15 B=20 J=13 P=10 C=196
 
 ## 🎯 בקרת כיסוי
 
@@ -12,7 +12,7 @@
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 27 · ישיר 0 · LinkedIn 27
+- AWS Annapurna: סה"כ 25 · ישיר 0 · LinkedIn 25
 - Altair Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Altera: סה"כ 11 · ישיר 0 · LinkedIn 11
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -24,20 +24,17 @@
 - Asio Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
 - CEVA: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Cadence: סה"כ 3 · ישיר 0 · LinkedIn 3
-- Check Point Software: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 12 · ישיר 3 · LinkedIn 9
+- Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Cisco: סה"כ 11 · ישיר 3 · LinkedIn 8
 - Dialog: סה"כ 3 · ישיר 0 · LinkedIn 3
-- DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
+- DriveNets: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Elbit Systems: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 22 · ישיר 0 · LinkedIn 22
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
-- IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 3 · ישיר 3 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 4 · ישיר 0 · LinkedIn 4
@@ -52,18 +49,13 @@
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Partner: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
 - QualityAI: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Quantum Machines: סה"כ 4 · ישיר 0 · LinkedIn 4
-- Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
-- Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
+- Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Siemens EDA: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -71,7 +63,7 @@
 - SpearUAV: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Stratasys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Tata Consultancy Services: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Tata Consultancy Services: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Tower Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Variscite LTD.: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -99,7 +91,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 757 משרות
+- LinkedIn (מאגד — כל החברות): 662 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 158 משרות
