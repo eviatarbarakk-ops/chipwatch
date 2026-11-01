@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · משרה חדשה אחת",
- "body": "⏱ מצב מעודכן ל-01.11.2026 20:37\n\n⚡ יש שינוי במשרות:\n\n🆕 [KLA] Data Analyst - Student Position\n     Migdal HaEmeq · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 15\n   📘 סטודנט / חומרה-EE: 21\n   🟠 ג'וניור — משרה מלאה: 14\n   🎓 דורש דוקטורט: 10\n   ⚪ לא מסומן סטודנט: 211\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (01.11.2026 20:37), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "⚠️ ChipWatch · אזהרת כיסוי",
+ "body": "⏱ מצב מעודכן ל-01.11.2026 22:42\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 15\n   📘 סטודנט / חומרה-EE: 21\n   🟠 ג'וניור — משרה מלאה: 14\n   🎓 דורש דוקטורט: 10\n   ⚪ לא מסומן סטודנט: 211\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (01.11.2026 22:42), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
- "tags": "rotating_light",
- "run_id": "01-11-2026_2037",
- "created": "01.11.2026 20:37",
+ "tags": "warning",
+ "run_id": "01-11-2026_2242",
+ "created": "01.11.2026 22:42",
  "attach": "report.html"
 }

@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 01.11.2026 20:37
+# ChipWatch — עדכון 01.11.2026 22:42
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1339 משרות בישראל מ-22 מקורות · A=15 B=21 J=14 P=10 C=211
+נסרקו 1343 משרות בישראל מ-22 מקורות · A=15 B=21 J=14 P=10 C=211
 
 ## 🎯 בקרת כיסוי
 
@@ -17,7 +17,7 @@
 - Altera: סה"כ 11 · ישיר 0 · LinkedIn 11
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Anyon Systems Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Apple: סה"כ 12 · ישיר 8 · LinkedIn 4
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -29,13 +29,13 @@
 - Cisco: סה"כ 12 · ישיר 3 · LinkedIn 9
 - Dialog: סה"כ 3 · ישיר 0 · LinkedIn 3
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Elbit Systems: סה"כ 7 · ישיר 0 · LinkedIn 7
+- Elbit Systems: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 22 · ישיר 0 · LinkedIn 22
-- Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 3 · ישיר 3 · LinkedIn 0
@@ -56,7 +56,7 @@
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
 - QualityAI: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
+- Quantum Machines: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -80,10 +80,8 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[KLA] Data Analyst - Student Position** — Migdal HaEmeq, North District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/data-analyst-student-position-at-kla-4483994412
 
 ---
 ### מצב מקורות
@@ -100,8 +98,8 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 20 משרות
-- LinkedIn (מאגד — כל החברות): 751 משרות
+- Intel (Workday): 19 משרות
+- LinkedIn (מאגד — כל החברות): 757 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 158 משרות
