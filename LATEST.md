@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 02.11.2026 02:00
+# ChipWatch — עדכון 02.11.2026 03:45
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1338 משרות בישראל מ-22 מקורות · A=15 B=21 J=15 P=10 C=213
+נסרקו 1324 משרות בישראל מ-22 מקורות · A=15 B=21 J=15 P=10 C=212
 
 ## 🎯 בקרת כיסוי
 
@@ -47,7 +47,7 @@
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 18 · ישיר 18 · LinkedIn 0
-- NVIDIA: סה"כ 44 · ישיר 44 · LinkedIn 0
+- NVIDIA: סה"כ 43 · ישיר 43 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -80,8 +80,10 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[AWS Annapurna] Chip Validation Software Student** — Haifa, Haifa District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/chip-validation-software-student-at-annapurna-labs-4486113286
 
 ---
 ### מצב מקורות
@@ -99,12 +101,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 753 משרות
+- LinkedIn (מאגד — כל החברות): 741 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 158 משרות
 - NVIDIA (Workday sitemap — חלקי): 3 משרות
-- NVIDIA (jobs.nvidia.com): 421 משרות
+- NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 35 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
