@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 02.11.2026 20:45
+# ChipWatch — עדכון 03.11.2026 00:04
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1360 משרות בישראל מ-22 מקורות · A=18 B=19 J=14 P=9 C=219
+נסרקו 1347 משרות בישראל מ-22 מקורות · A=18 B=19 J=14 P=9 C=220
 
 ## 🎯 בקרת כיסוי
 
@@ -60,6 +60,7 @@
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -78,10 +79,8 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Altera] Student Signal and Power Integrity Engineer** — Haifa, Haifa District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/student-signal-and-power-integrity-engineer-at-altera-4486413687
 
 ---
 ### מצב מקורות
@@ -99,11 +98,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 755 משרות
+- LinkedIn (מאגד — כל החברות): 741 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 157 משרות
-- NVIDIA (Workday sitemap — חלקי): 18 משרות
+- NVIDIA (Workday sitemap — חלקי): 19 משרות
 - NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 35 משרות
 - Sandisk (SmartRecruiters): 0 משרות
