@@ -5148,5 +5148,47 @@
   "company": "Dialog",
   "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-dialog-4484307848",
   "tier": "C"
+ },
+ "NVIDIA|JR2027849": {
+  "first_seen": "02.11.2026 14:57",
+  "title": "Physical Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Physical-Design-Engineer_JR2027849",
+  "tier": "C"
+ },
+ "LI|4486143289": {
+  "first_seen": "02.11.2026 14:57",
+  "title": "Design Verification Engineer",
+  "company": "Medulla",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-engineer-at-medulla-4486143289",
+  "tier": "C"
+ },
+ "LI|4484351854": {
+  "first_seen": "02.11.2026 14:57",
+  "title": "PCIe Validation Engineer - 245054",
+  "company": "Experis Israel",
+  "url": "https://il.linkedin.com/jobs/view/pcie-validation-engineer-245054-at-experis-israel-4484351854",
+  "tier": "C"
+ },
+ "LI|4484359429": {
+  "first_seen": "02.11.2026 14:57",
+  "title": "Ethernet Validation Engineer - 245053",
+  "company": "Experis Israel",
+  "url": "https://il.linkedin.com/jobs/view/ethernet-validation-engineer-245053-at-experis-israel-4484359429",
+  "tier": "C"
+ },
+ "LI|4485326276": {
+  "first_seen": "02.11.2026 14:57",
+  "title": "HW Board Design Engineer",
+  "company": "Ceragon Networks",
+  "url": "https://il.linkedin.com/jobs/view/hw-board-design-engineer-at-ceragon-networks-4485326276",
+  "tier": "C"
+ },
+ "LI|4486136508": {
+  "first_seen": "02.11.2026 14:57",
+  "title": "Board Design Engineer – Electro-Optical Systems",
+  "company": "Yael Korentec Technologies",
+  "url": "https://il.linkedin.com/jobs/view/board-design-engineer-%E2%80%93-electro-optical-systems-at-yael-korentec-technologies-4486136508",
+  "tier": "C"
  }
 }
