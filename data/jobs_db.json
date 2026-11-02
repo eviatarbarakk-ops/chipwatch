@@ -5190,5 +5190,75 @@
   "company": "Yael Korentec Technologies",
   "url": "https://il.linkedin.com/jobs/view/board-design-engineer-%E2%80%93-electro-optical-systems-at-yael-korentec-technologies-4486136508",
   "tier": "C"
+ },
+ "Apple|200692878": {
+  "first_seen": "02.11.2026 20:45",
+  "title": "PD STA engineer",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200692878-1451/pd-sta-engineer",
+  "tier": "C"
+ },
+ "mobileye|d7f78946-7b47-439b-92b7-a18eb2545982": {
+  "first_seen": "02.11.2026 20:45",
+  "title": "ASIC Design CAD Engineer",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
+  "tier": "C"
+ },
+ "LI|4486421375": {
+  "first_seen": "02.11.2026 20:45",
+  "title": "Logic Designer",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/logic-designer-at-altera-4486421375",
+  "tier": "C"
+ },
+ "LI|4486413798": {
+  "first_seen": "02.11.2026 20:45",
+  "title": "Formal verification engineer",
+  "company": "CEVA",
+  "url": "https://il.linkedin.com/jobs/view/formal-verification-engineer-at-ceva-inc-4486413798",
+  "tier": "C"
+ },
+ "LI|4484380591": {
+  "first_seen": "02.11.2026 20:45",
+  "title": "Analog HV Design Engineer",
+  "company": "Applied Materials",
+  "url": "https://il.linkedin.com/jobs/view/analog-hv-design-engineer-at-applied-materials-israel-4484380591",
+  "tier": "C"
+ },
+ "LI|4484361478": {
+  "first_seen": "02.11.2026 20:45",
+  "title": "Hardware / Board Design Engineer - Power, Control & Sensors",
+  "company": "Mentee Robotics",
+  "url": "https://il.linkedin.com/jobs/view/hardware-board-design-engineer-power-control-sensors-at-mentee-robotics-4484361478",
+  "tier": "C"
+ },
+ "LI|4486419371": {
+  "first_seen": "02.11.2026 20:45",
+  "title": "Analog Layout Design Engineer",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/analog-layout-design-engineer-at-altera-4486419371",
+  "tier": "C"
+ },
+ "LI|4486413687": {
+  "first_seen": "02.11.2026 20:45",
+  "title": "Student Signal and Power Integrity Engineer",
+  "company": "Altera",
+  "url": "https://il.linkedin.com/jobs/view/student-signal-and-power-integrity-engineer-at-altera-4486413687",
+  "tier": "A"
+ },
+ "LI|4486430282": {
+  "first_seen": "02.11.2026 20:45",
+  "title": "Junior Verification Engineer",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/junior-verification-engineer-at-annapurna-labs-4486430282",
+  "tier": "J"
+ },
+ "LI|4484397052": {
+  "first_seen": "02.11.2026 20:45",
+  "title": "SOC Analyst",
+  "company": "Sygnia",
+  "url": "https://il.linkedin.com/jobs/view/soc-analyst-at-sygnia-4484397052",
+  "tier": "C"
  }
 }
