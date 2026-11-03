@@ -7,32 +7,32 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 259
+  "weak_streak": 260
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 290,
-  "weak_streak": 290
+  "zero_streak": 291,
+  "weak_streak": 291
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 290,
-  "weak_streak": 290
+  "zero_streak": 291,
+  "weak_streak": 291
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 290,
-  "weak_streak": 290
+  "zero_streak": 291,
+  "weak_streak": 291
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 290,
-  "weak_streak": 290
+  "zero_streak": 291,
+  "weak_streak": 291
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 290,
-  "weak_streak": 290
+  "zero_streak": 291,
+  "weak_streak": 291
  },
  "Cisco (Phenom)": {
   "last_count": 3,
@@ -46,18 +46,18 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 290,
-  "weak_streak": 290
+  "zero_streak": 291,
+  "weak_streak": 291
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 290,
-  "weak_streak": 290
+  "zero_streak": 291,
+  "weak_streak": 291
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 290,
-  "weak_streak": 290
+  "zero_streak": 291,
+  "weak_streak": 291
  },
  "Intel (Workday)": {
   "last_count": 17,
@@ -66,8 +66,8 @@
  },
  "Marvell (Workday)": {
   "last_count": 0,
-  "zero_streak": 1,
-  "weak_streak": 1
+  "zero_streak": 2,
+  "weak_streak": 2
  },
  "Micron (Eightfold)": {
   "last_count": 4,
@@ -80,7 +80,7 @@
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 6,
+  "last_count": 7,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 278,
-  "weak_streak": 278
+  "zero_streak": 279,
+  "weak_streak": 279
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 290,
-  "weak_streak": 290
+  "zero_streak": 291,
+  "weak_streak": 291
  }
 }
