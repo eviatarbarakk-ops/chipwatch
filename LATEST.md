@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 03.11.2026 23:55
+# ChipWatch — עדכון 04.11.2026 01:44
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1366 משרות בישראל מ-22 מקורות · A=21 B=20 J=14 P=10 C=219
+נסרקו 1366 משרות בישראל מ-22 מקורות · A=19 B=20 J=14 P=10 C=217
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 10/21 (יעד 10)
+- מקורות ישירים פעילים: 11/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital
-- מקורות קריטיים חלשים/ריקים ברצף: Marvell (Workday) (count=0, zero=2, weak=2)
+- מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 28 · ישיר 0 · LinkedIn 28
@@ -43,13 +43,13 @@
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 11 · ישיר 0 · LinkedIn 11
+- Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
-- NVIDIA: סה"כ 44 · ישיר 44 · LinkedIn 0
+- NVIDIA: סה"כ 43 · ישיר 43 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -97,11 +97,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 17 משרות
-- LinkedIn (מאגד — כל החברות): 765 משרות
-- Marvell (Workday): 0 משרות
+- LinkedIn (מאגד — כל החברות): 769 משרות
+- Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 154 משרות
-- NVIDIA (Workday sitemap — חלקי): 7 משרות
+- NVIDIA (Workday sitemap — חלקי): 5 משרות
 - NVIDIA (jobs.nvidia.com): 424 משרות
 - Qualcomm (Eightfold): 35 משרות
 - Sandisk (SmartRecruiters): 0 משרות
