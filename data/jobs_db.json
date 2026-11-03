@@ -5260,5 +5260,33 @@
   "company": "Sygnia",
   "url": "https://il.linkedin.com/jobs/view/soc-analyst-at-sygnia-4484397052",
   "tier": "C"
+ },
+ "NVIDIA|893398503841": {
+  "first_seen": "03.11.2026 03:20",
+  "title": "Physical Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398503841-physical-design-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893398512777": {
+  "first_seen": "03.11.2026 03:20",
+  "title": "Software Verification Engineer Doca",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398512777-software-verification-engineer-doca-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|JR2029337": {
+  "first_seen": "03.11.2026 03:20",
+  "title": "Software Verification Engineer DOCA",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Verification-Engineer--DOCA_JR2029337",
+  "tier": "C"
+ },
+ "LI|4484622176": {
+  "first_seen": "03.11.2026 03:20",
+  "title": "Electro-Optical Systems Engineering – Student position",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/electro-optical-systems-engineering-%E2%80%93-student-position-at-elbit-systems-israel-4484622176",
+  "tier": "A"
  }
 }

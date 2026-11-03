@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 03.11.2026 00:04
+# ChipWatch — עדכון 03.11.2026 03:20
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1347 משרות בישראל מ-22 מקורות · A=18 B=19 J=14 P=9 C=220
+נסרקו 1357 משרות בישראל מ-22 מקורות · A=19 B=19 J=15 P=10 C=219
 
 ## 🎯 בקרת כיסוי
 
@@ -15,6 +15,7 @@
 - AWS Annapurna: סה"כ 27 · ישיר 0 · LinkedIn 27
 - Altair Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
+- Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Apple: סה"כ 15 · ישיר 5 · LinkedIn 10
@@ -28,12 +29,12 @@
 - Cisco: סה"כ 12 · ישיר 3 · LinkedIn 9
 - Dialog: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
+- Elbit Systems: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Experis Israel: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 22 · ישיר 0 · LinkedIn 22
+- Google: סה"כ 23 · ישיר 0 · LinkedIn 23
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 7 · ישיר 0 · LinkedIn 7
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -60,7 +61,6 @@
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -79,8 +79,10 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Elbit Systems] Electro-Optical Systems Engineering – Student position** — Rehovot, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/electro-optical-systems-engineering-%E2%80%93-student-position-at-elbit-systems-israel-4484622176
 
 ---
 ### מצב מקורות
@@ -98,12 +100,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 741 משרות
+- LinkedIn (מאגד — כל החברות): 754 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 157 משרות
-- NVIDIA (Workday sitemap — חלקי): 19 משרות
-- NVIDIA (jobs.nvidia.com): 420 משרות
+- NVIDIA (Workday sitemap — חלקי): 10 משרות
+- NVIDIA (jobs.nvidia.com): 424 משרות
 - Qualcomm (Eightfold): 35 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
