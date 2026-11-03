@@ -1,18 +1,18 @@
-# ChipWatch — עדכון 03.11.2026 18:28
+# ChipWatch — עדכון 03.11.2026 20:31
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1357 משרות בישראל מ-22 מקורות · A=19 B=20 J=14 P=10 C=218
+נסרקו 1350 משרות בישראל מ-22 מקורות · A=21 B=20 J=15 P=10 C=220
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 10/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 26 · ישיר 0 · LinkedIn 26
+- AWS Annapurna: סה"כ 27 · ישיר 0 · LinkedIn 27
 - Altair Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -36,7 +36,7 @@
 - Experis Israel: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 21 · ישיר 0 · LinkedIn 21
+- Google: סה"כ 22 · ישיר 0 · LinkedIn 22
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 5 · ישיר 0 · LinkedIn 5
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -44,7 +44,7 @@
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
+- Marvell: סה"כ 11 · ישיר 0 · LinkedIn 11
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
@@ -80,8 +80,10 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Marvell] Design Verification- Intern** — Petah Tikva, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4482200919
 
 ---
 ### מצב מקורות
@@ -99,11 +101,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 17 משרות
-- LinkedIn (מאגד — כל החברות): 759 משרות
-- Marvell (Workday): 12 משרות
+- LinkedIn (מאגד — כל החברות): 750 משרות
+- Marvell (Workday): 0 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 154 משרות
-- NVIDIA (Workday sitemap — חלקי): 7 משרות
+- NVIDIA (Workday sitemap — חלקי): 6 משרות
 - NVIDIA (jobs.nvidia.com): 424 משרות
 - Qualcomm (Eightfold): 35 משרות
 - Sandisk (SmartRecruiters): 0 משרות
