@@ -1,38 +1,38 @@
 {
  "Apple (חדשות בישראל)": {
-  "last_count": 15,
+  "last_count": 18,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 257
+  "weak_streak": 258
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 288,
-  "weak_streak": 288
+  "zero_streak": 289,
+  "weak_streak": 289
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 288,
-  "weak_streak": 288
+  "zero_streak": 289,
+  "weak_streak": 289
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 288,
-  "weak_streak": 288
+  "zero_streak": 289,
+  "weak_streak": 289
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 288,
-  "weak_streak": 288
+  "zero_streak": 289,
+  "weak_streak": 289
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 288,
-  "weak_streak": 288
+  "zero_streak": 289,
+  "weak_streak": 289
  },
  "Cisco (Phenom)": {
   "last_count": 3,
@@ -46,21 +46,21 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 288,
-  "weak_streak": 288
+  "zero_streak": 289,
+  "weak_streak": 289
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 288,
-  "weak_streak": 288
+  "zero_streak": 289,
+  "weak_streak": 289
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 288,
-  "weak_streak": 288
+  "zero_streak": 289,
+  "weak_streak": 289
  },
  "Intel (Workday)": {
-  "last_count": 19,
+  "last_count": 17,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -75,12 +75,12 @@
   "weak_streak": 0
  },
  "Mobileye (Lever)": {
-  "last_count": 156,
+  "last_count": 154,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 5,
+  "last_count": 7,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 276,
-  "weak_streak": 276
+  "zero_streak": 277,
+  "weak_streak": 277
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 288,
-  "weak_streak": 288
+  "zero_streak": 289,
+  "weak_streak": 289
  }
 }
