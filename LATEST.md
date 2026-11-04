@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 04.11.2026 19:16
+# ChipWatch — עדכון 04.11.2026 20:58
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1355 משרות בישראל מ-22 מקורות · A=18 B=21 J=15 P=10 C=218
+נסרקו 1349 משרות בישראל מ-22 מקורות · A=18 B=21 J=15 P=10 C=219
 
 ## 🎯 בקרת כיסוי
 
@@ -12,7 +12,7 @@
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 28 · ישיר 0 · LinkedIn 28
+- AWS Annapurna: סה"כ 27 · ישיר 0 · LinkedIn 27
 - Altair Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -51,7 +51,7 @@
 - NVIDIA: סה"כ 42 · ישיר 42 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
 - QTREX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
@@ -60,6 +60,7 @@
 - Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -76,12 +77,8 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 2 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[AWS Annapurna] Chip Design Student** — Tel Aviv, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/chip-design-student-chip-design-student-at-annapurna-labs-4487267887
-- **[Intel] AI SW Engineering Student** — ישראל Petah Tikva · סטודנט — לא תכנון שבבים
-  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Petah-Tikva/AI-Software-Development-Student_JR0288632-1
 
 ---
 ### מצב מקורות
@@ -99,7 +96,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 18 משרות
-- LinkedIn (מאגד — כל החברות): 764 משרות
+- LinkedIn (מאגד — כל החברות): 758 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 152 משרות
