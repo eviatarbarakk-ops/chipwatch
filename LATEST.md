@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 04.11.2026 13:41
+# ChipWatch — עדכון 04.11.2026 19:16
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1351 משרות בישראל מ-22 מקורות · A=19 B=20 J=15 P=10 C=220
+נסרקו 1355 משרות בישראל מ-22 מקורות · A=18 B=21 J=15 P=10 C=218
 
 ## 🎯 בקרת כיסוי
 
@@ -38,11 +38,11 @@
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 5 · ישיר 0 · LinkedIn 5
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 2 · ישיר 2 · LinkedIn 0
+- Intel: סה"כ 3 · ישיר 3 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
+- Marvell: סה"כ 7 · ישיר 7 · LinkedIn 0
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
@@ -60,7 +60,6 @@
 - Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -68,7 +67,6 @@
 - SolarEdge: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SpearUAV: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Stratasys: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Sygnia: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tata Consultancy Services: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
@@ -78,13 +76,17 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 2 משרות סטודנט חדשות
 
+- **[AWS Annapurna] Chip Design Student** — Tel Aviv, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/chip-design-student-chip-design-student-at-annapurna-labs-4487267887
+- **[Intel] AI SW Engineering Student** — ישראל Petah Tikva · סטודנט — לא תכנון שבבים
+  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Petah-Tikva/AI-Software-Development-Student_JR0288632-1
 
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 17 משרות
+- Apple (חדשות בישראל): 18 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
@@ -96,9 +98,9 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 17 משרות
-- LinkedIn (מאגד — כל החברות): 758 משרות
-- Marvell (Workday): 12 משרות
+- Intel (Workday): 18 משרות
+- LinkedIn (מאגד — כל החברות): 764 משרות
+- Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 152 משרות
 - NVIDIA (Workday sitemap — חלקי): 6 משרות

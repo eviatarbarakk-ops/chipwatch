@@ -5414,5 +5414,26 @@
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200692785-0881/ip-pixel-rtl-design-engineer",
   "tier": "C"
+ },
+ "Intel|/job/Israel-Petah-Tikva/AI-Software-Development-Student_JR0288632-1": {
+  "first_seen": "04.11.2026 19:16",
+  "title": "AI SW Engineering Student",
+  "company": "Intel",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Petah-Tikva/AI-Software-Development-Student_JR0288632-1",
+  "tier": "B"
+ },
+ "LI|4487278438": {
+  "first_seen": "04.11.2026 19:16",
+  "title": "Design Verification Engineer",
+  "company": "Medulla",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-engineer-at-medulla-4487278438",
+  "tier": "C"
+ },
+ "LI|4487267887": {
+  "first_seen": "04.11.2026 19:16",
+  "title": "Chip Design Student",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/chip-design-student-chip-design-student-at-annapurna-labs-4487267887",
+  "tier": "A"
  }
 }
