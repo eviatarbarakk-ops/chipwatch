@@ -5393,5 +5393,26 @@
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200692783-0881/cpu-microarchitect-rtl-engineer",
   "tier": "C"
+ },
+ "Apple|200692787": {
+  "first_seen": "04.11.2026 13:41",
+  "title": "Design Verification Engineer - Camera",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200692787-0881/design-verification-engineer-camera",
+  "tier": "C"
+ },
+ "Apple|200692784": {
+  "first_seen": "04.11.2026 13:41",
+  "title": "CPU Verification Engineer",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200692784-0881/cpu-verification-engineer",
+  "tier": "C"
+ },
+ "Apple|200692785": {
+  "first_seen": "04.11.2026 13:41",
+  "title": "IP Pixel RTL Design Engineer",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200692785-0881/ip-pixel-rtl-design-engineer",
+  "tier": "C"
  }
 }
