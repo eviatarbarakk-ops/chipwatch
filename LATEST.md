@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 05.11.2026 04:53
+# ChipWatch — עדכון 05.11.2026 09:05
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1348 משרות בישראל מ-22 מקורות · A=19 B=21 J=15 P=10 C=217
+נסרקו 1339 משרות בישראל מ-22 מקורות · A=18 B=21 J=15 P=10 C=216
 
 ## 🎯 בקרת כיסוי
 
@@ -42,7 +42,7 @@
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 7 · ישיר 7 · LinkedIn 0
+- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
@@ -60,7 +60,6 @@
 - Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sales Experts Executive Recruiters: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -77,10 +76,8 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Qualcomm] FY27 Intern Fpga Intern** — ישראל · מתאים ישירות
-  https://careers.qualcomm.com/careers/job/446721956033-fy27-intern-fpga-intern-hod-hasharon-israel-hod-hasharon-haifa-district-israel?domain=qualcomm.com
 
 ---
 ### מצב מקורות
@@ -98,10 +95,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 18 משרות
-- LinkedIn (מאגד — כל החברות): 761 משרות
-- Marvell (Workday): 11 משרות
+- LinkedIn (מאגד — כל החברות): 757 משרות
+- Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 151 משרות
+- Mobileye (Lever): 147 משרות
 - NVIDIA (Workday sitemap — חלקי): 5 משרות
 - NVIDIA (jobs.nvidia.com): 419 משרות
 - Qualcomm (Eightfold): 36 משרות
