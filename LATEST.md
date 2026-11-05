@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 05.11.2026 20:17
+# ChipWatch — עדכון 05.11.2026 23:39
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1347 משרות בישראל מ-22 מקורות · A=19 B=20 J=15 P=10 C=220
+נסרקו 1354 משרות בישראל מ-22 מקורות · A=19 B=20 J=16 P=10 C=221
 
 ## 🎯 בקרת כיסוי
 
@@ -24,7 +24,7 @@
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Asio Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
-- CEVA: סה"כ 2 · ישיר 0 · LinkedIn 2
+- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Cadence: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 14 · ישיר 3 · LinkedIn 11
@@ -36,7 +36,7 @@
 - Experis Israel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 22 · ישיר 0 · LinkedIn 22
+- Google: סה"כ 23 · ישיר 0 · LinkedIn 23
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 5 · ישיר 0 · LinkedIn 5
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -79,10 +79,8 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Qualcomm] FY27 Intern - FPGA Intern, Hod Hasharon, Israel** — Hod HaSharon, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/fy27-intern-fpga-intern-hod-hasharon-israel-at-qualcomm-4486776433
 
 ---
 ### מצב מקורות
@@ -94,17 +92,17 @@
 - Ashby (etched): 0 משרות
 - Ashby (sela): 0 משרות
 - Ashby (sierra): 0 משרות
-- Cisco (Phenom): 3 משרות
+- Cisco (Phenom): 4 משרות
 - Greenhouse (asteralabs): 39 משרות
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 15 משרות
-- LinkedIn (מאגד — כל החברות): 755 משרות
+- LinkedIn (מאגד — כל החברות): 762 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 153 משרות
-- NVIDIA (Workday sitemap — חלקי): 7 משרות
+- NVIDIA (Workday sitemap — חלקי): 6 משרות
 - NVIDIA (jobs.nvidia.com): 419 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
