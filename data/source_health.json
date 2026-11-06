@@ -7,35 +7,35 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 276
+  "weak_streak": 277
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 307,
-  "weak_streak": 307
+  "zero_streak": 308,
+  "weak_streak": 308
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 307,
-  "weak_streak": 307
+  "zero_streak": 308,
+  "weak_streak": 308
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 307,
-  "weak_streak": 307
+  "zero_streak": 308,
+  "weak_streak": 308
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 307,
-  "weak_streak": 307
+  "zero_streak": 308,
+  "weak_streak": 308
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 307,
-  "weak_streak": 307
+  "zero_streak": 308,
+  "weak_streak": 308
  },
  "Cisco (Phenom)": {
-  "last_count": 5,
+  "last_count": 4,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -46,18 +46,18 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 307,
-  "weak_streak": 307
+  "zero_streak": 308,
+  "weak_streak": 308
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 307,
-  "weak_streak": 307
+  "zero_streak": 308,
+  "weak_streak": 308
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 307,
-  "weak_streak": 307
+  "zero_streak": 308,
+  "weak_streak": 308
  },
  "Intel (Workday)": {
   "last_count": 15,
@@ -80,12 +80,12 @@
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 7,
+  "last_count": 14,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (jobs.nvidia.com)": {
-  "last_count": 419,
+  "last_count": 420,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 295,
-  "weak_streak": 295
+  "zero_streak": 296,
+  "weak_streak": 296
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 307,
-  "weak_streak": 307
+  "zero_streak": 308,
+  "weak_streak": 308
  }
 }
