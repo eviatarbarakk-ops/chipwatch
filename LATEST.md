@@ -1,12 +1,12 @@
-# ChipWatch — עדכון 07.11.2026 05:09
+# ChipWatch — עדכון 07.11.2026 09:24
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1362 משרות בישראל מ-22 מקורות · A=18 B=20 J=18 P=10 C=217
+נסרקו 1343 משרות בישראל מ-22 מקורות · A=18 B=20 J=18 P=10 C=218
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital
 - מקורות קריטיים חלשים/ריקים ברצף: אין
@@ -41,12 +41,12 @@
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 5 · ישיר 0 · LinkedIn 5
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 1 · ישיר 1 · LinkedIn 0
+- Intel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
+- Marvell: סה"כ 7 · ישיר 0 · LinkedIn 7
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
@@ -99,12 +99,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 15 משרות
-- LinkedIn (מאגד — כל החברות): 763 משרות
-- Marvell (Workday): 10 משרות
+- Intel (Workday): 0 משרות
+- LinkedIn (מאגד — כל החברות): 761 משרות
+- Marvell (Workday): 0 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 153 משרות
-- NVIDIA (Workday sitemap — חלקי): 10 משרות
+- NVIDIA (Workday sitemap — חלקי): 0 משרות
 - NVIDIA (jobs.nvidia.com): 425 משרות
 - Qualcomm (Eightfold): 34 משרות
 - Sandisk (SmartRecruiters): 0 משרות
