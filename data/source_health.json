@@ -7,32 +7,32 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 298
+  "weak_streak": 299
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 329,
-  "weak_streak": 329
+  "zero_streak": 330,
+  "weak_streak": 330
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 329,
-  "weak_streak": 329
+  "zero_streak": 330,
+  "weak_streak": 330
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 329,
-  "weak_streak": 329
+  "zero_streak": 330,
+  "weak_streak": 330
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 329,
-  "weak_streak": 329
+  "zero_streak": 330,
+  "weak_streak": 330
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 329,
-  "weak_streak": 329
+  "zero_streak": 330,
+  "weak_streak": 330
  },
  "Cisco (Phenom)": {
   "last_count": 4,
@@ -46,21 +46,21 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 329,
-  "weak_streak": 329
+  "zero_streak": 330,
+  "weak_streak": 330
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 329,
-  "weak_streak": 329
+  "zero_streak": 330,
+  "weak_streak": 330
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 329,
-  "weak_streak": 329
+  "zero_streak": 330,
+  "weak_streak": 330
  },
  "Intel (Workday)": {
-  "last_count": 15,
+  "last_count": 16,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -75,12 +75,12 @@
   "weak_streak": 0
  },
  "Mobileye (Lever)": {
-  "last_count": 150,
+  "last_count": 149,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 15,
+  "last_count": 16,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 317,
-  "weak_streak": 317
+  "zero_streak": 318,
+  "weak_streak": 318
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 329,
-  "weak_streak": 329
+  "zero_streak": 330,
+  "weak_streak": 330
  }
 }
