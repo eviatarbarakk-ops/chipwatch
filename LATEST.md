@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 08.11.2026 07:36
+# ChipWatch — עדכון 08.11.2026 10:13
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1334 משרות בישראל מ-22 מקורות · A=17 B=20 J=18 P=10 C=214
+נסרקו 1344 משרות בישראל מ-22 מקורות · A=17 B=20 J=18 P=10 C=214
 
 ## 🎯 בקרת כיסוי
 
@@ -27,7 +27,6 @@
 - CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Check Point Software: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 14 · ישיר 3 · LinkedIn 11
 - Dialog: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -39,7 +38,7 @@
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 23 · ישיר 0 · LinkedIn 23
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
-- IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
+- IAI: סה"כ 5 · ישיר 0 · LinkedIn 5
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 1 · ישיר 1 · LinkedIn 0
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -81,8 +80,10 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Ness Technologies | נס טכנולוגיות] Hardware Engineering Student** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/hardware-engineering-student-at-ness-technologies-%D7%A0%D7%A1-%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-4488771337
 
 ---
 ### מצב מקורות
@@ -100,10 +101,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 15 משרות
-- LinkedIn (מאגד — כל החברות): 738 משרות
+- LinkedIn (מאגד — כל החברות): 750 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 153 משרות
+- Mobileye (Lever): 151 משרות
 - NVIDIA (Workday sitemap — חלקי): 10 משרות
 - NVIDIA (jobs.nvidia.com): 424 משרות
 - Qualcomm (Eightfold): 34 משרות
