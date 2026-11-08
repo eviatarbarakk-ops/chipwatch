@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 08.11.2026 00:25
+# ChipWatch — עדכון 08.11.2026 01:54
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1332 משרות בישראל מ-22 מקורות · A=17 B=20 J=18 P=10 C=215
+נסרקו 1345 משרות בישראל מ-22 מקורות · A=17 B=20 J=18 P=10 C=213
 
 ## 🎯 בקרת כיסוי
 
@@ -13,11 +13,10 @@
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 2 · ישיר 0 · LinkedIn 2
-- AWS Annapurna: סה"כ 27 · ישיר 0 · LinkedIn 27
+- AWS Annapurna: סה"כ 25 · ישיר 0 · LinkedIn 25
 - Altair Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Apple: סה"כ 19 · ישיר 9 · LinkedIn 10
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -44,7 +43,7 @@
 - Intel: סה"כ 1 · ישיר 1 · LinkedIn 0
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
-- KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
+- KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -100,7 +99,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 15 משרות
-- LinkedIn (מאגד — כל החברות): 731 משרות
+- LinkedIn (מאגד — כל החברות): 748 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 153 משרות
