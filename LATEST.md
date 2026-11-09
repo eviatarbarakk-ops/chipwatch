@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 09.11.2026 03:37
+# ChipWatch — עדכון 09.11.2026 04:47
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1349 משרות בישראל מ-22 מקורות · A=17 B=20 J=18 P=10 C=217
+נסרקו 1349 משרות בישראל מ-22 מקורות · A=17 B=20 J=18 P=10 C=216
 
 ## 🎯 בקרת כיסוי
 
@@ -63,7 +63,6 @@
 - Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Siemens EDA: סה"כ 1 · ישיר 0 · LinkedIn 1
