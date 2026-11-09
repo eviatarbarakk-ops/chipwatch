@@ -1,12 +1,12 @@
-# ChipWatch — עדכון 09.11.2026 12:31
+# ChipWatch — עדכון 09.11.2026 21:14
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1350 משרות בישראל מ-22 מקורות · A=17 B=21 J=18 P=10 C=216
+נסרקו 1359 משרות בישראל מ-22 מקורות · A=17 B=21 J=20 P=11 C=221
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 10/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital
 - מקורות קריטיים חלשים/ריקים ברצף: אין
@@ -19,7 +19,7 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 19 · ישיר 9 · LinkedIn 10
+- Apple: סה"כ 18 · ישיר 8 · LinkedIn 10
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Asio Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -28,12 +28,15 @@
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 14 · ישיר 3 · LinkedIn 11
+- Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Dialog: סה"כ 2 · ישיר 0 · LinkedIn 2
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - EDF power solutions Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
+- Elbit Systems: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Experis Israel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
+- General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 23 · ישיר 0 · LinkedIn 23
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
@@ -44,22 +47,24 @@
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
-- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Marvell: סה"כ 7 · ישיר 0 · LinkedIn 7
+- Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
-- NVIDIA: סה"כ 44 · ישיר 44 · LinkedIn 0
+- NVIDIA: סה"כ 45 · ישיר 45 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
+- OnTarget Communications: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Q-Factor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
-- QualityAI: סה"כ 1 · ישיר 0 · LinkedIn 1
+- QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
-- Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
+- Rafael: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -77,6 +82,7 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - proteanTecs: סה"כ 1 · ישיר 0 · LinkedIn 1
+- מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
@@ -84,7 +90,7 @@
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 18 משרות
+- Apple (חדשות בישראל): 19 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
@@ -97,11 +103,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 17 משרות
-- LinkedIn (מאגד — כל החברות): 759 משרות
-- Marvell (Workday): 10 משרות
+- LinkedIn (מאגד — כל החברות): 760 משרות
+- Marvell (Workday): 0 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 151 משרות
-- NVIDIA (Workday sitemap — חלקי): 12 משרות
+- Mobileye (Lever): 153 משרות
+- NVIDIA (Workday sitemap — חלקי): 16 משרות
 - NVIDIA (jobs.nvidia.com): 420 משרות
 - Qualcomm (Eightfold): 34 משרות
 - Sandisk (SmartRecruiters): 0 משרות
