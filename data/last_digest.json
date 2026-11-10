@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · 4 משרות חדשות",
- "body": "⏱ מצב מעודכן ל-10.11.2026 19:46\n\n⚡ יש שינוי במשרות:\n\n🆕 [Augury] Hardware Validation & Automation Student\n     Haifa District · מתאים ישירות\n🆕 [Marvell] Design Verification Intern\n     Petah-Tikva · מתאים ישירות\n🆕 [Sandisk] ASIC Front End Validation Intern\n     Omer · מתאים ישירות\n🆕 [Rafael] סטודנט.ית לתואר מתקדם בפיזיקה\n     Be'er Sheva · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 20\n   📘 סטודנט / חומרה-EE: 21\n   🟠 ג'וניור — משרה מלאה: 19\n   🎓 דורש דוקטורט: 11\n   ⚪ לא מסומן סטודנט: 216\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (10.11.2026 19:46), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "🔔 ChipWatch · משרה חדשה אחת",
+ "body": "⏱ מצב מעודכן ל-10.11.2026 20:59\n\n⚡ יש שינוי במשרות:\n\n🆕 [Rocoto] Lab Student\n     Raanana · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 19\n   📘 סטודנט / חומרה-EE: 22\n   🟠 ג'וניור — משרה מלאה: 19\n   🎓 דורש דוקטורט: 11\n   ⚪ לא מסומן סטודנט: 215\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 10/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (10.11.2026 20:59), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "rotating_light",
- "run_id": "10-11-2026_1946",
- "created": "10.11.2026 19:46",
+ "run_id": "10-11-2026_2059",
+ "created": "10.11.2026 20:59",
  "attach": "report.html"
 }
