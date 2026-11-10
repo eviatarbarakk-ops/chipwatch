@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 10.11.2026 12:04
+# ChipWatch — עדכון 10.11.2026 13:54
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1347 משרות בישראל מ-22 מקורות · A=17 B=21 J=19 P=11 C=216
+נסרקו 1351 משרות בישראל מ-22 מקורות · A=17 B=22 J=18 P=11 C=216
 
 ## 🎯 בקרת כיסוי
 
@@ -34,13 +34,13 @@
 - EDF power solutions Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Elbit Systems: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Experis Israel: סה"כ 5 · ישיר 0 · LinkedIn 5
+- Experis Israel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 19 · ישיר 0 · LinkedIn 19
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
-- IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
+- IAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 2 · ישיר 2 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -51,12 +51,12 @@
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
+- Mobileye: סה"כ 20 · ישיר 20 · LinkedIn 0
 - NVIDIA: סה"כ 47 · ישיר 47 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Phantom Technologies LTD: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
@@ -99,11 +99,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 17 משרות
-- LinkedIn (מאגד — כל החברות): 756 משרות
+- LinkedIn (מאגד — כל החברות): 757 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 152 משרות
-- NVIDIA (Workday sitemap — חלקי): 18 משרות
+- Mobileye (Lever): 154 משרות
+- NVIDIA (Workday sitemap — חלקי): 19 משרות
 - NVIDIA (jobs.nvidia.com): 411 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
