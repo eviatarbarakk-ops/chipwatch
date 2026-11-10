@@ -1,12 +1,12 @@
-# ChipWatch — עדכון 10.11.2026 20:59
+# ChipWatch — עדכון 11.11.2026 00:34
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1331 משרות בישראל מ-22 מקורות · A=19 B=22 J=19 P=11 C=215
+נסרקו 1331 משרות בישראל מ-22 מקורות · A=20 B=22 J=19 P=11 C=214
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 10/21 (יעד 10)
+- מקורות ישירים פעילים: 11/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
@@ -46,7 +46,7 @@
 - Johnson & Johnson MedTech: סה"כ 1 · ישיר 0 · LinkedIn 1
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 7 · ישיר 0 · LinkedIn 7
+- Marvell: סה"כ 7 · ישיר 7 · LinkedIn 0
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
@@ -79,10 +79,8 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Rocoto] Lab Student** — Raanana, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/lab-student-at-rocoto-4489641212
 
 ---
 ### מצב מקורות
@@ -101,10 +99,10 @@
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 18 משרות
 - LinkedIn (מאגד — כל החברות): 738 משרות
-- Marvell (Workday): 0 משרות
+- Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
-- NVIDIA (Workday sitemap — חלקי): 22 משרות
+- NVIDIA (Workday sitemap — חלקי): 21 משרות
 - NVIDIA (jobs.nvidia.com): 411 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
