@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 11.11.2026 05:32
+# ChipWatch — עדכון 11.11.2026 11:36
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1330 משרות בישראל מ-22 מקורות · A=20 B=22 J=19 P=11 C=215
+נסרקו 1334 משרות בישראל מ-22 מקורות · A=21 B=22 J=21 P=11 C=214
 
 ## 🎯 בקרת כיסוי
 
@@ -22,7 +22,6 @@
 - Apple: סה"כ 17 · ישיר 8 · LinkedIn 9
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Asio Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Augury: סה"כ 1 · ישיר 0 · LinkedIn 1
 - CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
@@ -39,7 +38,7 @@
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 19 · ישיר 0 · LinkedIn 19
+- Google: סה"כ 21 · ישיר 0 · LinkedIn 21
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -53,16 +52,16 @@
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
-- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
+- NVIDIA: סה"כ 50 · ישיר 50 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
-- Rafael: סה"כ 5 · ישיר 0 · LinkedIn 5
+- Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -80,8 +79,10 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[NVIDIA] Electro Optics Student** — ישראל-Yokneam · מתאים ישירות
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Electro-Optics-Student_JR2028290
 
 ---
 ### מצב מקורות
@@ -99,10 +100,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 18 משרות
-- LinkedIn (מאגד — כל החברות): 739 משרות
+- LinkedIn (מאגד — כל החברות): 742 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 150 משרות
+- Mobileye (Lever): 152 משרות
 - NVIDIA (Workday sitemap — חלקי): 14 משרות
 - NVIDIA (jobs.nvidia.com): 413 משרות
 - Qualcomm (Eightfold): 37 משרות
