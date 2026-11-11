@@ -614,9 +614,9 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893395478487-ic-reliability-practical-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 42,
-  "closed_notified": true,
-  "closed_at": "23.09.2026 22:42"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "NVIDIA|893391708161": {
   "first_seen": "20.09.2026 18:26",
@@ -5806,5 +5806,19 @@
   "company": "Rocoto",
   "url": "https://il.linkedin.com/jobs/view/lab-student-at-rocoto-4489641212",
   "tier": "B"
+ },
+ "NVIDIA|893398651863": {
+  "first_seen": "11.11.2026 04:14",
+  "title": "Chip Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398651863-chip-design-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "LI|4487859733": {
+  "first_seen": "11.11.2026 04:14",
+  "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+  "company": "Canonical",
+  "url": "https://il.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487859733",
+  "tier": "C"
  }
 }
