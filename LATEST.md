@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 11.11.2026 20:57
+# ChipWatch — עדכון 12.11.2026 01:40
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1342 משרות בישראל מ-22 מקורות · A=20 B=25 J=19 P=11 C=214
+נסרקו 1343 משרות בישראל מ-22 מקורות · A=20 B=25 J=17 P=11 C=214
 
 ## 🎯 בקרת כיסוי
 
@@ -19,7 +19,7 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 17 · ישיר 8 · LinkedIn 9
+- Apple: סה"כ 17 · ישיר 9 · LinkedIn 8
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
@@ -33,12 +33,11 @@
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Experis: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 21 · ישיר 0 · LinkedIn 21
+- Google: סה"כ 19 · ישיר 0 · LinkedIn 19
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - IEC - Israel Electric Corporation חברת החשמל לישראל בע"מ: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -57,6 +56,7 @@
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
@@ -86,7 +86,7 @@
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 18 משרות
+- Apple (חדשות בישראל): 17 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
@@ -99,7 +99,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 747 משרות
+- LinkedIn (מאגד — כל החברות): 750 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
