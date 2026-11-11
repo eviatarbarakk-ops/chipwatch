@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 11.11.2026 19:27
+# ChipWatch — עדכון 11.11.2026 20:57
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1341 משרות בישראל מ-22 מקורות · A=21 B=25 J=19 P=11 C=214
+נסרקו 1342 משרות בישראל מ-22 מקורות · A=20 B=25 J=19 P=11 C=214
 
 ## 🎯 בקרת כיסוי
 
@@ -33,6 +33,7 @@
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Experis: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -46,7 +47,7 @@
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 7 · ישיר 6 · LinkedIn 1
+- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
@@ -56,7 +57,6 @@
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
@@ -80,10 +80,8 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Intel] Mechanical\Materials\Chemical Engineering Student for Intel Kiryat Gat** — ישראל, Kiryat-Gat · סטודנט — לא תכנון שבבים
-  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Mechanical-Materials-Chemical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289159
 
 ---
 ### מצב מקורות
