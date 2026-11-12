@@ -5918,5 +5918,33 @@
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200692898-0881/soc-physical-design-engineer",
   "tier": "C"
+ },
+ "NVIDIA|893398251502": {
+  "first_seen": "12.11.2026 06:20",
+  "title": "Electro Optics Student",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398251502-electro-optics-student-israel-yokneam?domain=nvidia.com",
+  "tier": "A"
+ },
+ "NVIDIA|893398674993": {
+  "first_seen": "12.11.2026 06:20",
+  "title": "Chip Design Hw Emulation Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398674993-chip-design-hw-emulation-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "LI|4488655882": {
+  "first_seen": "12.11.2026 06:20",
+  "title": "Chip Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://il.linkedin.com/jobs/view/chip-design-engineer-at-nvidia-4488655882",
+  "tier": "C"
+ },
+ "LI|4488661605": {
+  "first_seen": "12.11.2026 06:20",
+  "title": "Chip Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://il.linkedin.com/jobs/view/chip-design-engineer-at-nvidia-4488661605",
+  "tier": "C"
  }
 }

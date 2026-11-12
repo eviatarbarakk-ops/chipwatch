@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 12.11.2026 03:15
+# ChipWatch — עדכון 12.11.2026 06:20
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1344 משרות בישראל מ-22 מקורות · A=20 B=25 J=17 P=11 C=214
+נסרקו 1346 משרות בישראל מ-22 מקורות · A=21 B=25 J=17 P=11 C=215
 
 ## 🎯 בקרת כיסוי
 
@@ -24,7 +24,7 @@
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Augury: סה"כ 1 · ישיר 0 · LinkedIn 1
-- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
+- CEVA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 15 · ישיר 3 · LinkedIn 12
@@ -52,7 +52,7 @@
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 18 · ישיר 18 · LinkedIn 0
-- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
+- NVIDIA: סה"כ 52 · ישיר 50 · LinkedIn 2
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -80,8 +80,10 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[NVIDIA] Electro Optics Student** — ישראל · מתאים ישירות
+  https://jobs.nvidia.com/careers/job/893398251502-electro-optics-student-israel-yokneam?domain=nvidia.com
 
 ---
 ### מצב מקורות
@@ -99,12 +101,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 751 משרות
+- LinkedIn (מאגד — כל החברות): 750 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
 - NVIDIA (Workday sitemap — חלקי): 19 משרות
-- NVIDIA (jobs.nvidia.com): 413 משרות
+- NVIDIA (jobs.nvidia.com): 416 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
