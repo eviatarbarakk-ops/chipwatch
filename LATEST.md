@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 12.11.2026 19:11
+# ChipWatch — עדכון 12.11.2026 22:49
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1344 משרות בישראל מ-22 מקורות · A=20 B=23 J=18 P=12 C=211
+נסרקו 1339 משרות בישראל מ-22 מקורות · A=20 B=24 J=18 P=12 C=207
 
 ## 🎯 בקרת כיסוי
 
@@ -19,7 +19,7 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 18 · ישיר 10 · LinkedIn 8
+- Apple: סה"כ 16 · ישיר 8 · LinkedIn 8
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
@@ -61,7 +61,7 @@
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
-- Rafael: סה"כ 5 · ישיר 0 · LinkedIn 5
+- Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -79,13 +79,15 @@
 - Tower Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Apple] MSc Hardware Engineering Student** — ישראל (הרצליה / חיפה / ירושלים) · סטודנט — לא תכנון שבבים · 20 Hours
+  https://jobs.apple.com/en-us/details/200694237-1451/msc-hardware-engineering-student
 
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 18 משרות
+- Apple (חדשות בישראל): 15 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
@@ -98,11 +100,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 750 משרות
+- LinkedIn (מאגד — כל החברות): 748 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 152 משרות
-- NVIDIA (Workday sitemap — חלקי): 21 משרות
+- NVIDIA (Workday sitemap — חלקי): 19 משרות
 - NVIDIA (jobs.nvidia.com): 416 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות

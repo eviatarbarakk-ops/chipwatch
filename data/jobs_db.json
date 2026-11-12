@@ -5974,5 +5974,19 @@
   "company": "Apple",
   "url": "https://jobs.apple.com/en-us/details/200694502-0865/ms-c-ph-d-process-engineering-intern-camera-modules",
   "tier": "P"
+ },
+ "Apple|200694237": {
+  "first_seen": "12.11.2026 22:49",
+  "title": "MSc Hardware Engineering Student",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200694237-1451/msc-hardware-engineering-student",
+  "tier": "B"
+ },
+ "Apple|200694733": {
+  "first_seen": "12.11.2026 22:49",
+  "title": "Silicon Validation Software Engineer: CPU and Memory Hierarchy",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200694733-1451/silicon-validation-software-engineer-cpu-and-memory-hierarchy",
+  "tier": "C"
  }
 }
