@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 12.11.2026 22:49
+# ChipWatch — עדכון 13.11.2026 00:47
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1339 משרות בישראל מ-22 מקורות · A=20 B=24 J=18 P=12 C=207
+נסרקו 1339 משרות בישראל מ-22 מקורות · A=20 B=24 J=18 P=12 C=206
 
 ## 🎯 בקרת כיסוי
 
@@ -52,7 +52,7 @@
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
-- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
+- NVIDIA: סה"כ 48 · ישיר 48 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -79,10 +79,8 @@
 - Tower Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Apple] MSc Hardware Engineering Student** — ישראל (הרצליה / חיפה / ירושלים) · סטודנט — לא תכנון שבבים · 20 Hours
-  https://jobs.apple.com/en-us/details/200694237-1451/msc-hardware-engineering-student
 
 ---
 ### מצב מקורות
@@ -100,11 +98,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 748 משרות
+- LinkedIn (מאגד — כל החברות): 749 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 152 משרות
-- NVIDIA (Workday sitemap — חלקי): 19 משרות
+- NVIDIA (Workday sitemap — חלקי): 18 משרות
 - NVIDIA (jobs.nvidia.com): 416 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
