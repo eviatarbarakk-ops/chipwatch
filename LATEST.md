@@ -1,12 +1,12 @@
-# ChipWatch — עדכון 13.11.2026 13:18
+# ChipWatch — עדכון 13.11.2026 18:48
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1318 משרות בישראל מ-22 מקורות · A=19 B=24 J=18 P=12 C=204
+נסרקו 1315 משרות בישראל מ-22 מקורות · A=19 B=25 J=18 P=11 C=203
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 10/21 (יעד 10)
 - Tier-1 שלא הופיעו: NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
@@ -14,12 +14,11 @@
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 2 · ישיר 0 · LinkedIn 2
 - AWS Annapurna: סה"כ 26 · ישיר 0 · LinkedIn 26
-- Altair Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
+- Altera: סה"כ 15 · ישיר 0 · LinkedIn 15
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 16 · ישיר 8 · LinkedIn 8
+- Apple: סה"כ 15 · ישיר 7 · LinkedIn 8
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
@@ -56,6 +55,7 @@
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Nuvoton Technology Israel Ltd: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
@@ -65,7 +65,6 @@
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- SPD Technology: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Sandisk: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Siemens EDA: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -78,14 +77,16 @@
 - Tower Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Altera] Engineering Compute student** — Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/engineering-compute-student-at-altera-4490710604
 
 ---
 ### מצב מקורות
 
 - Apple (חדשות בישראל): 15 משרות
-- Apple (מעקב משרות ידועות): 1 משרות
+- Apple (מעקב משרות ידועות): 0 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
 - Ashby (etched): 0 משרות
@@ -97,10 +98,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 751 משרות
+- LinkedIn (מאגד — כל החברות): 750 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 152 משרות
+- Mobileye (Lever): 151 משרות
 - NVIDIA (Workday sitemap — חלקי): 16 משרות
 - NVIDIA (jobs.nvidia.com): 399 משרות
 - Qualcomm (Eightfold): 37 משרות
