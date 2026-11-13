@@ -1,4 +1,4 @@
-# ChipWatch — עדכון 13.11.2026 03:34
+# ChipWatch — עדכון 13.11.2026 05:00
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
@@ -79,10 +79,8 @@
 - Tower Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[NVIDIA] Electro Optics Student** — Yokneam Ilit, North District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/electro-optics-student-at-nvidia-4489085343
 
 ---
 ### מצב מקורות
