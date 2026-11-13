@@ -1,12 +1,12 @@
-# ChipWatch — עדכון 13.11.2026 18:48
+# ChipWatch — עדכון 13.11.2026 20:37
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1315 משרות בישראל מ-22 מקורות · A=19 B=25 J=18 P=11 C=203
+נסרקו 1313 משרות בישראל מ-22 מקורות · A=19 B=25 J=18 P=12 C=203
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 10/21 (יעד 10)
+- מקורות ישירים פעילים: 11/21 (יעד 10)
 - Tier-1 שלא הופיעו: NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
@@ -18,7 +18,7 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 15 · ישיר 7 · LinkedIn 8
+- Apple: סה"כ 16 · ישיר 8 · LinkedIn 8
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
@@ -77,16 +77,14 @@
 - Tower Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Altera] Engineering Compute student** — Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/engineering-compute-student-at-altera-4490710604
 
 ---
 ### מצב מקורות
 
 - Apple (חדשות בישראל): 15 משרות
-- Apple (מעקב משרות ידועות): 0 משרות
+- Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
 - Ashby (etched): 0 משרות
@@ -98,11 +96,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 750 משרות
+- LinkedIn (מאגד — כל החברות): 748 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
-- NVIDIA (Workday sitemap — חלקי): 16 משרות
+- NVIDIA (Workday sitemap — חלקי): 15 משרות
 - NVIDIA (jobs.nvidia.com): 399 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
