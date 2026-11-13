@@ -7,32 +7,32 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 337
+  "weak_streak": 338
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 368,
-  "weak_streak": 368
+  "zero_streak": 369,
+  "weak_streak": 369
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 368,
-  "weak_streak": 368
+  "zero_streak": 369,
+  "weak_streak": 369
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 368,
-  "weak_streak": 368
+  "zero_streak": 369,
+  "weak_streak": 369
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 368,
-  "weak_streak": 368
+  "zero_streak": 369,
+  "weak_streak": 369
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 368,
-  "weak_streak": 368
+  "zero_streak": 369,
+  "weak_streak": 369
  },
  "Cisco (Phenom)": {
   "last_count": 4,
@@ -46,23 +46,23 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 368,
-  "weak_streak": 368
+  "zero_streak": 369,
+  "weak_streak": 369
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 368,
-  "weak_streak": 368
+  "zero_streak": 369,
+  "weak_streak": 369
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 368,
-  "weak_streak": 368
+  "zero_streak": 369,
+  "weak_streak": 369
  },
  "Intel (Workday)": {
-  "last_count": 19,
-  "zero_streak": 0,
-  "weak_streak": 0
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
  },
  "Marvell (Workday)": {
   "last_count": 10,
@@ -80,9 +80,9 @@
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 15,
-  "zero_streak": 0,
-  "weak_streak": 0
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
  },
  "NVIDIA (jobs.nvidia.com)": {
   "last_count": 399,
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 356,
-  "weak_streak": 356
+  "zero_streak": 357,
+  "weak_streak": 357
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 368,
-  "weak_streak": 368
+  "zero_streak": 369,
+  "weak_streak": 369
  }
 }
