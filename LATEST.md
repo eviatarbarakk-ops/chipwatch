@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 14.11.2026 14:21
+# ChipWatch — עדכון 14.11.2026 17:58
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1294 משרות בישראל מ-22 מקורות · A=19 B=25 J=18 P=12 C=202
+נסרקו 1293 משרות בישראל מ-22 מקורות · A=19 B=25 J=18 P=12 C=203
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 8/21 (יעד 10)
+- מקורות ישירים פעילים: 9/21 (יעד 10)
 - Tier-1 שלא הופיעו: NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=4, weak=4); Marvell (Workday) (count=0, zero=4, weak=4)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=5, weak=5)
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -40,11 +40,11 @@
 - Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Intel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 7 · ישיר 0 · LinkedIn 7
+- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
@@ -59,12 +59,13 @@
 - Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
-- Rafael: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Samsung Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Siemens EDA: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SolarEdge: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -96,8 +97,8 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 748 משרות
-- Marvell (Workday): 0 משרות
+- LinkedIn (מאגד — כל החברות): 747 משרות
+- Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
 - NVIDIA (Workday sitemap — חלקי): 0 משרות
