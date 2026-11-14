@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 14.11.2026 04:31
+# ChipWatch — עדכון 14.11.2026 07:13
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1293 משרות בישראל מ-22 מקורות · A=19 B=25 J=18 P=12 C=202
+נסרקו 1295 משרות בישראל מ-22 מקורות · A=19 B=25 J=18 P=12 C=204
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: אין
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=2, weak=2); Marvell (Workday) (count=0, zero=2, weak=2)
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -23,7 +23,7 @@
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Augury: סה"כ 1 · ישיר 0 · LinkedIn 1
-- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
+- CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 15 · ישיר 3 · LinkedIn 12
@@ -75,12 +75,11 @@
 - Tata Consultancy Services: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Tower Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
+- W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Marvell] Design Verification Intern** — Petah Tikva, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4487848517
 
 ---
 ### מצב מקורות
@@ -98,7 +97,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 746 משרות
+- LinkedIn (מאגד — כל החברות): 748 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 151 משרות
