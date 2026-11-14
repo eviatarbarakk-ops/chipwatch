@@ -1,10 +1,10 @@
 {
  "subject": "⚠️ ChipWatch · אזהרת כיסוי",
- "body": "⏱ מצב מעודכן ל-14.11.2026 22:38\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 19\n   📘 סטודנט / חומרה-EE: 25\n   🟠 ג'וניור — משרה מלאה: 18\n   🎓 דורש דוקטורט: 12\n   ⚪ לא מסומן סטודנט: 203\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (14.11.2026 22:38), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "body": "⏱ מצב מעודכן ל-15.11.2026 00:37\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 19\n   📘 סטודנט / חומרה-EE: 25\n   🟠 ג'וניור — משרה מלאה: 18\n   🎓 דורש דוקטורט: 12\n   ⚪ לא מסומן סטודנט: 203\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (15.11.2026 00:37), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "warning",
- "run_id": "14-11-2026_2238",
- "created": "14.11.2026 22:38",
+ "run_id": "15-11-2026_0037",
+ "created": "15.11.2026 00:37",
  "attach": "report.html"
 }
