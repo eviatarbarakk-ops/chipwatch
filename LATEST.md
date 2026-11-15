@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 15.11.2026 18:40
+# ChipWatch — עדכון 15.11.2026 21:57
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1314 משרות בישראל מ-22 מקורות · A=20 B=29 J=18 P=12 C=205
+נסרקו 1316 משרות בישראל מ-22 מקורות · A=20 B=29 J=18 P=12 C=205
 
 ## 🎯 בקרת כיסוי
 
@@ -62,7 +62,7 @@
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Rafael: סה"כ 2 · ישיר 0 · LinkedIn 2
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -78,6 +78,7 @@
 - Tata Consultancy Services: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Unconventional AI: סה"כ 1 · ישיר 0 · LinkedIn 1
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -101,10 +102,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 745 משרות
+- LinkedIn (מאגד — כל החברות): 748 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 149 משרות
+- Mobileye (Lever): 148 משרות
 - NVIDIA (Workday sitemap — חלקי): 12 משרות
 - NVIDIA (jobs.nvidia.com): 401 משרות
 - Qualcomm (Eightfold): 37 משרות
