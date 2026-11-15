@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 15.11.2026 16:38
+# ChipWatch — עדכון 15.11.2026 18:40
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1316 משרות בישראל מ-22 מקורות · A=20 B=28 J=18 P=12 C=206
+נסרקו 1314 משרות בישראל מ-22 מקורות · A=20 B=29 J=18 P=12 C=205
 
 ## 🎯 בקרת כיסוי
 
@@ -18,7 +18,7 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 18 · ישיר 8 · LinkedIn 10
+- Apple: סה"כ 16 · ישיר 8 · LinkedIn 8
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
@@ -42,7 +42,7 @@
 - HR Hadarly: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 3 · ישיר 3 · LinkedIn 0
+- Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -62,7 +62,7 @@
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -82,10 +82,8 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Yael Korentec Technologies] Electrical Engineering Student** — Holon, Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/electrical-engineering-student-at-yael-korentec-technologies-4491259008
 
 ---
 ### מצב מקורות
@@ -102,12 +100,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 20 משרות
-- LinkedIn (מאגד — כל החברות): 744 משרות
+- Intel (Workday): 21 משרות
+- LinkedIn (מאגד — כל החברות): 745 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 149 משרות
-- NVIDIA (Workday sitemap — חלקי): 13 משרות
+- NVIDIA (Workday sitemap — חלקי): 12 משרות
 - NVIDIA (jobs.nvidia.com): 401 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
