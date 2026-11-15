@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 15.11.2026 11:38
+# ChipWatch — עדכון 15.11.2026 16:38
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1314 משרות בישראל מ-22 מקורות · A=20 B=27 J=18 P=12 C=205
+נסרקו 1316 משרות בישראל מ-22 מקורות · A=20 B=28 J=18 P=12 C=206
 
 ## 🎯 בקרת כיסוי
 
@@ -32,12 +32,14 @@
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Experis Israel: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
+- Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 19 · ישיר 0 · LinkedIn 19
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
+- HR Hadarly: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 3 · ישיר 3 · LinkedIn 0
@@ -45,7 +47,7 @@
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
-- Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -60,10 +62,9 @@
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Rafael: סה"כ 2 · ישיר 0 · LinkedIn 2
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SMARTSHOOTER: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -79,15 +80,12 @@
 - Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 3 משרות סטודנט חדשות
+## 🆕 1 משרות סטודנט חדשות
 
-- **[Marvell] Physical Design Intern** — Yokneam · מתאים ישירות
-  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557
-- **[Marvell] Software/Firmware Engineering Intern** — Petah-Tikva · סטודנט — לא תכנון שבבים
-  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/Software-Firmware-Engineering_2604496
-- **[Tower Semiconductor] Equipment Technician Student** — Migdal HaEmek, North District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/equipment-technician-student-at-tower-semiconductor-4490221380
+- **[Yael Korentec Technologies] Electrical Engineering Student** — Holon, Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/electrical-engineering-student-at-yael-korentec-technologies-4491259008
 
 ---
 ### מצב מקורות
@@ -104,12 +102,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 18 משרות
-- LinkedIn (מאגד — כל החברות): 747 משרות
+- Intel (Workday): 20 משרות
+- LinkedIn (מאגד — כל החברות): 744 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 150 משרות
-- NVIDIA (Workday sitemap — חלקי): 10 משרות
+- Mobileye (Lever): 149 משרות
+- NVIDIA (Workday sitemap — חלקי): 13 משרות
 - NVIDIA (jobs.nvidia.com): 401 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
