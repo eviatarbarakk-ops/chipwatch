@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 15.11.2026 08:53
+# ChipWatch — עדכון 15.11.2026 11:38
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1304 משרות בישראל מ-22 מקורות · A=19 B=25 J=18 P=12 C=202
+נסרקו 1314 משרות בישראל מ-22 מקורות · A=20 B=27 J=18 P=12 C=205
 
 ## 🎯 בקרת כיסוי
 
@@ -18,7 +18,7 @@
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 16 · ישיר 8 · LinkedIn 8
+- Apple: סה"כ 18 · ישיר 8 · LinkedIn 10
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
@@ -30,21 +30,21 @@
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Elbit Systems: סה"כ 8 · ישיר 0 · LinkedIn 8
+- Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 19 · ישיר 0 · LinkedIn 19
-- Gotfriends: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 3 · ישיר 3 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
+- Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
@@ -66,6 +66,7 @@
 - Retym, Inc: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SMARTSHOOTER: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Sandisk: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Siemens EDA: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -75,14 +76,18 @@
 - Synopsys: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Tata Consultancy Services: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
-- Tower Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## 🆕 3 משרות סטודנט חדשות
 
-- **[Ness Technologies | נס טכנולוגיות] Hardware Engineering Student** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/hardware-engineering-student-at-ness-technologies-%D7%A0%D7%A1-%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-4491216862
+- **[Marvell] Physical Design Intern** — Yokneam · מתאים ישירות
+  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557
+- **[Marvell] Software/Firmware Engineering Intern** — Petah-Tikva · סטודנט — לא תכנון שבבים
+  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/Software-Firmware-Engineering_2604496
+- **[Tower Semiconductor] Equipment Technician Student** — Migdal HaEmek, North District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/equipment-technician-student-at-tower-semiconductor-4490221380
 
 ---
 ### מצב מקורות
@@ -99,11 +104,11 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 744 משרות
-- Marvell (Workday): 10 משרות
+- Intel (Workday): 18 משרות
+- LinkedIn (מאגד — כל החברות): 747 משרות
+- Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 151 משרות
+- Mobileye (Lever): 150 משרות
 - NVIDIA (Workday sitemap — חלקי): 10 משרות
 - NVIDIA (jobs.nvidia.com): 401 משרות
 - Qualcomm (Eightfold): 37 משרות
