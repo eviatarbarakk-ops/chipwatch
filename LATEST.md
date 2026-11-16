@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 16.11.2026 08:01
+# ChipWatch — עדכון 16.11.2026 10:07
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1317 משרות בישראל מ-22 מקורות · A=20 B=30 J=18 P=12 C=208
+נסרקו 1318 משרות בישראל מ-22 מקורות · A=20 B=31 J=18 P=12 C=206
 
 ## 🎯 בקרת כיסוי
 
@@ -28,11 +28,11 @@
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 15 · ישיר 3 · LinkedIn 12
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Dialog: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Dialog: סה"כ 2 · ישיר 0 · LinkedIn 2
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Experis Israel: סה"כ 5 · ישיר 0 · LinkedIn 5
+- Experis Israel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -42,7 +42,7 @@
 - HR Hadarly: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 4 · ישיר 4 · LinkedIn 0
+- Intel: סה"כ 4 · ישיר 3 · LinkedIn 1
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -51,8 +51,8 @@
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
-- NVIDIA: סה"כ 46 · ישיר 44 · LinkedIn 2
+- Mobileye: סה"כ 20 · ישיר 20 · LinkedIn 0
+- NVIDIA: סה"כ 44 · ישיר 44 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -83,8 +83,10 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Mobileye] Algorithm Developer Student** — Jerusalem, ישראל · סטודנט — לא תכנון שבבים
+  https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2
 
 ---
 ### מצב מקורות
@@ -101,12 +103,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 746 משרות
+- Intel (Workday): 19 משרות
+- LinkedIn (מאגד — כל החברות): 745 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 149 משרות
-- NVIDIA (Workday sitemap — חלקי): 15 משרות
+- Mobileye (Lever): 152 משרות
+- NVIDIA (Workday sitemap — חלקי): 17 משרות
 - NVIDIA (jobs.nvidia.com): 398 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
