@@ -1,14 +1,14 @@
-# ChipWatch — עדכון 16.11.2026 10:07
+# ChipWatch — עדכון 16.11.2026 17:38
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1318 משרות בישראל מ-22 מקורות · A=20 B=31 J=18 P=12 C=206
+נסרקו 1315 משרות בישראל מ-22 מקורות · A=20 B=30 J=18 P=12 C=208
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 11/21 (יעד 10)
-- Tier-1 שלא הופיעו: NXP
-- חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
+- Tier-1 שלא הופיעו: Infineon, NXP
+- חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
@@ -37,21 +37,19 @@
 - Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 19 · ישיר 0 · LinkedIn 19
+- Google: סה"כ 17 · ישיר 0 · LinkedIn 17
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - HR Hadarly: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
-- Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 4 · ישיר 3 · LinkedIn 1
+- Intel: סה"כ 5 · ישיר 5 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
-- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Mobileye: סה"כ 20 · ישיר 20 · LinkedIn 0
+- Mobileye: סה"כ 21 · ישיר 21 · LinkedIn 0
 - NVIDIA: סה"כ 44 · ישיר 44 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -62,13 +60,14 @@
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SMARTSHOOTER: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Samsung Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Samsung Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Sandisk: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Siemens EDA: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SolarEdge: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -83,10 +82,12 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## 🆕 2 משרות סטודנט חדשות
 
-- **[Mobileye] Algorithm Developer Student** — Jerusalem, ישראל · סטודנט — לא תכנון שבבים
-  https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2
+- **[Intel] Practical Engineering Student for Intel Kiryat Gat** — ישראל, Kiryat-Gat · סטודנט — לא תכנון שבבים
+  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289115-1
+- **[Intel] Production ME Student for Intel Kiryat Gat** — ישראל, Kiryat-Gat · סטודנט — לא תכנון שבבים
+  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Production-ME-Student-for-Intel-Kiryat-Gat_JR0289122
 
 ---
 ### מצב מקורות
@@ -103,12 +104,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 19 משרות
-- LinkedIn (מאגד — כל החברות): 745 משרות
+- Intel (Workday): 21 משרות
+- LinkedIn (מאגד — כל החברות): 742 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 152 משרות
-- NVIDIA (Workday sitemap — חלקי): 17 משרות
+- Mobileye (Lever): 150 משרות
+- NVIDIA (Workday sitemap — חלקי): 18 משרות
 - NVIDIA (jobs.nvidia.com): 398 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
