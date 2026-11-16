@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 16.11.2026 01:55
+# ChipWatch — עדכון 16.11.2026 03:12
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1315 משרות בישראל מ-22 מקורות · A=20 B=29 J=18 P=12 C=205
+נסרקו 1314 משרות בישראל מ-22 מקורות · A=20 B=30 J=18 P=12 C=206
 
 ## 🎯 בקרת כיסוי
 
@@ -13,7 +13,7 @@
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 26 · ישיר 0 · LinkedIn 26
+- AWS Annapurna: סה"כ 28 · ישיר 0 · LinkedIn 28
 - Altera: סה"כ 15 · ישיר 0 · LinkedIn 15
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -83,8 +83,10 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[AWS Annapurna] System Integration Student, SPIV team** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/system-integration-student-spiv-team-at-annapurna-labs-4491271642
 
 ---
 ### מצב מקורות
@@ -102,7 +104,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 747 משרות
+- LinkedIn (מאגד — כל החברות): 746 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 148 משרות
