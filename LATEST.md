@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 16.11.2026 03:12
+# ChipWatch — עדכון 16.11.2026 08:01
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1314 משרות בישראל מ-22 מקורות · A=20 B=30 J=18 P=12 C=206
+נסרקו 1317 משרות בישראל מ-22 מקורות · A=20 B=30 J=18 P=12 C=208
 
 ## 🎯 בקרת כיסוי
 
@@ -52,7 +52,7 @@
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
-- NVIDIA: סה"כ 45 · ישיר 45 · LinkedIn 0
+- NVIDIA: סה"כ 46 · ישיר 44 · LinkedIn 2
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -62,7 +62,7 @@
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -83,10 +83,8 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[AWS Annapurna] System Integration Student, SPIV team** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/system-integration-student-spiv-team-at-annapurna-labs-4491271642
 
 ---
 ### מצב מקורות
@@ -107,9 +105,9 @@
 - LinkedIn (מאגד — כל החברות): 746 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 148 משרות
-- NVIDIA (Workday sitemap — חלקי): 12 משרות
-- NVIDIA (jobs.nvidia.com): 401 משרות
+- Mobileye (Lever): 149 משרות
+- NVIDIA (Workday sitemap — חלקי): 15 משרות
+- NVIDIA (jobs.nvidia.com): 398 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
