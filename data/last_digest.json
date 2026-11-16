@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · 3 משרות חדשות",
- "body": "⏱ מצב מעודכן ל-16.11.2026 20:42\n\n⚡ יש שינוי במשרות:\n\n🆕 [AWS Annapurna] Chip Design Student\n     Haifa · מתאים ישירות\n🆕 [AWS Annapurna] Chip Design Student, Graviton Server\n     Tel Aviv · מתאים ישירות\n🆕 [Applied Materials] Student Lab Assistant\n     Rehovot · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 21\n   📘 סטודנט / חומרה-EE: 29\n   🟠 ג'וניור — משרה מלאה: 18\n   🎓 דורש דוקטורט: 12\n   ⚪ לא מסומן סטודנט: 206\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (16.11.2026 20:42), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "⚠️ ChipWatch · אזהרת כיסוי",
+ "body": "⏱ מצב מעודכן ל-17.11.2026 01:51\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 21\n   📘 סטודנט / חומרה-EE: 29\n   🟠 ג'וניור — משרה מלאה: 18\n   🎓 דורש דוקטורט: 11\n   ⚪ לא מסומן סטודנט: 209\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (17.11.2026 01:51), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
- "tags": "rotating_light",
- "run_id": "16-11-2026_2042",
- "created": "16.11.2026 20:42",
+ "tags": "warning",
+ "run_id": "17-11-2026_0151",
+ "created": "17.11.2026 01:51",
  "attach": "report.html"
 }

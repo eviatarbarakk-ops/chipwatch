@@ -6261,5 +6261,19 @@
   "company": "Applied Materials",
   "url": "https://il.linkedin.com/jobs/view/student-lab-assistant-at-applied-materials-israel-4490121278",
   "tier": "B"
+ },
+ "NVIDIA|JR2029745": {
+  "first_seen": "17.11.2026 01:51",
+  "title": "Verification Chip Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Verification-Chip-Design-Engineer_JR2029745",
+  "tier": "C"
+ },
+ "LI|4490128490": {
+  "first_seen": "17.11.2026 01:51",
+  "title": "FPGA Engineer",
+  "company": "Ethosia",
+  "url": "https://il.linkedin.com/jobs/view/fpga-engineer-at-ethosia-4490128490",
+  "tier": "C"
  }
 }

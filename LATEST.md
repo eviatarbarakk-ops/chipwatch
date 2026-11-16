@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 16.11.2026 20:42
+# ChipWatch — עדכון 17.11.2026 01:51
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1311 משרות בישראל מ-22 מקורות · A=21 B=29 J=18 P=12 C=206
+נסרקו 1318 משרות בישראל מ-22 מקורות · A=21 B=29 J=18 P=11 C=209
 
 ## 🎯 בקרת כיסוי
 
@@ -13,9 +13,8 @@
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 28 · ישיר 0 · LinkedIn 28
+- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
-- Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Apple: סה"כ 16 · ישיר 8 · LinkedIn 8
@@ -31,10 +30,9 @@
 - Dialog: סה"כ 2 · ישיר 0 · LinkedIn 2
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
-- Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Ethosia: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Experis Israel: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
-- Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 17 · ישיר 0 · LinkedIn 17
@@ -50,7 +48,7 @@
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
-- NVIDIA: סה"כ 44 · ישיר 44 · LinkedIn 0
+- NVIDIA: סה"כ 46 · ישיר 46 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -82,14 +80,8 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Yael Korentec Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 3 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[AWS Annapurna] Chip Design Student** — Haifa, Haifa District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/chip-design-student-chip-design-student-at-annapurna-labs-4490125372
-- **[AWS Annapurna] Chip Design Student, Graviton Server** — Tel Aviv, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/chip-design-student-graviton-server-at-annapurna-labs-4490123312
-- **[Applied Materials] Student Lab Assistant** — Rehovot, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/student-lab-assistant-at-applied-materials-israel-4490121278
 
 ---
 ### מצב מקורות
@@ -107,11 +99,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 743 משרות
+- LinkedIn (מאגד — כל החברות): 745 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 148 משרות
-- NVIDIA (Workday sitemap — חלקי): 15 משרות
+- Mobileye (Lever): 147 משרות
+- NVIDIA (Workday sitemap — חלקי): 22 משרות
 - NVIDIA (jobs.nvidia.com): 398 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
