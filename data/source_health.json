@@ -7,32 +7,32 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 364
+  "weak_streak": 365
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 395,
-  "weak_streak": 395
+  "zero_streak": 396,
+  "weak_streak": 396
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 395,
-  "weak_streak": 395
+  "zero_streak": 396,
+  "weak_streak": 396
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 395,
-  "weak_streak": 395
+  "zero_streak": 396,
+  "weak_streak": 396
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 395,
-  "weak_streak": 395
+  "zero_streak": 396,
+  "weak_streak": 396
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 395,
-  "weak_streak": 395
+  "zero_streak": 396,
+  "weak_streak": 396
  },
  "Cisco (Phenom)": {
   "last_count": 4,
@@ -46,18 +46,18 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 395,
-  "weak_streak": 395
+  "zero_streak": 396,
+  "weak_streak": 396
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 395,
-  "weak_streak": 395
+  "zero_streak": 396,
+  "weak_streak": 396
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 395,
-  "weak_streak": 395
+  "zero_streak": 396,
+  "weak_streak": 396
  },
  "Intel (Workday)": {
   "last_count": 21,
@@ -75,12 +75,12 @@
   "weak_streak": 0
  },
  "Mobileye (Lever)": {
-  "last_count": 147,
+  "last_count": 145,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 17,
+  "last_count": 19,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 383,
-  "weak_streak": 383
+  "zero_streak": 384,
+  "weak_streak": 384
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 395,
-  "weak_streak": 395
+  "zero_streak": 396,
+  "weak_streak": 396
  }
 }
