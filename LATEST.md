@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 17.11.2026 21:27
+# ChipWatch — עדכון 18.11.2026 01:49
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1316 משרות בישראל מ-22 מקורות · A=20 B=31 J=18 P=11 C=212
+נסרקו 1308 משרות בישראל מ-22 מקורות · A=19 B=31 J=17 P=11 C=213
 
 ## 🎯 בקרת כיסוי
 
@@ -33,6 +33,7 @@
 - Ethosia: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Experis Israel: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
+- Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Flex: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -44,7 +45,7 @@
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 8 · ישיר 7 · LinkedIn 1
+- Marvell: סה"כ 7 · ישיר 7 · LinkedIn 0
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -73,7 +74,7 @@
 - Stratasys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Synopsys: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Tata Consultancy Services: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Texas Instruments: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Texas Instruments: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Unconventional AI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Veriest: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -100,11 +101,11 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 745 משרות
+- LinkedIn (מאגד — כל החברות): 743 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 147 משרות
-- NVIDIA (Workday sitemap — חלקי): 18 משרות
+- NVIDIA (Workday sitemap — חלקי): 11 משרות
 - NVIDIA (jobs.nvidia.com): 401 משרות
 - Qualcomm (Eightfold): 38 משרות
 - Sandisk (SmartRecruiters): 0 משרות
