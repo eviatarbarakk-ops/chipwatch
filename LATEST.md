@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 17.11.2026 01:51
+# ChipWatch — עדכון 17.11.2026 04:10
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1318 משרות בישראל מ-22 מקורות · A=21 B=29 J=18 P=11 C=209
+נסרקו 1325 משרות בישראל מ-22 מקורות · A=21 B=30 J=18 P=11 C=210
 
 ## 🎯 בקרת כיסוי
 
@@ -48,12 +48,12 @@
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 19 · ישיר 19 · LinkedIn 0
-- NVIDIA: סה"כ 46 · ישיר 46 · LinkedIn 0
+- NVIDIA: סה"כ 47 · ישיר 47 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Parallel Wireless: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 11 · ישיר 8 · LinkedIn 3
+- Qualcomm: סה"כ 12 · ישיר 9 · LinkedIn 3
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -99,12 +99,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 21 משרות
-- LinkedIn (מאגד — כל החברות): 745 משרות
+- LinkedIn (מאגד — כל החברות): 751 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 147 משרות
 - NVIDIA (Workday sitemap — חלקי): 22 משרות
-- NVIDIA (jobs.nvidia.com): 398 משרות
-- Qualcomm (Eightfold): 37 משרות
+- NVIDIA (jobs.nvidia.com): 401 משרות
+- Qualcomm (Eightfold): 38 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
