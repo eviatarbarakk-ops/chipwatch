@@ -1,10 +1,10 @@
 {
  "subject": "⚠️ ChipWatch · אזהרת כיסוי",
- "body": "⏱ מצב מעודכן ל-18.11.2026 20:14\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 17\n   📘 סטודנט / חומרה-EE: 28\n   🟠 ג'וניור — משרה מלאה: 17\n   🎓 דורש דוקטורט: 11\n   ⚪ לא מסומן סטודנט: 206\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (18.11.2026 20:14), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "body": "⏱ מצב מעודכן ל-19.11.2026 00:11\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 18\n   📘 סטודנט / חומרה-EE: 30\n   🟠 ג'וניור — משרה מלאה: 17\n   🎓 דורש דוקטורט: 10\n   ⚪ לא מסומן סטודנט: 206\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 10/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (19.11.2026 00:11), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "warning",
- "run_id": "18-11-2026_2014",
- "created": "18.11.2026 20:14",
+ "run_id": "19-11-2026_0011",
+ "created": "19.11.2026 00:11",
  "attach": "report.html"
 }
