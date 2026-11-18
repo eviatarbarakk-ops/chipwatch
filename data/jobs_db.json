@@ -597,9 +597,9 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893392914910-software-validation-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C",
-  "miss_count": 42,
-  "closed_notified": true,
-  "closed_at": "23.09.2026 22:42"
+  "miss_count": 0,
+  "closed_notified": false,
+  "closed_at": null
  },
  "NVIDIA|893397165033": {
   "first_seen": "20.09.2026 18:26",
@@ -6372,6 +6372,13 @@
   "title": "Experienced Validation Engineer",
   "company": "Mobileye",
   "url": "https://jobs.eu.lever.co/mobileye/628faaf0-a7df-4043-b720-e2fd3acb89b4",
+  "tier": "C"
+ },
+ "LI|4490977180": {
+  "first_seen": "18.11.2026 03:45",
+  "title": "Verification Chip Design Engineer",
+  "company": "NVIDIA",
+  "url": "https://il.linkedin.com/jobs/view/verification-chip-design-engineer-at-nvidia-4490977180",
   "tier": "C"
  }
 }
