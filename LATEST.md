@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 18.11.2026 11:24
+# ChipWatch — עדכון 18.11.2026 16:20
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1289 משרות בישראל מ-22 מקורות · A=19 B=28 J=17 P=11 C=202
+נסרקו 1294 משרות בישראל מ-22 מקורות · A=18 B=28 J=17 P=11 C=204
 
 ## 🎯 בקרת כיסוי
 
@@ -13,9 +13,8 @@
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 26 · ישיר 0 · LinkedIn 26
+- AWS Annapurna: סה"כ 28 · ישיר 0 · LinkedIn 28
 - Altera: סה"כ 12 · ישיר 0 · LinkedIn 12
-- Amphenol Communications Solutions: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Apple: סה"כ 16 · ישיר 8 · LinkedIn 8
 - Applied Materials: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -33,7 +32,6 @@
 - Ethosia: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
-- Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Flex: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -44,7 +42,8 @@
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 7 · ישיר 6 · LinkedIn 1
+- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
+- Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -59,12 +58,13 @@
 - QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rocoto: סה"כ 1 · ישיר 0 · LinkedIn 1
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- SMARTSHOOTER: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Sandisk: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Siemens EDA: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -72,17 +72,15 @@
 - Stratasys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tata Consultancy Services: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Texas Instruments: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Texas Instruments: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tower Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Unconventional AI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Veriest: סה"כ 1 · ישיר 0 · LinkedIn 1
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Marvell] Software/Firmware Engineering Intern** — Petah Tikva, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/software-firmware-engineering-intern-at-marvell-technology-4489379816
 
 ---
 ### מצב מקורות
@@ -99,8 +97,8 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 23 משרות
-- LinkedIn (מאגד — כל החברות): 737 משרות
+- Intel (Workday): 24 משרות
+- LinkedIn (מאגד — כל החברות): 739 משרות
 - Marvell (Workday): 10 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 146 משרות
