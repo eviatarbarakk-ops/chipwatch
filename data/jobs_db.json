@@ -6604,5 +6604,96 @@
   "company": "Applied Materials",
   "url": "https://il.linkedin.com/jobs/view/industrial-engineer-student-at-applied-materials-israel-4491663423",
   "tier": "B"
+ },
+ "NVIDIA|893398811278": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "Physical Design Cad Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398811278-physical-design-cad-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893398811274": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "Vlsi Integration Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398811274-vlsi-integration-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893398811275": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "Soc Clocks Design Automation Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398811275-soc-clocks-design-automation-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893398811296": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "Physical Design Power Optimization Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398811296-physical-design-power-optimization-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893398811269": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "Dft Atpg Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398811269-dft-atpg-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "LI|4489056942": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "SoC Physical Design Engineer",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/soc-physical-design-engineer-at-apple-4489056942",
+  "tier": "C"
+ },
+ "LI|4490830788": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "VLSI Product Engineer",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/vlsi-product-engineer-at-apple-4490830788",
+  "tier": "C"
+ },
+ "LI|4490832661": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "VLSI Product Engineer",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/vlsi-product-engineer-at-apple-4490832661",
+  "tier": "C"
+ },
+ "LI|4489059876": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "FE STA Engineer",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/fe-sta-engineer-at-apple-4489059876",
+  "tier": "C"
+ },
+ "LI|4490570221": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "MS.c/Ph.D Process Engineering Intern, Camera Modules",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/ms-c-ph-d-process-engineering-intern-camera-modules-at-apple-4490570221",
+  "tier": "P"
+ },
+ "LI|4490553975": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "MSc Hardware Engineering Student",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/msc-hardware-engineering-student-at-apple-4490553975",
+  "tier": "B"
+ },
+ "LI|4490566449": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "MSc Hardware Engineering Student",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/msc-hardware-engineering-student-at-apple-4490566449",
+  "tier": "B"
+ },
+ "LI|4490559769": {
+  "first_seen": "20.11.2026 03:55",
+  "title": "MSc Hardware Engineering Student",
+  "company": "Apple",
+  "url": "https://il.linkedin.com/jobs/view/msc-hardware-engineering-student-at-apple-4490559769",
+  "tier": "B"
  }
 }

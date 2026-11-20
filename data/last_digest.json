@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · משרה חדשה אחת",
- "body": "⏱ מצב מעודכן ל-20.11.2026 01:41\n\n⚡ יש שינוי במשרות:\n\n🆕 [Applied Materials] Industrial Engineer - Student\n     Rehovot · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 18\n   📘 סטודנט / חומרה-EE: 28\n   🟠 ג'וניור — משרה מלאה: 16\n   🎓 דורש דוקטורט: 11\n   ⚪ לא מסומן סטודנט: 211\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 10/21 (יעד 10)\n   Tier-1 שלא הופיעו: NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (20.11.2026 01:41), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "🔔 ChipWatch · 3 משרות חדשות",
+ "body": "⏱ מצב מעודכן ל-20.11.2026 03:55\n\n⚡ יש שינוי במשרות:\n\n🆕 [Apple] MSc Hardware Engineering Student\n     Jerusalem District · סטודנט — לא תכנון שבבים\n🆕 [Apple] MSc Hardware Engineering Student\n     Haifa · סטודנט — לא תכנון שבבים\n🆕 [Apple] MSc Hardware Engineering Student\n     Herzliya · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 18\n   📘 סטודנט / חומרה-EE: 30\n   🟠 ג'וניור — משרה מלאה: 16\n   🎓 דורש דוקטורט: 11\n   ⚪ לא מסומן סטודנט: 212\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 9/21 (יעד 10)\n   Tier-1 שלא הופיעו: NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (20.11.2026 03:55), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ כיסוי ישיר חלש: 9/21 מקורות ישירים פעילים (יעד מינימום: 10)\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "rotating_light",
- "run_id": "20-11-2026_0141",
- "created": "20.11.2026 01:41",
+ "run_id": "20-11-2026_0355",
+ "created": "20.11.2026 03:55",
  "attach": "report.html"
 }
