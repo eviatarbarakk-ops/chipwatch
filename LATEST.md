@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 20.11.2026 15:41
+# ChipWatch — עדכון 20.11.2026 20:26
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1276 משרות בישראל מ-22 מקורות · A=18 B=29 J=16 P=11 C=208
+נסרקו 1250 משרות בישראל מ-22 מקורות · A=19 B=29 J=16 P=10 C=205
 
 ## 🎯 בקרת כיסוי
 
@@ -13,11 +13,11 @@
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
+- AWS Annapurna: סה"כ 27 · ישיר 0 · LinkedIn 27
 - Allpha Innovation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Altera: סה"כ 13 · ישיר 0 · LinkedIn 13
-- Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 10 · ישיר 7 · LinkedIn 3
+- Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
+- Anyon Systems Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Apple: סה"כ 9 · ישיר 7 · LinkedIn 2
 - Applied Materials: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
@@ -25,7 +25,7 @@
 - CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 14 · ישיר 3 · LinkedIn 11
+- Cisco: סה"כ 15 · ישיר 3 · LinkedIn 12
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 2 · ישיר 0 · LinkedIn 2
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -35,13 +35,14 @@
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 19 · ישיר 0 · LinkedIn 19
+- Google: סה"כ 18 · ישיר 0 · LinkedIn 18
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -54,7 +55,7 @@
 - NewPhotonics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Qualcomm: סה"כ 10 · ישיר 7 · LinkedIn 3
-- QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
+- QualityAI: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
@@ -78,8 +79,10 @@
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Altera] CAD Support - Student** — Haifa, Haifa District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/cad-support-student-at-altera-4492976061
 
 ---
 ### מצב מקורות
@@ -97,7 +100,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 25 משרות
-- LinkedIn (מאגד — כל החברות): 733 משרות
+- LinkedIn (מאגד — כל החברות): 697 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 148 משרות
