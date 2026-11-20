@@ -1,23 +1,23 @@
-# ChipWatch — עדכון 20.11.2026 03:55
+# ChipWatch — עדכון 20.11.2026 06:41
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1277 משרות בישראל מ-22 מקורות · A=18 B=30 J=16 P=11 C=212
+נסרקו 1289 משרות בישראל מ-22 מקורות · A=18 B=28 J=16 P=11 C=211
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 9/21 (יעד 10)
+- מקורות ישירים פעילים: 10/21 (יעד 10)
 - Tier-1 שלא הופיעו: NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 28 · ישיר 0 · LinkedIn 28
+- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
 - Allpha Innovation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Altera: סה"כ 12 · ישיר 0 · LinkedIn 12
 - Anyon Systems Inc.: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Apple: סה"כ 15 · ישיר 1 · LinkedIn 14
+- Apple: סה"כ 10 · ישיר 7 · LinkedIn 3
 - Applied Materials: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
@@ -25,7 +25,7 @@
 - CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 14 · ישיר 3 · LinkedIn 11
+- Cisco: סה"כ 15 · ישיר 3 · LinkedIn 12
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 2 · ישיר 0 · LinkedIn 2
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -80,19 +80,13 @@
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 3 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Apple] MSc Hardware Engineering Student** — Jerusalem District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/msc-hardware-engineering-student-at-apple-4490553975
-- **[Apple] MSc Hardware Engineering Student** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/msc-hardware-engineering-student-at-apple-4490566449
-- **[Apple] MSc Hardware Engineering Student** — Herzliya, Tel Aviv, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/msc-hardware-engineering-student-at-apple-4490559769
 
 ---
 ### מצב מקורות
 
-- Apple (חדשות בישראל): 0 משרות
+- Apple (חדשות בישראל): 14 משרות
 - Apple (מעקב משרות ידועות): 1 משרות
 - Ashby (axelera): 0 משרות
 - Ashby (cerebras): 0 משרות
@@ -105,7 +99,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 25 משרות
-- LinkedIn (מאגד — כל החברות): 732 משרות
+- LinkedIn (מאגד — כל החברות): 747 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 148 משרות
