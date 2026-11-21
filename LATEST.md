@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 21.11.2026 23:01
+# ChipWatch — עדכון 22.11.2026 00:31
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1258 משרות בישראל מ-22 מקורות · A=19 B=29 J=14 P=11 C=207
+נסרקו 1284 משרות בישראל מ-22 מקורות · A=19 B=30 J=14 P=11 C=210
 
 ## 🎯 בקרת כיסוי
 
@@ -13,7 +13,7 @@
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
+- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
 - Allpha Innovation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Anyon Systems Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -31,6 +31,7 @@
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Ethosia: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Experis: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -41,7 +42,7 @@
 - Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
-- KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
+- KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -73,7 +74,7 @@
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tata Consultancy Services: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Tower Semiconductor: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Unconventional AI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Veriest: סה"כ 1 · ישיר 0 · LinkedIn 1
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -98,7 +99,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 25 משרות
-- LinkedIn (מאגד — כל החברות): 714 משרות
+- LinkedIn (מאגד — כל החברות): 740 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 148 משרות
