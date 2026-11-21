@@ -1,12 +1,12 @@
-# ChipWatch — עדכון 21.11.2026 04:54
+# ChipWatch — עדכון 21.11.2026 09:10
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1286 משרות בישראל מ-22 מקורות · A=19 B=30 J=14 P=11 C=208
+נסרקו 1277 משרות בישראל מ-22 מקורות · A=19 B=29 J=14 P=11 C=209
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Broadcom, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
@@ -37,13 +37,13 @@
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 18 · ישיר 0 · LinkedIn 18
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
-- IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
+- IAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 6 · ישיר 6 · LinkedIn 0
+- Intel: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
-- KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
+- KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 8 · ישיר 8 · LinkedIn 0
+- Marvell: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
@@ -58,7 +58,7 @@
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
+- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Renesas: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -79,8 +79,12 @@
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 2 משרות סטודנט חדשות
 
+- **[Marvell] Physical Design Intern** — Yokneam Ilit, North District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/physical-design-intern-at-marvell-technology-4489392283
+- **[Marvell] Associate Project Analyst Professional- student position** — Petah Tikva, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/associate-project-analyst-professional-student-position-at-marvell-technology-4491607186
 
 ---
 ### מצב מקורות
@@ -97,12 +101,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 25 משרות
-- LinkedIn (מאגד — כל החברות): 744 משרות
-- Marvell (Workday): 12 משרות
+- Intel (Workday): 0 משרות
+- LinkedIn (מאגד — כל החברות): 746 משרות
+- Marvell (Workday): 0 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 148 משרות
-- NVIDIA (Workday sitemap — חלקי): 1 משרות
+- NVIDIA (Workday sitemap — חלקי): 0 משרות
 - NVIDIA (jobs.nvidia.com): 387 משרות
 - Qualcomm (Eightfold): 38 משרות
 - Sandisk (SmartRecruiters): 0 משרות
