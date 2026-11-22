@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 22.11.2026 23:57
+# ChipWatch — עדכון 23.11.2026 01:03
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1272 משרות בישראל מ-22 מקורות · A=18 B=30 J=14 P=12 C=213
+נסרקו 1278 משרות בישראל מ-22 מקורות · A=18 B=30 J=14 P=12 C=214
 
 ## 🎯 בקרת כיסוי
 
@@ -32,6 +32,7 @@
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Ethosia: סה"כ 4 · ישיר 0 · LinkedIn 4
+- Experis: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -73,10 +74,10 @@
 - SolarEdge: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Stratasys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Tata Consultancy Services: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tower Semiconductor: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Unconventional AI: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Veriest: סה"כ 1 · ישיר 0 · LinkedIn 1
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
@@ -99,7 +100,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 26 משרות
-- LinkedIn (מאגד — כל החברות): 726 משרות
+- LinkedIn (מאגד — כל החברות): 732 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 147 משרות
