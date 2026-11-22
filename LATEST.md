@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 22.11.2026 18:26
+# ChipWatch — עדכון 22.11.2026 19:56
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1278 משרות בישראל מ-22 מקורות · A=18 B=30 J=14 P=12 C=211
+נסרקו 1281 משרות בישראל מ-22 מקורות · A=18 B=30 J=14 P=12 C=212
 
 ## 🎯 בקרת כיסוי
 
@@ -36,7 +36,7 @@
 - Expert Executive Recruiters (EER Global): סה"כ 1 · ישיר 0 · LinkedIn 1
 - Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 17 · ישיר 0 · LinkedIn 17
+- Google: סה"כ 18 · ישיר 0 · LinkedIn 18
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -44,7 +44,7 @@
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 7 · ישיר 6 · LinkedIn 1
+- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
@@ -75,16 +75,14 @@
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tata Consultancy Services: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Tower Semiconductor: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Unconventional AI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Veriest: סה"כ 1 · ישיר 0 · LinkedIn 1
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Apple] Sourcing student** — ישראל (הרצליה / חיפה / ירושלים) · סטודנט — לא תכנון שבבים · 20 Hours
-  https://jobs.apple.com/en-us/details/200696452-1451/sourcing-student
 
 ---
 ### מצב מקורות
@@ -102,7 +100,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 26 משרות
-- LinkedIn (מאגד — כל החברות): 734 משרות
+- LinkedIn (מאגד — כל החברות): 735 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 147 משרות

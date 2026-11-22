@@ -1,10 +1,10 @@
 {
- "subject": "🔔 ChipWatch · משרה חדשה אחת",
- "body": "⏱ מצב מעודכן ל-22.11.2026 18:26\n\n⚡ יש שינוי במשרות:\n\n🆕 [Apple] Sourcing student\n     ישראל (הרצליה / חיפה / ירושלים) · סטודנט — לא תכנון שבבים · 20 Hours\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 18\n   📘 סטודנט / חומרה-EE: 30\n   🟠 ג'וניור — משרה מלאה: 14\n   🎓 דורש דוקטורט: 12\n   ⚪ לא מסומן סטודנט: 211\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (22.11.2026 18:26), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "⚠️ ChipWatch · אזהרת כיסוי",
+ "body": "⏱ מצב מעודכן ל-22.11.2026 19:56\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 18\n   📘 סטודנט / חומרה-EE: 30\n   🟠 ג'וניור — משרה מלאה: 14\n   🎓 דורש דוקטורט: 12\n   ⚪ לא מסומן סטודנט: 212\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (22.11.2026 19:56), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
- "tags": "rotating_light",
- "run_id": "22-11-2026_1826",
- "created": "22.11.2026 18:26",
+ "tags": "warning",
+ "run_id": "22-11-2026_1956",
+ "created": "22.11.2026 19:56",
  "attach": "report.html"
 }
