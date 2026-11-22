@@ -6772,5 +6772,54 @@
   "company": "Gotfriends",
   "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-gotfriends-4492341755",
   "tier": "C"
+ },
+ "Apple|200696452": {
+  "first_seen": "22.11.2026 18:26",
+  "title": "Sourcing student",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200696452-1451/sourcing-student",
+  "tier": "B"
+ },
+ "NVIDIA|JR2007564": {
+  "first_seen": "22.11.2026 18:26",
+  "title": "Laser Development PhD Student",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Laser-Development-PhD-Student_JR2007564",
+  "tier": "P"
+ },
+ "mobileye|8ff038b2-d755-4a6c-8c52-0da314ad932e": {
+  "first_seen": "22.11.2026 18:26",
+  "title": "Electrical Validation Engineer",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/8ff038b2-d755-4a6c-8c52-0da314ad932e",
+  "tier": "C"
+ },
+ "LI|4493502206": {
+  "first_seen": "22.11.2026 18:26",
+  "title": "Verification Engineer",
+  "company": "Broadcom",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-broadcom-4493502206",
+  "tier": "C"
+ },
+ "LI|4493374034": {
+  "first_seen": "22.11.2026 18:26",
+  "title": "Analog Chip Designer",
+  "company": "SolarEdge",
+  "url": "https://il.linkedin.com/jobs/view/analog-chip-designer-at-solaredge-technologies-4493374034",
+  "tier": "C"
+ },
+ "LI|4493193543": {
+  "first_seen": "22.11.2026 18:26",
+  "title": "Hardware Engineer - Board Design",
+  "company": "OnTarget Communications",
+  "url": "https://il.linkedin.com/jobs/view/hardware-engineer-board-design-at-ontarget-communications-4493193543",
+  "tier": "C"
+ },
+ "LI|4492350640": {
+  "first_seen": "22.11.2026 18:26",
+  "title": "RT embedded SW/FW Verification Engineer",
+  "company": "Ethosia",
+  "url": "https://il.linkedin.com/jobs/view/rt-embedded-sw-fw-verification-engineer-at-ethosia-4492350640",
+  "tier": "C"
  }
 }
