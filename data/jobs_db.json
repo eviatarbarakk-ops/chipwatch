@@ -6821,5 +6821,19 @@
   "company": "Ethosia",
   "url": "https://il.linkedin.com/jobs/view/rt-embedded-sw-fw-verification-engineer-at-ethosia-4492350640",
   "tier": "C"
+ },
+ "NVIDIA|893391945660": {
+  "first_seen": "23.11.2026 04:31",
+  "title": "Laser Development Phd Student",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893391945660-laser-development-phd-student-israel-yokneam?domain=nvidia.com",
+  "tier": "P"
+ },
+ "LI|4489256099": {
+  "first_seen": "23.11.2026 04:31",
+  "title": "SoC Edge-AI Design Verification Engineer, Google Cloud",
+  "company": "Google",
+  "url": "https://il.linkedin.com/jobs/view/soc-edge-ai-design-verification-engineer-google-cloud-at-google-4489256099",
+  "tier": "C"
  }
 }
