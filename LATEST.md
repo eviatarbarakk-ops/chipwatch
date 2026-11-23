@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 23.11.2026 13:16
+# ChipWatch — עדכון 23.11.2026 15:47
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1271 משרות בישראל מ-22 מקורות · A=18 B=31 J=14 P=13 C=212
+נסרקו 1283 משרות בישראל מ-22 מקורות · A=18 B=31 J=14 P=13 C=213
 
 ## 🎯 בקרת כיסוי
 
@@ -13,7 +13,7 @@
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
+- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Anyon Systems Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Apple: סה"כ 11 · ישיר 7 · LinkedIn 4
@@ -22,8 +22,8 @@
 - Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Augury: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Broadcom: סה"כ 2 · ישיר 0 · LinkedIn 2
-- CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
-- Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
+- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Cadence: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 14 · ישיר 3 · LinkedIn 11
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -39,7 +39,7 @@
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 6 · ישיר 6 · LinkedIn 0
+- Intel: סה"כ 7 · ישיר 7 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -50,9 +50,9 @@
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 24 · ישיר 24 · LinkedIn 0
 - NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
-- Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 1 · ישיר 0 · LinkedIn 1
+- NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - OnTarget Communications: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 10 · ישיר 7 · LinkedIn 3
@@ -76,14 +76,15 @@
 - Texas Instruments: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tower Semiconductor: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Unconventional AI: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Veriest: סה"כ 1 · ישיר 0 · LinkedIn 1
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 
 ## 🆕 1 משרות סטודנט חדשות
 
-- **[Marvell] AI research intern** — Petah-Tikva · סטודנט — לא תכנון שבבים
-  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/AI-research-intern_2605267
+- **[Intel] Industrial Engineering and Management Student** — ישראל, Kiryat-Gat · סטודנט — לא תכנון שבבים
+  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Industrial-Engineering-and-Management-Student_JR0289366-1
 
 ---
 ### מצב מקורות
@@ -101,10 +102,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 26 משרות
-- LinkedIn (מאגד — כל החברות): 722 משרות
+- LinkedIn (מאגד — כל החברות): 728 משרות
 - Marvell (Workday): 13 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 148 משרות
+- Mobileye (Lever): 150 משרות
 - NVIDIA (Workday sitemap — חלקי): 9 משרות
 - NVIDIA (jobs.nvidia.com): 384 משרות
 - Qualcomm (Eightfold): 38 משרות
