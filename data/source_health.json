@@ -7,32 +7,32 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 405
+  "weak_streak": 406
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 436,
-  "weak_streak": 436
+  "zero_streak": 437,
+  "weak_streak": 437
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 436,
-  "weak_streak": 436
+  "zero_streak": 437,
+  "weak_streak": 437
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 436,
-  "weak_streak": 436
+  "zero_streak": 437,
+  "weak_streak": 437
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 436,
-  "weak_streak": 436
+  "zero_streak": 437,
+  "weak_streak": 437
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 436,
-  "weak_streak": 436
+  "zero_streak": 437,
+  "weak_streak": 437
  },
  "Cisco (Phenom)": {
   "last_count": 4,
@@ -46,18 +46,18 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 436,
-  "weak_streak": 436
+  "zero_streak": 437,
+  "weak_streak": 437
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 436,
-  "weak_streak": 436
+  "zero_streak": 437,
+  "weak_streak": 437
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 436,
-  "weak_streak": 436
+  "zero_streak": 437,
+  "weak_streak": 437
  },
  "Intel (Workday)": {
   "last_count": 26,
@@ -65,7 +65,7 @@
   "weak_streak": 0
  },
  "Marvell (Workday)": {
-  "last_count": 11,
+  "last_count": 13,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -75,12 +75,12 @@
   "weak_streak": 0
  },
  "Mobileye (Lever)": {
-  "last_count": 147,
+  "last_count": 148,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 5,
+  "last_count": 9,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 424,
-  "weak_streak": 424
+  "zero_streak": 425,
+  "weak_streak": 425
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 436,
-  "weak_streak": 436
+  "zero_streak": 437,
+  "weak_streak": 437
  }
 }
