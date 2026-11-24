@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 24.11.2026 03:19
+# ChipWatch — עדכון 24.11.2026 08:30
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1294 משרות בישראל מ-22 מקורות · A=18 B=29 J=14 P=13 C=213
+נסרקו 1294 משרות בישראל מ-22 מקורות · A=18 B=29 J=14 P=13 C=212
 
 ## 🎯 בקרת כיסוי
 
@@ -25,7 +25,7 @@
 - CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 15 · ישיר 3 · LinkedIn 12
+- Cisco: סה"כ 16 · ישיר 3 · LinkedIn 13
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -48,13 +48,13 @@
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 24 · ישיר 24 · LinkedIn 0
-- NVIDIA: סה"כ 49 · ישיר 49 · LinkedIn 0
+- NVIDIA: סה"כ 48 · ישיר 48 · LinkedIn 0
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Nuvoton Technology Israel Ltd: סה"כ 3 · ישיר 0 · LinkedIn 3
 - OnTarget Communications: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 10 · ישיר 7 · LinkedIn 3
+- Qualcomm: סה"כ 9 · ישיר 6 · LinkedIn 3
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -71,7 +71,6 @@
 - SolarEdge: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Stratasys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Tata Consultancy Services: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tower Semiconductor: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Unconventional AI: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -102,9 +101,9 @@
 - LinkedIn (מאגד — כל החברות): 741 משרות
 - Marvell (Workday): 13 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 150 משרות
+- Mobileye (Lever): 149 משרות
 - NVIDIA (Workday sitemap — חלקי): 10 משרות
 - NVIDIA (jobs.nvidia.com): 384 משרות
-- Qualcomm (Eightfold): 38 משרות
+- Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
