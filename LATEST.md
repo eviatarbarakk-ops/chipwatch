@@ -1,53 +1,53 @@
-# ChipWatch — עדכון 24.11.2026 08:30
+# ChipWatch — עדכון 24.11.2026 13:11
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1294 משרות בישראל מ-22 מקורות · A=18 B=29 J=14 P=13 C=212
+נסרקו 1298 משרות בישראל מ-22 מקורות · A=17 B=31 J=13 P=13 C=210
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 11/21 (יעד 10)
-- Tier-1 שלא הופיעו: NXP
-- חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
+- Tier-1 שלא הופיעו: Infineon, NXP
+- חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
 - AWS Annapurna: סה"כ 28 · ישיר 0 · LinkedIn 28
+- Allpha Innovation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Anyon Systems Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Apple: סה"כ 11 · ישיר 7 · LinkedIn 4
 - Applied Materials: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Astera Labs: סה"כ 6 · ישיר 6 · LinkedIn 0
+- Astera Labs: סה"כ 6 · ישיר 5 · LinkedIn 1
 - Augury: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Broadcom: סה"כ 2 · ישיר 0 · LinkedIn 2
-- CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
+- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 16 · ישיר 3 · LinkedIn 13
+- Cisco: סה"כ 15 · ישיר 3 · LinkedIn 12
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 9 · ישיר 0 · LinkedIn 9
-- Ethosia: סה"כ 4 · ישיר 0 · LinkedIn 4
-- Experis Israel: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Ethosia: סה"כ 5 · ישיר 0 · LinkedIn 5
+- Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Extreme: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 18 · ישיר 0 · LinkedIn 18
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
-- Infineon: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 6 · ישיר 6 · LinkedIn 0
+- Intel: סה"כ 8 · ישיר 8 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 7 · ישיר 7 · LinkedIn 0
+- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Mobileye: סה"כ 24 · ישיר 24 · LinkedIn 0
+- Mobileye: סה"כ 23 · ישיר 23 · LinkedIn 0
 - NVIDIA: סה"כ 48 · ישיר 48 · LinkedIn 0
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -74,13 +74,16 @@
 - Texas Instruments: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tower Semiconductor: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Unconventional AI: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Veriest: סה"כ 1 · ישיר 0 · LinkedIn 1
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
-- abra: סה"כ 1 · ישיר 0 · LinkedIn 1
+- abra: סה"כ 2 · ישיר 0 · LinkedIn 2
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 2 משרות סטודנט חדשות
 
+- **[Intel] Practical Engineering Student Working in Shifts - Kiryat Gat** — ישראל, Kiryat-Gat · סטודנט — לא תכנון שבבים
+  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426
+- **[Intel] Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat** — ישראל, Kiryat-Gat · סטודנט — לא תכנון שבבים
+  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427
 
 ---
 ### מצב מקורות
@@ -93,16 +96,16 @@
 - Ashby (sela): 0 משרות
 - Ashby (sierra): 0 משרות
 - Cisco (Phenom): 5 משרות
-- Greenhouse (asteralabs): 38 משרות
+- Greenhouse (asteralabs): 37 משרות
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 25 משרות
-- LinkedIn (מאגד — כל החברות): 741 משרות
-- Marvell (Workday): 13 משרות
+- Intel (Workday): 28 משרות
+- LinkedIn (מאגד — כל החברות): 743 משרות
+- Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 149 משרות
-- NVIDIA (Workday sitemap — חלקי): 10 משרות
+- Mobileye (Lever): 147 משרות
+- NVIDIA (Workday sitemap — חלקי): 15 משרות
 - NVIDIA (jobs.nvidia.com): 384 משרות
 - Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
