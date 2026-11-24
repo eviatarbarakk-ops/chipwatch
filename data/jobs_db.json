@@ -6968,5 +6968,47 @@
   "company": "Allpha Innovation",
   "url": "https://il.linkedin.com/jobs/view/board-design-engineer-%E2%80%93-system-level-design-at-allpha-innovation-4494315854",
   "tier": "C"
+ },
+ "LI|4494128352": {
+  "first_seen": "24.11.2026 20:19",
+  "title": "VLSI Design Engineer",
+  "company": "Retym, Inc",
+  "url": "https://il.linkedin.com/jobs/view/vlsi-design-engineer-at-retym-inc-4494128352",
+  "tier": "C"
+ },
+ "LI|4494130374": {
+  "first_seen": "24.11.2026 20:19",
+  "title": "Verification Engineer, Nitro Team",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-nitro-team-at-annapurna-labs-4494130374",
+  "tier": "C"
+ },
+ "LI|4494116935": {
+  "first_seen": "24.11.2026 20:19",
+  "title": "Analog Design Engineer",
+  "company": "Retym, Inc",
+  "url": "https://il.linkedin.com/jobs/view/analog-design-engineer-at-retym-inc-4494116935",
+  "tier": "C"
+ },
+ "LI|4493036321": {
+  "first_seen": "24.11.2026 20:19",
+  "title": "Analog Hardware Engineer",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/analog-hardware-engineer-at-elbit-systems-israel-4493036321",
+  "tier": "C"
+ },
+ "LI|4494378511": {
+  "first_seen": "24.11.2026 20:19",
+  "title": "FPGA HW Design Engineer",
+  "company": "Regulus",
+  "url": "https://il.linkedin.com/jobs/view/fpga-hw-design-engineer-at-regulus-4494378511",
+  "tier": "C"
+ },
+ "LI|4494129209": {
+  "first_seen": "24.11.2026 20:19",
+  "title": "Board Design Engineer",
+  "company": "Maof - מעוף",
+  "url": "https://il.linkedin.com/jobs/view/board-design-engineer-at-maof-%D7%9E%D7%A2%D7%95%D7%A3-4494129209",
+  "tier": "C"
  }
 }
