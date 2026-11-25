@@ -7,32 +7,32 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 417
+  "weak_streak": 418
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 448,
-  "weak_streak": 448
+  "zero_streak": 449,
+  "weak_streak": 449
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 448,
-  "weak_streak": 448
+  "zero_streak": 449,
+  "weak_streak": 449
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 448,
-  "weak_streak": 448
+  "zero_streak": 449,
+  "weak_streak": 449
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 448,
-  "weak_streak": 448
+  "zero_streak": 449,
+  "weak_streak": 449
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 448,
-  "weak_streak": 448
+  "zero_streak": 449,
+  "weak_streak": 449
  },
  "Cisco (Phenom)": {
   "last_count": 5,
@@ -46,18 +46,18 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 448,
-  "weak_streak": 448
+  "zero_streak": 449,
+  "weak_streak": 449
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 448,
-  "weak_streak": 448
+  "zero_streak": 449,
+  "weak_streak": 449
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 448,
-  "weak_streak": 448
+  "zero_streak": 449,
+  "weak_streak": 449
  },
  "Intel (Workday)": {
   "last_count": 29,
@@ -75,14 +75,14 @@
   "weak_streak": 0
  },
  "Mobileye (Lever)": {
-  "last_count": 151,
+  "last_count": 152,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 18,
+  "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 0
+  "weak_streak": 1
  },
  "NVIDIA (jobs.nvidia.com)": {
   "last_count": 385,
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 436,
-  "weak_streak": 436
+  "zero_streak": 437,
+  "weak_streak": 437
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 448,
-  "weak_streak": 448
+  "zero_streak": 449,
+  "weak_streak": 449
  }
 }
