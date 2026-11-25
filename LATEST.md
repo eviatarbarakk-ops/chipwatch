@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 25.11.2026 06:22
+# ChipWatch — עדכון 25.11.2026 13:46
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1300 משרות בישראל מ-22 מקורות · A=17 B=30 J=14 P=13 C=218
+נסרקו 1299 משרות בישראל מ-22 מקורות · A=18 B=30 J=15 P=12 C=213
 
 ## 🎯 בקרת כיסוי
 
@@ -13,8 +13,7 @@
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
-- Allpha Innovation: סה"כ 1 · ישיר 0 · LinkedIn 1
+- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Anyon Systems Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Apple: סה"כ 11 · ישיר 7 · LinkedIn 4
@@ -32,33 +31,33 @@
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Ethosia: סה"כ 5 · ישיר 0 · LinkedIn 5
+- Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 19 · ישיר 0 · LinkedIn 19
+- Google: סה"כ 18 · ישיר 0 · LinkedIn 18
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
-- Intel: סה"כ 8 · ישיר 8 · LinkedIn 0
+- Intel: סה"כ 7 · ישיר 6 · LinkedIn 1
 - Jobist: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Maof - מעוף: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
+- Marvell: סה"כ 7 · ישיר 7 · LinkedIn 0
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Mobileye: סה"כ 23 · ישיר 23 · LinkedIn 0
-- NVIDIA: סה"כ 51 · ישיר 49 · LinkedIn 2
+- Mobileye: סה"כ 24 · ישיר 24 · LinkedIn 0
+- NVIDIA: סה"כ 48 · ישיר 48 · LinkedIn 0
 - Netafim: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NewPhotonics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Nuvoton Technology Israel Ltd: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - OnTarget Communications: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 9 · ישיר 6 · LinkedIn 3
-- QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
+- QualityAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Regulus: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -80,8 +79,10 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 2 · ישיר 0 · LinkedIn 2
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Marvell] Design Verification - Intern** — Yokneam · מתאים ישירות
+  https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Design-Verification---Intern_2604487
 
 ---
 ### מצב מקורות
@@ -98,11 +99,11 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 27 משרות
-- LinkedIn (מאגד — כל החברות): 740 משרות
-- Marvell (Workday): 12 משרות
+- Intel (Workday): 28 משרות
+- LinkedIn (מאגד — כל החברות): 742 משרות
+- Marvell (Workday): 13 משרות
 - Micron (Eightfold): 4 משרות
-- Mobileye (Lever): 150 משרות
+- Mobileye (Lever): 149 משרות
 - NVIDIA (Workday sitemap — חלקי): 14 משרות
 - NVIDIA (jobs.nvidia.com): 385 משרות
 - Qualcomm (Eightfold): 37 משרות
