@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 25.11.2026 22:42
+# ChipWatch — עדכון 26.11.2026 01:23
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1288 משרות בישראל מ-22 מקורות · A=18 B=28 J=15 P=12 C=212
+נסרקו 1287 משרות בישראל מ-22 מקורות · A=18 B=28 J=15 P=12 C=213
 
 ## 🎯 בקרת כיסוי
 
@@ -25,7 +25,7 @@
 - CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 15 · ישיר 3 · LinkedIn 12
+- Cisco: סה"כ 16 · ישיר 3 · LinkedIn 13
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -96,7 +96,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 29 משרות
-- LinkedIn (מאגד — כל החברות): 738 משרות
+- LinkedIn (מאגד — כל החברות): 737 משרות
 - Marvell (Workday): 13 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 152 משרות
