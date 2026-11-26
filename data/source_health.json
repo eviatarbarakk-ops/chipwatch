@@ -7,32 +7,32 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 419
+  "weak_streak": 420
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 450,
-  "weak_streak": 450
+  "zero_streak": 451,
+  "weak_streak": 451
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 450,
-  "weak_streak": 450
+  "zero_streak": 451,
+  "weak_streak": 451
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 450,
-  "weak_streak": 450
+  "zero_streak": 451,
+  "weak_streak": 451
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 450,
-  "weak_streak": 450
+  "zero_streak": 451,
+  "weak_streak": 451
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 450,
-  "weak_streak": 450
+  "zero_streak": 451,
+  "weak_streak": 451
  },
  "Cisco (Phenom)": {
   "last_count": 5,
@@ -46,18 +46,18 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 450,
-  "weak_streak": 450
+  "zero_streak": 451,
+  "weak_streak": 451
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 450,
-  "weak_streak": 450
+  "zero_streak": 451,
+  "weak_streak": 451
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 450,
-  "weak_streak": 450
+  "zero_streak": 451,
+  "weak_streak": 451
  },
  "Intel (Workday)": {
   "last_count": 29,
@@ -82,26 +82,26 @@
  "NVIDIA (Workday sitemap — חלקי)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 2
+  "weak_streak": 3
  },
  "NVIDIA (jobs.nvidia.com)": {
-  "last_count": 385,
+  "last_count": 386,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Qualcomm (Eightfold)": {
-  "last_count": 37,
+  "last_count": 35,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 438,
-  "weak_streak": 438
+  "zero_streak": 439,
+  "weak_streak": 439
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 450,
-  "weak_streak": 450
+  "zero_streak": 451,
+  "weak_streak": 451
  }
 }
