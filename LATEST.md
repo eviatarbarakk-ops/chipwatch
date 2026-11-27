@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 27.11.2026 06:19
+# ChipWatch — עדכון 27.11.2026 08:12
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1303 משרות בישראל מ-22 מקורות · A=22 B=29 J=15 P=12 C=213
+נסרקו 1297 משרות בישראל מ-22 מקורות · A=22 B=29 J=14 P=12 C=214
 
 ## 🎯 בקרת כיסוי
 
@@ -34,11 +34,11 @@
 - Ethosia: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 19 · ישיר 0 · LinkedIn 19
+- Google: סה"כ 18 · ישיר 0 · LinkedIn 18
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - ISI - ImageSat International: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 7 · ישיר 7 · LinkedIn 0
+- Intel: סה"כ 8 · ישיר 8 · LinkedIn 0
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -80,12 +80,8 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 2 · ישיר 0 · LinkedIn 2
 
-## 🆕 2 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[AWS Annapurna] Verification student** — Tel Aviv, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/verification-student-at-annapurna-labs-4495554784
-- **[AWS Annapurna] Chip Design Student** — Tel Aviv, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/chip-design-student-chip-design-student-at-annapurna-labs-4495551891
 
 ---
 ### מצב מקורות
@@ -102,8 +98,8 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 27 משרות
-- LinkedIn (מאגד — כל החברות): 748 משרות
+- Intel (Workday): 28 משרות
+- LinkedIn (מאגד — כל החברות): 742 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
