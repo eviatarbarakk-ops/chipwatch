@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 27.11.2026 16:05
+# ChipWatch — עדכון 27.11.2026 18:51
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1297 משרות בישראל מ-22 מקורות · A=22 B=29 J=15 P=12 C=207
+נסרקו 1300 משרות בישראל מ-22 מקורות · A=22 B=28 J=15 P=10 C=211
 
 ## 🎯 בקרת כיסוי
 
@@ -16,7 +16,7 @@
 - AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Anyon Systems Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Apple: סה"כ 9 · ישיר 7 · LinkedIn 2
+- Apple: סה"כ 8 · ישיר 7 · LinkedIn 1
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
@@ -34,7 +34,7 @@
 - Ethosia: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 19 · ישיר 0 · LinkedIn 19
+- Google: סה"כ 18 · ישיר 0 · LinkedIn 18
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - ISI - ImageSat International: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -49,6 +49,7 @@
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 23 · ישיר 23 · LinkedIn 0
 - NVIDIA: סה"כ 47 · ישיר 47 · LinkedIn 0
+- NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - OnTarget Communications: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Philips: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -56,7 +57,7 @@
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Machines: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Recruitx: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Regulus: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -71,11 +72,12 @@
 - SolarEdge: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Stratasys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Texas Instruments: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Texas Instruments: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tower Semiconductor: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Unconventional AI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
+- abra: סה"כ 2 · ישיר 0 · LinkedIn 2
 
 ## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
@@ -96,7 +98,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 28 משרות
-- LinkedIn (מאגד — כל החברות): 724 משרות
+- LinkedIn (מאגד — כל החברות): 730 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
