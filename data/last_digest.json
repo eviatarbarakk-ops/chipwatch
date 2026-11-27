@@ -1,10 +1,10 @@
 {
  "subject": "⚠️ ChipWatch · אזהרת כיסוי",
- "body": "⏱ מצב מעודכן ל-27.11.2026 08:12\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 22\n   📘 סטודנט / חומרה-EE: 29\n   🟠 ג'וניור — משרה מלאה: 14\n   🎓 דורש דוקטורט: 12\n   ⚪ לא מסומן סטודנט: 214\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (27.11.2026 08:12), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "body": "⏱ מצב מעודכן ל-27.11.2026 16:05\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 22\n   📘 סטודנט / חומרה-EE: 29\n   🟠 ג'וניור — משרה מלאה: 15\n   🎓 דורש דוקטורט: 12\n   ⚪ לא מסומן סטודנט: 207\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 11/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (27.11.2026 16:05), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
  "tags": "warning",
- "run_id": "27-11-2026_0812",
- "created": "27.11.2026 08:12",
+ "run_id": "27-11-2026_1605",
+ "created": "27.11.2026 16:05",
  "attach": "report.html"
 }
