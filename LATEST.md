@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 27.11.2026 00:12
+# ChipWatch — עדכון 27.11.2026 01:57
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1300 משרות בישראל מ-22 מקורות · A=20 B=27 J=15 P=12 C=214
+נסרקו 1300 משרות בישראל מ-22 מקורות · A=20 B=28 J=15 P=12 C=212
 
 ## 🎯 בקרת כיסוי
 
@@ -26,7 +26,7 @@
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 15 · ישיר 3 · LinkedIn 12
+- Cisco: סה"כ 16 · ישיר 3 · LinkedIn 13
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -34,7 +34,7 @@
 - Ethosia: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 20 · ישיר 0 · LinkedIn 20
+- Google: סה"כ 19 · ישיר 0 · LinkedIn 19
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - ISI - ImageSat International: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -50,7 +50,6 @@
 - Mobileye: סה"כ 23 · ישיר 23 · LinkedIn 0
 - NVIDIA: סה"כ 46 · ישיר 46 · LinkedIn 0
 - NewPhotonics: סה"כ 1 · ישיר 0 · LinkedIn 1
-- NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - OnTarget Communications: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Philips: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -80,12 +79,10 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 2 · ישיר 0 · LinkedIn 2
 
-## 🆕 2 משרות סטודנט חדשות
+## 🆕 1 משרות סטודנט חדשות
 
-- **[Texas Instruments] DevOps SW Engineer for WiFi & MCU System-on-Chip Hardware Development Group Intern** — Raanana, Center District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/devops-sw-engineer-for-wifi-mcu-system-on-chip-hardware-development-group-intern-at-texas-instruments-europe-4495046153
-- **[Elbit Systems] סטודנט.ית לתואר מתקדם בפיזיקה פיתוח פו** — Rehovot, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%9E%D7%AA%D7%A7%D7%93%D7%9D-%D7%91%D7%A4%D7%99%D7%96%D7%99%D7%A7%D7%94-%D7%A4%D7%99%D7%AA%D7%95%D7%97-%D7%A4%D7%95-at-elbit-systems-israel-4493827783
+- **[Qualcomm] FY27 Intern - Camera Algorithm and Architecture Intern - Haifa** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/fy27-intern-camera-algorithm-and-architecture-intern-haifa-at-qualcomm-4495058285
 
 ---
 ### מצב מקורות
@@ -103,7 +100,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 27 משרות
-- LinkedIn (מאגד — כל החברות): 748 משרות
+- LinkedIn (מאגד — כל החברות): 749 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
