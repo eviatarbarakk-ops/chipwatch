@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 27.11.2026 01:57
+# ChipWatch — עדכון 27.11.2026 06:19
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1300 משרות בישראל מ-22 מקורות · A=20 B=28 J=15 P=12 C=212
+נסרקו 1303 משרות בישראל מ-22 מקורות · A=22 B=29 J=15 P=12 C=213
 
 ## 🎯 בקרת כיסוי
 
@@ -13,7 +13,7 @@
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
+- AWS Annapurna: סה"כ 31 · ישיר 0 · LinkedIn 31
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Anyon Systems Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Apple: סה"כ 9 · ישיר 7 · LinkedIn 2
@@ -26,7 +26,7 @@
 - Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 16 · ישיר 3 · LinkedIn 13
+- Cisco: סה"כ 15 · ישיר 3 · LinkedIn 12
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -50,10 +50,11 @@
 - Mobileye: סה"כ 23 · ישיר 23 · LinkedIn 0
 - NVIDIA: סה"כ 46 · ישיר 46 · LinkedIn 0
 - NewPhotonics: סה"כ 1 · ישיר 0 · LinkedIn 1
+- NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - OnTarget Communications: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Philips: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Qualcomm: סה"כ 10 · ישיר 6 · LinkedIn 4
+- Qualcomm: סה"כ 13 · ישיר 8 · LinkedIn 5
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -79,10 +80,12 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 2 · ישיר 0 · LinkedIn 2
 
-## 🆕 1 משרות סטודנט חדשות
+## 🆕 2 משרות סטודנט חדשות
 
-- **[Qualcomm] FY27 Intern - Camera Algorithm and Architecture Intern - Haifa** — Haifa, Haifa District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/fy27-intern-camera-algorithm-and-architecture-intern-haifa-at-qualcomm-4495058285
+- **[AWS Annapurna] Verification student** — Tel Aviv, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/verification-student-at-annapurna-labs-4495554784
+- **[AWS Annapurna] Chip Design Student** — Tel Aviv, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/chip-design-student-chip-design-student-at-annapurna-labs-4495551891
 
 ---
 ### מצב מקורות
@@ -100,12 +103,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 27 משרות
-- LinkedIn (מאגד — כל החברות): 749 משרות
+- LinkedIn (מאגד — כל החברות): 748 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
 - NVIDIA (Workday sitemap — חלקי): 5 משרות
-- NVIDIA (jobs.nvidia.com): 386 משרות
-- Qualcomm (Eightfold): 35 משרות
+- NVIDIA (jobs.nvidia.com): 385 משרות
+- Qualcomm (Eightfold): 37 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
