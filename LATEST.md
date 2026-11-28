@@ -1,12 +1,12 @@
-# ChipWatch — עדכון 28.11.2026 06:20
+# ChipWatch — עדכון 28.11.2026 10:10
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1305 משרות בישראל מ-22 מקורות · A=22 B=28 J=15 P=11 C=209
+נסרקו 1272 משרות בישראל מ-22 מקורות · A=22 B=27 J=15 P=11 C=209
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 11/21 (יעד 10)
+- מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Vayyar, WesternDigital, proteanTecs
 - מקורות קריטיים חלשים/ריקים ברצף: אין
@@ -14,6 +14,7 @@
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
 - AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
+- Allpha Innovation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Anyon Systems Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Apple: סה"כ 8 · ישיר 7 · LinkedIn 1
@@ -38,17 +39,17 @@
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - ISI - ImageSat International: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 8 · ישיר 8 · LinkedIn 0
+- Intel: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 6 · ישיר 6 · LinkedIn 0
+- Marvell: סה"כ 7 · ישיר 0 · LinkedIn 7
 - Medulla: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 23 · ישיר 23 · LinkedIn 0
-- NVIDIA: סה"כ 46 · ישיר 46 · LinkedIn 0
+- NVIDIA: סה"כ 45 · ישיר 45 · LinkedIn 0
 - NoCompany1: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - OnTarget Communications: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -79,8 +80,16 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 2 · ישיר 0 · LinkedIn 2
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 4 משרות סטודנט חדשות
 
+- **[Marvell] Design Verification - Intern** — Yokneam Ilit, North District, ישראל · מתאים ישירות · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4493099962
+- **[Intel] Practical Engineering Student Working in Shifts - Kiryat Gat** — Kiryat Gat, South District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/practical-engineering-student-working-in-shifts-kiryat-gat-at-intel-4494335116
+- **[Intel] Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat** — Kiryat Gat, South District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/industrial-waste-systems-practical-engineering-student-working-in-shifts-kiryat-gat-at-intel-4494339036
+- **[Marvell] AI research intern** — Petah Tikva, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/ai-research-intern-at-marvell-technology-4492606141
 
 ---
 ### מצב מקורות
@@ -97,12 +106,12 @@
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
-- Intel (Workday): 28 משרות
-- LinkedIn (מאגד — כל החברות): 732 משרות
-- Marvell (Workday): 12 משרות
+- Intel (Workday): 0 משרות
+- LinkedIn (מאגד — כל החברות): 731 משרות
+- Marvell (Workday): 0 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
-- NVIDIA (Workday sitemap — חלקי): 17 משרות
+- NVIDIA (Workday sitemap — חלקי): 0 משרות
 - NVIDIA (jobs.nvidia.com): 388 משרות
 - Qualcomm (Eightfold): 36 משרות
 - Sandisk (SmartRecruiters): 0 משרות
