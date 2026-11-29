@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 29.11.2026 20:55
+# ChipWatch — עדכון 29.11.2026 22:44
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1292 משרות בישראל מ-22 מקורות · A=21 B=28 J=16 P=11 C=212
+נסרקו 1297 משרות בישראל מ-22 מקורות · A=21 B=28 J=16 P=11 C=208
 
 ## 🎯 בקרת כיסוי
 
@@ -15,7 +15,7 @@
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
 - AWS Annapurna: סה"כ 32 · ישיר 0 · LinkedIn 32
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
-- Apple: סה"כ 9 · ישיר 7 · LinkedIn 2
+- Apple: סה"כ 8 · ישיר 6 · LinkedIn 2
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Arago: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
@@ -30,7 +30,7 @@
 - Dialog: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 11 · ישיר 0 · LinkedIn 11
-- Ethosia: סה"כ 4 · ישיר 0 · LinkedIn 4
+- Ethosia: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 19 · ישיר 0 · LinkedIn 19
@@ -54,7 +54,7 @@
 - Philips: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 7 · LinkedIn 4
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Quantum Machines: סה"כ 5 · ישיר 0 · LinkedIn 5
+- Quantum Machines: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -78,10 +78,8 @@
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 2 · ישיר 0 · LinkedIn 2
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Intel] Practical Engineering Student for Intel Kiryat Gat** — ישראל, Kiryat-Gat · סטודנט — לא תכנון שבבים
-  https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554
 
 ---
 ### מצב מקורות
@@ -99,7 +97,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 30 משרות
-- LinkedIn (מאגד — כל החברות): 725 משרות
+- LinkedIn (מאגד — כל החברות): 728 משרות
 - Marvell (Workday): 11 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 143 משרות
