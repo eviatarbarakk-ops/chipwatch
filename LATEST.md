@@ -1,8 +1,8 @@
-# ChipWatch — עדכון 29.11.2026 00:53
+# ChipWatch — עדכון 29.11.2026 04:19
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1301 משרות בישראל מ-22 מקורות · A=22 B=27 J=15 P=11 C=209
+נסרקו 1271 משרות בישראל מ-22 מקורות · A=22 B=27 J=15 P=11 C=207
 
 ## 🎯 בקרת כיסוי
 
@@ -13,7 +13,7 @@
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 31 · ישיר 0 · LinkedIn 31
+- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
 - Allpha Innovation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Altera: סה"כ 14 · ישיר 0 · LinkedIn 14
 - Anyon Systems Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -23,8 +23,8 @@
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
 - Augury: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Broadcom: סה"כ 2 · ישיר 0 · LinkedIn 2
-- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
-- Cadence: סה"כ 2 · ישיר 0 · LinkedIn 2
+- CEVA: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Cadence: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cisco: סה"כ 14 · ישיר 3 · LinkedIn 11
@@ -35,7 +35,7 @@
 - Ethosia: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 18 · ישיר 0 · LinkedIn 18
+- Google: סה"כ 19 · ישיר 0 · LinkedIn 19
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - ISI - ImageSat International: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -74,7 +74,7 @@
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Tower Semiconductor: סה"כ 3 · ישיר 0 · LinkedIn 3
-- Unconventional AI: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Unconventional AI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
 - abra: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -98,7 +98,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 28 משרות
-- LinkedIn (מאגד — כל החברות): 728 משרות
+- LinkedIn (מאגד — כל החברות): 693 משרות
 - Marvell (Workday): 12 משרות
 - Micron (Eightfold): 4 משרות
 - Mobileye (Lever): 150 משרות
