@@ -7353,5 +7353,47 @@
   "company": "AWS Annapurna",
   "url": "https://il.linkedin.com/jobs/view/chip-validation-software-engineer-at-annapurna-labs-4496393742",
   "tier": "C"
+ },
+ "NVIDIA|893399030982": {
+  "first_seen": "01.12.2026 13:58",
+  "title": "Chip Design Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893399030982-chip-design-verification-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "Apple|200697196": {
+  "first_seen": "01.12.2026 13:58",
+  "title": "Camera System Student",
+  "company": "Apple",
+  "url": "https://jobs.apple.com/en-us/details/200697196-0865/camera-system-student",
+  "tier": "B"
+ },
+ "Intel|/job/Israel-Haifa/Layout-Student_JR0289701": {
+  "first_seen": "01.12.2026 13:58",
+  "title": "Layout Student",
+  "company": "Intel",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Layout-Student_JR0289701",
+  "tier": "A"
+ },
+ "Intel|/job/Israel-Haifa/CPU-Physical-Design-Engineer_JR0289420": {
+  "first_seen": "01.12.2026 13:58",
+  "title": "CPU Physical Design Engineer",
+  "company": "Intel",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/CPU-Physical-Design-Engineer_JR0289420",
+  "tier": "C"
+ },
+ "LI|4494549407": {
+  "first_seen": "01.12.2026 13:58",
+  "title": "VLSI Design Team Leader",
+  "company": "Ethosia",
+  "url": "https://il.linkedin.com/jobs/view/vlsi-design-team-leader-at-ethosia-4494549407",
+  "tier": "C"
+ },
+ "LI|4494833340": {
+  "first_seen": "01.12.2026 13:58",
+  "title": "Electronic Engineer - Board Designer",
+  "company": "Kaizen Technologies (2009) LTD",
+  "url": "https://il.linkedin.com/jobs/view/electronic-engineer-board-designer-at-kaizen-technologies-2009-ltd-4494833340",
+  "tier": "C"
  }
 }
