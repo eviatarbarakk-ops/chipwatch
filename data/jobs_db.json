@@ -7402,5 +7402,75 @@
   "company": "Medulla",
   "url": "https://il.linkedin.com/jobs/view/design-verification-engineer-at-medulla-4496750621",
   "tier": "C"
+ },
+ "GH:asteralabs|4759169005": {
+  "first_seen": "02.12.2026 12:42",
+  "title": "Junior DFT Engineer",
+  "company": "Astera Labs",
+  "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759169005",
+  "tier": "J"
+ },
+ "LI|4494882156": {
+  "first_seen": "02.12.2026 12:42",
+  "title": "Physical Design Engineer",
+  "company": "Ethosia",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-engineer-at-ethosia-4494882156",
+  "tier": "C"
+ },
+ "LI|4496629347": {
+  "first_seen": "02.12.2026 12:42",
+  "title": "CPU Physical Design Engineer",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/cpu-physical-design-engineer-at-intel-4496629347",
+  "tier": "C"
+ },
+ "LI|4496617813": {
+  "first_seen": "02.12.2026 12:42",
+  "title": "CPU Physical Design Engineer",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/cpu-physical-design-engineer-at-intel-4496617813",
+  "tier": "C"
+ },
+ "LI|4495167366": {
+  "first_seen": "02.12.2026 12:42",
+  "title": "R&D Analog and Power Hardware Engineer",
+  "company": "Dialog",
+  "url": "https://il.linkedin.com/jobs/view/r-d-analog-and-power-hardware-engineer-at-dialog-4495167366",
+  "tier": "C"
+ },
+ "LI|4495602927": {
+  "first_seen": "02.12.2026 12:42",
+  "title": "Practical Engineering Student for Intel Kiryat Gat",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/practical-engineering-student-for-intel-kiryat-gat-at-intel-4495602927",
+  "tier": "B"
+ },
+ "LI|4495171365": {
+  "first_seen": "02.12.2026 12:42",
+  "title": "Board design",
+  "company": "Gotfriends",
+  "url": "https://il.linkedin.com/jobs/view/board-design-at-gotfriends-4495171365",
+  "tier": "C"
+ },
+ "LI|4497047289": {
+  "first_seen": "02.12.2026 12:42",
+  "title": "Verification Engineer, Nitro Team",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-nitro-team-at-annapurna-labs-4497047289",
+  "tier": "C"
+ },
+ "LI|4497039758": {
+  "first_seen": "02.12.2026 12:42",
+  "title": "SoC Power Analysis Student, Graviton Server",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/soc-power-analysis-student-graviton-server-at-annapurna-labs-4497039758",
+  "tier": "A"
+ },
+ "LI|4495611579": {
+  "first_seen": "02.12.2026 12:42",
+  "title": "System Engineering student for Intel Kiryat Gat",
+  "company": "Intel",
+  "url": "https://il.linkedin.com/jobs/view/system-engineering-student-for-intel-kiryat-gat-at-intel-4495611579",
+  "tier": "B"
  }
 }

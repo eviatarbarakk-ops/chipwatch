@@ -7,32 +7,32 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 451
+  "weak_streak": 452
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 482,
-  "weak_streak": 482
+  "zero_streak": 483,
+  "weak_streak": 483
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 482,
-  "weak_streak": 482
+  "zero_streak": 483,
+  "weak_streak": 483
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 482,
-  "weak_streak": 482
+  "zero_streak": 483,
+  "weak_streak": 483
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 482,
-  "weak_streak": 482
+  "zero_streak": 483,
+  "weak_streak": 483
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 482,
-  "weak_streak": 482
+  "zero_streak": 483,
+  "weak_streak": 483
  },
  "Cisco (Phenom)": {
   "last_count": 6,
@@ -40,34 +40,34 @@
   "weak_streak": 0
  },
  "Greenhouse (asteralabs)": {
-  "last_count": 35,
+  "last_count": 36,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 482,
-  "weak_streak": 482
+  "zero_streak": 483,
+  "weak_streak": 483
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 482,
-  "weak_streak": 482
+  "zero_streak": 483,
+  "weak_streak": 483
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 482,
-  "weak_streak": 482
+  "zero_streak": 483,
+  "weak_streak": 483
  },
  "Intel (Workday)": {
-  "last_count": 31,
-  "zero_streak": 0,
-  "weak_streak": 0
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
  },
  "Marvell (Workday)": {
-  "last_count": 11,
-  "zero_streak": 0,
-  "weak_streak": 0
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
  },
  "Micron (Eightfold)": {
   "last_count": 4,
@@ -75,33 +75,33 @@
   "weak_streak": 0
  },
  "Mobileye (Lever)": {
-  "last_count": 145,
+  "last_count": 143,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
-  "last_count": 13,
-  "zero_streak": 0,
-  "weak_streak": 0
+  "last_count": 0,
+  "zero_streak": 1,
+  "weak_streak": 1
  },
  "NVIDIA (jobs.nvidia.com)": {
-  "last_count": 382,
+  "last_count": 380,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Qualcomm (Eightfold)": {
-  "last_count": 36,
+  "last_count": 35,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 470,
-  "weak_streak": 470
+  "zero_streak": 471,
+  "weak_streak": 471
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 482,
-  "weak_streak": 482
+  "zero_streak": 483,
+  "weak_streak": 483
  }
 }
