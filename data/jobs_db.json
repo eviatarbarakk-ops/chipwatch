@@ -7486,5 +7486,47 @@
   "company": "Mobileye",
   "url": "https://il.linkedin.com/jobs/view/npi-logistic-and-operations-student-radar-at-mobileye-4491175944",
   "tier": "B"
+ },
+ "NVIDIA|JR2029584": {
+  "first_seen": "03.12.2026 14:56",
+  "title": "IC Package Reliability Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/IC-Package-Reliability-Engineer_JR2029584",
+  "tier": "C"
+ },
+ "mobileye|d2a8b735-bd43-4607-8957-7465f177cc19": {
+  "first_seen": "03.12.2026 14:56",
+  "title": "AV Project Validation Engineer",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/d2a8b735-bd43-4607-8957-7465f177cc19",
+  "tier": "C"
+ },
+ "LI|4498150660": {
+  "first_seen": "03.12.2026 14:56",
+  "title": "DFT Engineer",
+  "company": "Retym, Inc",
+  "url": "https://il.linkedin.com/jobs/view/dft-engineer-at-retym-inc-4498150660",
+  "tier": "C"
+ },
+ "LI|4498116932": {
+  "first_seen": "03.12.2026 14:56",
+  "title": "Board Design Engineer #1368",
+  "company": "RAD",
+  "url": "https://il.linkedin.com/jobs/view/board-design-engineer-%231368-at-rad-4498116932",
+  "tier": "C"
+ },
+ "LI|4495409569": {
+  "first_seen": "03.12.2026 14:56",
+  "title": "Signal Integrity Intern",
+  "company": "Marvell",
+  "url": "https://il.linkedin.com/jobs/view/signal-integrity-intern-at-marvell-technology-4495409569",
+  "tier": "A"
+ },
+ "LI|4495476633": {
+  "first_seen": "03.12.2026 14:56",
+  "title": "Electro-Optical Integration Specialist",
+  "company": "Elbit Systems",
+  "url": "https://il.linkedin.com/jobs/view/electro-optical-integration-specialist-at-elbit-systems-israel-4495476633",
+  "tier": "C"
  }
 }
