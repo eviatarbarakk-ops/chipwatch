@@ -1,10 +1,10 @@
 {
- "subject": "⚠️ ChipWatch · אזהרת כיסוי",
- "body": "⏱ מצב מעודכן ל-03.12.2026 18:43\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 21\n   📘 סטודנט / חומרה-EE: 25\n   🟠 ג'וניור — משרה מלאה: 13\n   🎓 דורש דוקטורט: 12\n   ⚪ לא מסומן סטודנט: 204\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 8/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP, Renesas\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (03.12.2026 18:43), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ כיסוי ישיר חלש: 8/21 מקורות ישירים פעילים (יעד מינימום: 10)\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP, Renesas\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital\n   - ⚠️ מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero_streak=4, weak_streak=4); Marvell (Workday) (count=0, zero_streak=4, weak_streak=4)\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "🔔 ChipWatch · 3 משרות חדשות",
+ "body": "⏱ מצב מעודכן ל-04.12.2026 10:16\n\n⚡ יש שינוי במשרות:\n\n🆕 [Apple] Camera System Student\n     Herzliya · סטודנט — לא תכנון שבבים\n🆕 [Apple] Sourcing student\n     Haifa · סטודנט — לא תכנון שבבים\n🆕 [Apple] Sourcing student\n     Herzliya · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 21\n   📘 סטודנט / חומרה-EE: 25\n   🟠 ג'וניור — משרה מלאה: 14\n   🎓 דורש דוקטורט: 12\n   ⚪ לא מסומן סטודנט: 202\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 7/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, NXP, Renesas\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (04.12.2026 10:16), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ כיסוי ישיר חלש: 7/21 מקורות ישירים פעילים (יעד מינימום: 10)\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, NXP, Renesas\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital\n   - ⚠️ מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero_streak=5, weak_streak=5); Marvell (Workday) (count=0, zero_streak=5, weak_streak=5)\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
- "tags": "warning",
- "run_id": "03-12-2026_1843",
- "created": "03.12.2026 18:43",
+ "tags": "rotating_light",
+ "run_id": "04-12-2026_1016",
+ "created": "04.12.2026 10:16",
  "attach": "report.html"
 }
