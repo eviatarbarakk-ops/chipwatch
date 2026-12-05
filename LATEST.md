@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 05.12.2026 18:30
+# ChipWatch — עדכון 05.12.2026 20:14
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1245 משרות בישראל מ-22 מקורות · A=21 B=24 J=13 P=11 C=200
+נסרקו 1245 משרות בישראל מ-22 מקורות · A=21 B=24 J=13 P=12 C=199
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=13, weak=13); Marvell (Workday) (count=0, zero=13, weak=13)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=14, weak=14); Marvell (Workday) (count=0, zero=14, weak=14)
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
@@ -24,7 +24,7 @@
 - Cadence: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 13 · ישיר 3 · LinkedIn 10
+- Cisco: סה"כ 12 · ישיר 3 · LinkedIn 9
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Credo: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Deloitte: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -34,7 +34,7 @@
 - Ethosia: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 16 · ישיר 0 · LinkedIn 16
+- Google: סה"כ 17 · ישיר 0 · LinkedIn 17
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - ISI - ImageSat International: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -90,7 +90,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 714 משרות
+- LinkedIn (מאגד — כל החברות): 712 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
 - Mobileye (Lever): 150 משרות
