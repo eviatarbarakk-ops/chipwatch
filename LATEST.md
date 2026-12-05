@@ -1,19 +1,19 @@
-# ChipWatch — עדכון 05.12.2026 03:07
+# ChipWatch — עדכון 05.12.2026 09:25
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1271 משרות בישראל מ-22 מקורות · A=21 B=25 J=13 P=12 C=204
+נסרקו 1248 משרות בישראל מ-22 מקורות · A=21 B=25 J=13 P=12 C=201
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, NXP, NextSilicon, Renesas, Vayyar, WesternDigital
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=10, weak=10); Marvell (Workday) (count=0, zero=10, weak=10)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=11, weak=11); Marvell (Workday) (count=0, zero=11, weak=11)
 
 ### כיסוי פר חברה
 - ACS Motion Control: סה"כ 1 · ישיר 0 · LinkedIn 1
-- AWS Annapurna: סה"כ 30 · ישיר 0 · LinkedIn 30
+- AWS Annapurna: סה"כ 29 · ישיר 0 · LinkedIn 29
 - Altera: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Apple: סה"כ 14 · ישיר 6 · LinkedIn 8
 - Applied Materials: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -41,11 +41,11 @@
 - ISI - ImageSat International: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 11 · ישיר 0 · LinkedIn 11
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
-- KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
+- KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Marvell: סה"כ 7 · ישיר 0 · LinkedIn 7
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Micron: סה"כ 2 · ישיר 1 · LinkedIn 1
+- Micron: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 22 · ישיר 22 · LinkedIn 0
 - NVIDIA: סה"כ 43 · ישיר 43 · LinkedIn 0
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -93,9 +93,9 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 736 משרות
+- LinkedIn (מאגד — כל החברות): 715 משרות
 - Marvell (Workday): 0 משרות
-- Micron (Eightfold): 4 משרות
+- Micron (Eightfold): 3 משרות
 - Mobileye (Lever): 149 משרות
 - NVIDIA (Workday sitemap — חלקי): 0 משרות
 - NVIDIA (jobs.nvidia.com): 390 משרות
