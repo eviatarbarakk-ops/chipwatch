@@ -7696,5 +7696,33 @@
   "company": "CEVA",
   "url": "https://il.linkedin.com/jobs/view/graduate-digital-design-engineer-at-hillcrest-labs-acquired-by-ceva-4496426097",
   "tier": "J"
+ },
+ "NVIDIA|893398675016": {
+  "first_seen": "07.12.2026 04:26",
+  "title": "Formal Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893398675016-formal-verification-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893394873789": {
+  "first_seen": "07.12.2026 04:26",
+  "title": "Formal Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893394873789-formal-verification-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|JR2016322": {
+  "first_seen": "07.12.2026 04:26",
+  "title": "Formal Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Formal-Verification-Engineer_JR2016322",
+  "tier": "C"
+ },
+ "NVIDIA|JR2029762": {
+  "first_seen": "07.12.2026 04:26",
+  "title": "Formal Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Formal-Verification-Engineer_JR2029762",
+  "tier": "C"
  }
 }
