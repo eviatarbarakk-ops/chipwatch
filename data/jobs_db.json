@@ -7892,5 +7892,33 @@
   "company": "Amazon Science",
   "url": "https://il.linkedin.com/jobs/view/2027-applied-scientist-internship-%E2%80%93-phd-amazon-university-talent-acquisition-at-amazon-science-4497497378",
   "tier": "P"
+ },
+ "NVIDIA|893399159928": {
+  "first_seen": "09.12.2026 03:57",
+  "title": "Software Engineer Doca Verification",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893399159928-software-engineer-doca-verification-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "LI|4499825288": {
+  "first_seen": "09.12.2026 03:57",
+  "title": "RTL Design Engineer, DFT",
+  "company": "NVIDIA",
+  "url": "https://il.linkedin.com/jobs/view/rtl-design-engineer-dft-at-nvidia-4499825288",
+  "tier": "C"
+ },
+ "LI|4499816599": {
+  "first_seen": "09.12.2026 03:57",
+  "title": "RTL Design Engineer, DFT",
+  "company": "NVIDIA",
+  "url": "https://il.linkedin.com/jobs/view/rtl-design-engineer-dft-at-nvidia-4499816599",
+  "tier": "C"
+ },
+ "LI|4498083362": {
+  "first_seen": "09.12.2026 03:57",
+  "title": "Formal Verification Engineer",
+  "company": "NVIDIA",
+  "url": "https://il.linkedin.com/jobs/view/formal-verification-engineer-at-nvidia-4498083362",
+  "tier": "C"
  }
 }
