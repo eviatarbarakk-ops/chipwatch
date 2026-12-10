@@ -7,32 +7,32 @@
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 485
+  "weak_streak": 486
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 516,
-  "weak_streak": 516
+  "zero_streak": 517,
+  "weak_streak": 517
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 516,
-  "weak_streak": 516
+  "zero_streak": 517,
+  "weak_streak": 517
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 516,
-  "weak_streak": 516
+  "zero_streak": 517,
+  "weak_streak": 517
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 516,
-  "weak_streak": 516
+  "zero_streak": 517,
+  "weak_streak": 517
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 516,
-  "weak_streak": 516
+  "zero_streak": 517,
+  "weak_streak": 517
  },
  "Cisco (Phenom)": {
   "last_count": 6,
@@ -46,28 +46,28 @@
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 516,
-  "weak_streak": 516
+  "zero_streak": 517,
+  "weak_streak": 517
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 516,
-  "weak_streak": 516
+  "zero_streak": 517,
+  "weak_streak": 517
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 516,
-  "weak_streak": 516
+  "zero_streak": 517,
+  "weak_streak": 517
  },
  "Intel (Workday)": {
   "last_count": 0,
-  "zero_streak": 34,
-  "weak_streak": 34
+  "zero_streak": 35,
+  "weak_streak": 35
  },
  "Marvell (Workday)": {
   "last_count": 0,
-  "zero_streak": 34,
-  "weak_streak": 34
+  "zero_streak": 35,
+  "weak_streak": 35
  },
  "Micron (Eightfold)": {
   "last_count": 3,
@@ -75,33 +75,33 @@
   "weak_streak": 0
  },
  "Mobileye (Lever)": {
-  "last_count": 140,
+  "last_count": 141,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
   "last_count": 0,
-  "zero_streak": 11,
-  "weak_streak": 11
+  "zero_streak": 12,
+  "weak_streak": 12
  },
  "NVIDIA (jobs.nvidia.com)": {
-  "last_count": 364,
+  "last_count": 363,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Qualcomm (Eightfold)": {
-  "last_count": 32,
+  "last_count": 29,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 504,
-  "weak_streak": 504
+  "zero_streak": 505,
+  "weak_streak": 505
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 516,
-  "weak_streak": 516
+  "zero_streak": 517,
+  "weak_streak": 517
  }
 }
