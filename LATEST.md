@@ -1,19 +1,18 @@
-# ChipWatch — עדכון 11.12.2026 10:00
+# ChipWatch — עדכון 11.12.2026 12:58
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1203 משרות בישראל מ-22 מקורות · A=22 B=22 J=15 P=9 C=194
+נסרקו 1176 משרות בישראל מ-22 מקורות · A=22 B=24 J=15 P=12 C=187
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=39, weak=39); Marvell (Workday) (count=0, zero=39, weak=39)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=40, weak=40); Marvell (Workday) (count=0, zero=40, weak=40)
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 25 · ישיר 0 · LinkedIn 25
-- Aitech Systems: סה"כ 1 · ישיר 0 · LinkedIn 1
+- AWS Annapurna: סה"כ 24 · ישיר 0 · LinkedIn 24
 - Allpha Innovation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Altera: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -22,8 +21,7 @@
 - Astera Labs: סה"כ 5 · ישיר 5 · LinkedIn 0
 - Augury: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Broadcom: סה"כ 3 · ישיר 0 · LinkedIn 3
-- CEVA: סה"כ 4 · ישיר 0 · LinkedIn 4
-- CYBERcom: סה"כ 1 · ישיר 0 · LinkedIn 1
+- CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Cadence: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -32,16 +30,16 @@
 - Credo: סה"כ 1 · ישיר 0 · LinkedIn 1
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 14 · ישיר 0 · LinkedIn 14
-- Ethosia: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Ethosia: סה"כ 4 · ישיר 0 · LinkedIn 4
 - GAV Systems Group: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 13 · ישיר 0 · LinkedIn 13
+- General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Google: סה"כ 15 · ישיר 0 · LinkedIn 15
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 3 · ישיר 0 · LinkedIn 3
-- Intel: סה"כ 6 · ישיר 0 · LinkedIn 6
+- Intel: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Log-On Software: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 6 · ישיר 0 · LinkedIn 6
 - MatX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Medulla: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -57,7 +55,7 @@
 - Quantum Art: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 4 · ישיר 0 · LinkedIn 4
 - RAD: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
+- Rafael: סה"כ 3 · ישיר 0 · LinkedIn 3
 - RealSense: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Regulus: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Retym, Inc: סה"כ 3 · ישיר 0 · LinkedIn 3
@@ -74,14 +72,9 @@
 - Unconventional AI: סה"כ 4 · ישיר 0 · LinkedIn 4
 - W Hotels: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 1 · ישיר 0 · LinkedIn 1
-- abra: סה"כ 2 · ישיר 0 · LinkedIn 2
 
-## 🆕 2 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Qualcomm] FY27 Intern Firmware Engineering Intern 5G 6G Modem** — ישראל · סטודנט — לא תכנון שבבים
-  https://careers.qualcomm.com/careers/job/446722609807-fy27-intern-firmware-engineering-intern-5g-6g-modem-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com
-- **[Qualcomm] FY27 Intern System Integration** — ישראל · סטודנט — לא תכנון שבבים
-  https://careers.qualcomm.com/careers/job/446722609472-fy27-intern-system-integration-hod-hasharon-hod-hasharon-haifa-district-israel?domain=qualcomm.com
 
 ---
 ### מצב מקורות
@@ -99,7 +92,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 689 משרות
+- LinkedIn (מאגד — כל החברות): 661 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
 - Mobileye (Lever): 146 משרות
