@@ -8137,5 +8137,68 @@
   "company": "Cisco",
   "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2034508EXTERNALENGLOBAL/DFT-Intern-ETR-Israel",
   "tier": "A"
+ },
+ "mobileye|19f2bd7b-2a34-416f-8e04-cdee78e84d55": {
+  "first_seen": "14.12.2026 11:58",
+  "title": "Junior DFT Engineer",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/19f2bd7b-2a34-416f-8e04-cdee78e84d55",
+  "tier": "J"
+ },
+ "mobileye|618a3df6-c072-4688-b518-bd9bef588a88": {
+  "first_seen": "14.12.2026 11:58",
+  "title": "Junior DFT Engineer",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/618a3df6-c072-4688-b518-bd9bef588a88",
+  "tier": "J"
+ },
+ "LI|4499949772": {
+  "first_seen": "14.12.2026 11:58",
+  "title": "VLSI Front-End Design Engineer",
+  "company": "Dialog",
+  "url": "https://il.linkedin.com/jobs/view/vlsi-front-end-design-engineer-at-dialog-4499949772",
+  "tier": "C"
+ },
+ "LI|4499942914": {
+  "first_seen": "14.12.2026 11:58",
+  "title": "Verification Engineer",
+  "company": "Dialog",
+  "url": "https://il.linkedin.com/jobs/view/verification-engineer-at-dialog-4499942914",
+  "tier": "C"
+ },
+ "LI|4499961124": {
+  "first_seen": "14.12.2026 11:58",
+  "title": "Physical Design Engineer",
+  "company": "Dialog",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-engineer-at-dialog-4499961124",
+  "tier": "C"
+ },
+ "LI|4499942893": {
+  "first_seen": "14.12.2026 11:58",
+  "title": "DFT Engineer",
+  "company": "Dialog",
+  "url": "https://il.linkedin.com/jobs/view/dft-engineer-at-dialog-4499942893",
+  "tier": "C"
+ },
+ "LI|4499970100": {
+  "first_seen": "14.12.2026 11:58",
+  "title": "RT Embedded SW/FW Verification Engineer",
+  "company": "abra",
+  "url": "https://il.linkedin.com/jobs/view/rt-embedded-sw-fw-verification-engineer-at-abra-4499970100",
+  "tier": "C"
+ },
+ "LI|4499973015": {
+  "first_seen": "14.12.2026 11:58",
+  "title": "Board Design Engineer",
+  "company": "abra",
+  "url": "https://il.linkedin.com/jobs/view/board-design-engineer-at-abra-4499973015",
+  "tier": "C"
+ },
+ "LI|4501943417": {
+  "first_seen": "14.12.2026 11:58",
+  "title": "Design Verification Engineer",
+  "company": "Medulla",
+  "url": "https://il.linkedin.com/jobs/view/design-verification-engineer-at-medulla-4501943417",
+  "tier": "C"
  }
 }
