@@ -8235,5 +8235,26 @@
   "company": "NVIDIA",
   "url": "https://jobs.nvidia.com/careers/job/893399277887-dft-atpg-engineer-israel-yokneam?domain=nvidia.com",
   "tier": "C"
+ },
+ "Qualcomm|446722712848": {
+  "first_seen": "16.12.2026 05:11",
+  "title": "FY27 Intern Rf Digital Hw Intern",
+  "company": "Qualcomm",
+  "url": "https://careers.qualcomm.com/careers/job/446722712848-fy27-intern-rf-digital-hw-intern-kfar-netter-kfar-netter-israel?domain=qualcomm.com",
+  "tier": "A"
+ },
+ "LI|4502726999": {
+  "first_seen": "16.12.2026 05:11",
+  "title": "Data Center Engineering Operations Technician - 2027 Internship, DCEO",
+  "company": "AWS Annapurna",
+  "url": "https://il.linkedin.com/jobs/view/data-center-engineering-operations-technician-2027-internship-dceo-at-amazon-web-services-aws-4502726999",
+  "tier": "B"
+ },
+ "LI|4501496735": {
+  "first_seen": "16.12.2026 05:11",
+  "title": "WiFi System Test Intern",
+  "company": "Texas Instruments",
+  "url": "https://il.linkedin.com/jobs/view/wifi-system-test-intern-at-texas-instruments-europe-4501496735",
+  "tier": "B"
  }
 }

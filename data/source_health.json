@@ -1,38 +1,38 @@
 {
  "Apple (חדשות בישראל)": {
-  "last_count": 14,
+  "last_count": 15,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Apple (מעקב משרות ידועות)": {
   "last_count": 1,
   "zero_streak": 0,
-  "weak_streak": 503
+  "weak_streak": 504
  },
  "Ashby (axelera)": {
   "last_count": 0,
-  "zero_streak": 534,
-  "weak_streak": 534
+  "zero_streak": 535,
+  "weak_streak": 535
  },
  "Ashby (cerebras)": {
   "last_count": 0,
-  "zero_streak": 534,
-  "weak_streak": 534
+  "zero_streak": 535,
+  "weak_streak": 535
  },
  "Ashby (etched)": {
   "last_count": 0,
-  "zero_streak": 534,
-  "weak_streak": 534
+  "zero_streak": 535,
+  "weak_streak": 535
  },
  "Ashby (sela)": {
   "last_count": 0,
-  "zero_streak": 534,
-  "weak_streak": 534
+  "zero_streak": 535,
+  "weak_streak": 535
  },
  "Ashby (sierra)": {
   "last_count": 0,
-  "zero_streak": 534,
-  "weak_streak": 534
+  "zero_streak": 535,
+  "weak_streak": 535
  },
  "Cisco (Phenom)": {
   "last_count": 8,
@@ -40,34 +40,34 @@
   "weak_streak": 0
  },
  "Greenhouse (asteralabs)": {
-  "last_count": 40,
+  "last_count": 42,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "Greenhouse (flex)": {
   "last_count": 0,
-  "zero_streak": 534,
-  "weak_streak": 534
+  "zero_streak": 535,
+  "weak_streak": 535
  },
  "Greenhouse (lattice)": {
   "last_count": 0,
-  "zero_streak": 534,
-  "weak_streak": 534
+  "zero_streak": 535,
+  "weak_streak": 535
  },
  "Greenhouse (tenstorrent)": {
   "last_count": 0,
-  "zero_streak": 534,
-  "weak_streak": 534
+  "zero_streak": 535,
+  "weak_streak": 535
  },
  "Intel (Workday)": {
   "last_count": 0,
-  "zero_streak": 52,
-  "weak_streak": 52
+  "zero_streak": 53,
+  "weak_streak": 53
  },
  "Marvell (Workday)": {
   "last_count": 0,
-  "zero_streak": 52,
-  "weak_streak": 52
+  "zero_streak": 53,
+  "weak_streak": 53
  },
  "Micron (Eightfold)": {
   "last_count": 3,
@@ -75,17 +75,17 @@
   "weak_streak": 0
  },
  "Mobileye (Lever)": {
-  "last_count": 141,
+  "last_count": 138,
   "zero_streak": 0,
   "weak_streak": 0
  },
  "NVIDIA (Workday sitemap — חלקי)": {
   "last_count": 0,
-  "zero_streak": 3,
-  "weak_streak": 3
+  "zero_streak": 4,
+  "weak_streak": 4
  },
  "NVIDIA (jobs.nvidia.com)": {
-  "last_count": 351,
+  "last_count": 345,
   "zero_streak": 0,
   "weak_streak": 0
  },
@@ -96,12 +96,12 @@
  },
  "Sandisk (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 522,
-  "weak_streak": 522
+  "zero_streak": 523,
+  "weak_streak": 523
  },
  "Western Digital (SmartRecruiters)": {
   "last_count": 0,
-  "zero_streak": 534,
-  "weak_streak": 534
+  "zero_streak": 535,
+  "weak_streak": 535
  }
 }
