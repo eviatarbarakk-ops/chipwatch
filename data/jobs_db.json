@@ -8389,5 +8389,26 @@
   "company": "Applied Materials",
   "url": "https://il.linkedin.com/jobs/view/industrial-engineer-student-at-applied-materials-israel-4502051087",
   "tier": "B"
+ },
+ "NVIDIA|893399364667": {
+  "first_seen": "18.12.2026 04:44",
+  "title": "Physical Design Backend Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893399364667-physical-design-backend-engineer-israel-tel-aviv?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|893399382999": {
+  "first_seen": "18.12.2026 04:44",
+  "title": "Ic Foundry Engineer",
+  "company": "NVIDIA",
+  "url": "https://jobs.nvidia.com/careers/job/893399382999-ic-foundry-engineer-israel-yokneam?domain=nvidia.com",
+  "tier": "C"
+ },
+ "NVIDIA|JR2032153": {
+  "first_seen": "18.12.2026 04:44",
+  "title": "IC Foundry Engineer",
+  "company": "NVIDIA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/IC-Foundry-Engineer_JR2032153-1",
+  "tier": "C"
  }
 }
