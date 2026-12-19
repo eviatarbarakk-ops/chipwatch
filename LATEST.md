@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 19.12.2026 16:44
+# ChipWatch — עדכון 19.12.2026 20:55
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1181 משרות בישראל מ-22 מקורות · A=21 B=23 J=15 P=7 C=178
+נסרקו 1186 משרות בישראל מ-22 מקורות · A=21 B=23 J=15 P=7 C=178
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=70, weak=70); Marvell (Workday) (count=0, zero=70, weak=70)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=71, weak=71); Marvell (Workday) (count=0, zero=71, weak=71)
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 23 · ישיר 0 · LinkedIn 23
@@ -25,7 +25,7 @@
 - Cadence: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 17 · ישיר 3 · LinkedIn 14
+- Cisco: סה"כ 16 · ישיר 5 · LinkedIn 11
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Credo: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 4 · ישיר 0 · LinkedIn 4
@@ -36,7 +36,7 @@
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 9 · ישיר 0 · LinkedIn 9
+- Google: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Intel: סה"כ 8 · ישיר 0 · LinkedIn 8
@@ -90,13 +90,13 @@
 - Ashby (etched): 0 משרות
 - Ashby (sela): 0 משרות
 - Ashby (sierra): 0 משרות
-- Cisco (Phenom): 4 משרות
+- Cisco (Phenom): 8 משרות
 - Greenhouse (asteralabs): 44 משרות
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 697 משרות
+- LinkedIn (מאגד — כל החברות): 703 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
 - Mobileye (Lever): 139 משרות
