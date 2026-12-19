@@ -1,18 +1,18 @@
-# ChipWatch — עדכון 19.12.2026 04:44
+# ChipWatch — עדכון 19.12.2026 10:41
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1171 משרות בישראל מ-22 מקורות · A=21 B=23 J=15 P=6 C=176
+נסרקו 1182 משרות בישראל מ-22 מקורות · A=21 B=23 J=15 P=5 C=179
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
-- Tier-1 שלא הופיעו: Infineon, KLA, Micron, NXP, Renesas
-- חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, KLA, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=68, weak=68); Marvell (Workday) (count=0, zero=68, weak=68)
+- Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
+- חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=69, weak=69); Marvell (Workday) (count=0, zero=69, weak=69)
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 24 · ישיר 0 · LinkedIn 24
+- AWS Annapurna: סה"כ 23 · ישיר 0 · LinkedIn 23
 - Altera: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Apple: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Applied Materials: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -33,13 +33,13 @@
 - Ethosia: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Experis: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
-- General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Google: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Intel: סה"כ 6 · ישיר 0 · LinkedIn 6
+- Intel: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
+- KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Log-On Software: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 5 · ישיר 0 · LinkedIn 5
@@ -88,13 +88,13 @@
 - Ashby (etched): 0 משרות
 - Ashby (sela): 0 משרות
 - Ashby (sierra): 0 משרות
-- Cisco (Phenom): 7 משרות
+- Cisco (Phenom): 8 משרות
 - Greenhouse (asteralabs): 44 משרות
 - Greenhouse (flex): 0 משרות
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 686 משרות
+- LinkedIn (מאגד — כל החברות): 696 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
 - Mobileye (Lever): 139 משרות
