@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 19.12.2026 23:48
+# ChipWatch — עדכון 20.12.2026 02:14
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1172 משרות בישראל מ-22 מקורות · A=21 B=23 J=15 P=7 C=179
+נסרקו 1187 משרות בישראל מ-22 מקורות · A=21 B=23 J=15 P=7 C=179
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=72, weak=72); Marvell (Workday) (count=0, zero=72, weak=72)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=73, weak=73); Marvell (Workday) (count=0, zero=73, weak=73)
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 23 · ישיר 0 · LinkedIn 23
@@ -96,7 +96,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 686 משרות
+- LinkedIn (מאגד — כל החברות): 702 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
 - Mobileye (Lever): 139 משרות
