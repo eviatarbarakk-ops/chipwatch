@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 20.12.2026 02:14
+# ChipWatch — עדכון 20.12.2026 07:24
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1187 משרות בישראל מ-22 מקורות · A=21 B=23 J=15 P=7 C=179
+נסרקו 1197 משרות בישראל מ-22 מקורות · A=21 B=23 J=15 P=7 C=181
 
 ## 🎯 בקרת כיסוי
 
-- מקורות ישירים פעילים: 8/21 (יעד 10)
+- מקורות ישירים פעילים: 9/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=73, weak=73); Marvell (Workday) (count=0, zero=73, weak=73)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=74, weak=74); Marvell (Workday) (count=0, zero=74, weak=74)
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 23 · ישיר 0 · LinkedIn 23
@@ -36,7 +36,7 @@
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - General Motors: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Google: סה"כ 10 · ישיר 0 · LinkedIn 10
+- Google: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Intel: סה"כ 8 · ישיר 0 · LinkedIn 8
@@ -51,7 +51,7 @@
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mobileye: סה"כ 14 · ישיר 14 · LinkedIn 0
-- NVIDIA: סה"כ 38 · ישיר 37 · LinkedIn 1
+- NVIDIA: סה"כ 41 · ישיר 40 · LinkedIn 1
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nisha - נישה: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -96,12 +96,12 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 702 משרות
+- LinkedIn (מאגד — כל החברות): 696 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
 - Mobileye (Lever): 139 משרות
-- NVIDIA (Workday sitemap — חלקי): 0 משרות
-- NVIDIA (jobs.nvidia.com): 343 משרות
+- NVIDIA (Workday sitemap — חלקי): 16 משרות
+- NVIDIA (jobs.nvidia.com): 341 משרות
 - Qualcomm (Eightfold): 30 משרות
 - Sandisk (SmartRecruiters): 0 משרות
 - Western Digital (SmartRecruiters): 0 משרות
