@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 20.12.2026 21:42
+# ChipWatch — עדכון 21.12.2026 00:55
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1173 משרות בישראל מ-22 מקורות · A=22 B=24 J=14 P=7 C=177
+נסרקו 1156 משרות בישראל מ-22 מקורות · A=22 B=21 J=14 P=7 C=176
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=77, weak=77); Marvell (Workday) (count=0, zero=77, weak=77)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=78, weak=78); Marvell (Workday) (count=0, zero=78, weak=78)
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 23 · ישיר 0 · LinkedIn 23
@@ -21,6 +21,7 @@
 - Bridgz: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Broadcom: סה"כ 3 · ישיר 0 · LinkedIn 3
 - CEVA: סה"כ 3 · ישיר 0 · LinkedIn 3
+- CYBERcom: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Cadence: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -38,9 +39,9 @@
 - Google: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Gotfriends: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IAI: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Intel: סה"כ 9 · ישיר 0 · LinkedIn 9
+- Intel: סה"כ 5 · ישיר 0 · LinkedIn 5
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
-- KLA: סה"כ 2 · ישיר 0 · LinkedIn 2
+- KLA: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Log-On Software: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Marvell: סה"כ 6 · ישיר 0 · LinkedIn 6
@@ -78,10 +79,8 @@
 - Xsight Labs: סה"כ 2 · ישיר 0 · LinkedIn 2
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Intel] Practical Engineering Student for Mechanical Team – Kiryat Gat** — Kiryat Gat, South District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/practical-engineering-student-for-mechanical-team-%E2%80%93-kiryat-gat-at-intel-4503609716
 
 ---
 ### מצב מקורות
@@ -99,7 +98,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 703 משרות
+- LinkedIn (מאגד — כל החברות): 687 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
 - Mobileye (Lever): 123 משרות
