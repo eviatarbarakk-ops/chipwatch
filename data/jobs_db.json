@@ -8508,5 +8508,47 @@
   "company": "Dialog",
   "url": "https://il.linkedin.com/jobs/view/board-design-engineer-at-dialog-4502849800",
   "tier": "C"
+ },
+ "mobileye|5340f213-feba-4edf-ae92-46d53b86867e": {
+  "first_seen": "21.12.2026 20:00",
+  "title": "Signal Integrity Engineer",
+  "company": "Mobileye",
+  "url": "https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e",
+  "tier": "C"
+ },
+ "LI|4504818913": {
+  "first_seen": "21.12.2026 20:00",
+  "title": "Characterization and Reliability Engineer",
+  "company": "Sandisk",
+  "url": "https://il.linkedin.com/jobs/view/characterization-and-reliability-engineer-at-sandisk-4504818913",
+  "tier": "C"
+ },
+ "LI|4504807074": {
+  "first_seen": "21.12.2026 20:00",
+  "title": "Silicon Test & Product Engineer",
+  "company": "Altair Semiconductor",
+  "url": "https://il.linkedin.com/jobs/view/silicon-test-product-engineer-at-altair-semiconductor-4504807074",
+  "tier": "C"
+ },
+ "LI|4504803287": {
+  "first_seen": "21.12.2026 20:00",
+  "title": "Analog Chip Designer - Student Position",
+  "company": "SolarEdge",
+  "url": "https://il.linkedin.com/jobs/view/analog-chip-designer-student-position-at-solaredge-technologies-4504803287",
+  "tier": "A"
+ },
+ "LI|4456146733": {
+  "first_seen": "21.12.2026 20:00",
+  "title": "Printed Circuit Board Design Engineer",
+  "company": "Rafael",
+  "url": "https://il.linkedin.com/jobs/view/printed-circuit-board-design-engineer-at-rafael-advanced-defense-systems-4456146733",
+  "tier": "C"
+ },
+ "LI|4503102681": {
+  "first_seen": "21.12.2026 20:00",
+  "title": "LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab",
+  "company": "IBM",
+  "url": "https://il.linkedin.com/jobs/view/llm-adapters-for-agentic-workflows-msc-phd-student-position-research-lab-at-ibm-4503102681",
+  "tier": "P"
  }
 }
