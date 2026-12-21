@@ -1,18 +1,18 @@
-# ChipWatch — עדכון 21.12.2026 10:00
+# ChipWatch — עדכון 21.12.2026 11:47
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1113 משרות בישראל מ-22 מקורות · A=20 B=22 J=12 P=7 C=174
+נסרקו 1107 משרות בישראל מ-22 מקורות · A=20 B=22 J=12 P=7 C=168
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Altera, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=80, weak=80); Marvell (Workday) (count=0, zero=80, weak=80)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=81, weak=81); Marvell (Workday) (count=0, zero=81, weak=81)
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 23 · ישיר 0 · LinkedIn 23
+- AWS Annapurna: סה"כ 21 · ישיר 0 · LinkedIn 21
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Apple: סה"כ 6 · ישיר 6 · LinkedIn 0
 - Applied Materials: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -24,10 +24,10 @@
 - Cadence: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 18 · ישיר 6 · LinkedIn 12
+- Cisco: סה"כ 17 · ישיר 6 · LinkedIn 11
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Credo: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Dialog: סה"כ 4 · ישיר 0 · LinkedIn 4
+- Dialog: סה"כ 3 · ישיר 0 · LinkedIn 3
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 11 · ישיר 0 · LinkedIn 11
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
@@ -62,7 +62,7 @@
 - RAD: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Regulus: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Retym, Inc: סה"כ 3 · ישיר 0 · LinkedIn 3
+- Retym, Inc: סה"כ 2 · ישיר 0 · LinkedIn 2
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Samsung Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Sandisk: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -73,7 +73,7 @@
 - Synopsys: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Texas Instruments: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Tower Semiconductor: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Unconventional AI: סה"כ 4 · ישיר 0 · LinkedIn 4
+- Unconventional AI: סה"כ 3 · ישיר 0 · LinkedIn 3
 - Wiliot: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Xsight Labs: סה"כ 2 · ישיר 0 · LinkedIn 2
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -97,10 +97,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 654 משרות
+- LinkedIn (מאגד — כל החברות): 644 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
-- Mobileye (Lever): 123 משרות
+- Mobileye (Lever): 121 משרות
 - NVIDIA (Workday sitemap — חלקי): 0 משרות
 - NVIDIA (jobs.nvidia.com): 332 משרות
 - Qualcomm (Eightfold): 30 משרות
