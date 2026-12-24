@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 24.12.2026 16:29
+# ChipWatch — עדכון 24.12.2026 22:08
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1105 משרות בישראל מ-22 מקורות · A=18 B=23 J=13 P=5 C=168
+נסרקו 1086 משרות בישראל מ-22 מקורות · A=18 B=22 J=12 P=5 C=171
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=99, weak=99); Marvell (Workday) (count=0, zero=99, weak=99)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=100, weak=100); Marvell (Workday) (count=0, zero=100, weak=100)
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 26 · ישיר 0 · LinkedIn 26
@@ -27,13 +27,14 @@
 - Cadence: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Canonical: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Ceragon Networks: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Cisco: סה"כ 15 · ישיר 5 · LinkedIn 10
+- Cisco: סה"כ 14 · ישיר 5 · LinkedIn 9
 - Commtact Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Credo: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Dialog: סה"כ 3 · ישיר 0 · LinkedIn 3
 - DriveNets: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Elbit Systems: סה"כ 12 · ישיר 0 · LinkedIn 12
 - Ethosia: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Experis: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Experis Israel: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Gentex Corporation: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Get SAT: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -50,15 +51,17 @@
 - Mego Afek AC Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Mobileye: סה"כ 7 · ישיר 6 · LinkedIn 1
+- Mobileye: סה"כ 4 · ישיר 4 · LinkedIn 0
 - NVIDIA: סה"כ 34 · ישיר 34 · LinkedIn 0
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nisha - נישה: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Qualcomm: סה"כ 11 · ישיר 7 · LinkedIn 4
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
-- Quantum Machines: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Quantum Art: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Quantum Machines: סה"כ 4 · ישיר 0 · LinkedIn 4
 - RAD: סה"כ 1 · ישיר 0 · LinkedIn 1
+- Radware: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Rafael: סה"כ 4 · ישיר 0 · LinkedIn 4
 - Regulus: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Retym, Inc: סה"כ 3 · ישיר 0 · LinkedIn 3
@@ -78,10 +81,8 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Mobileye] Algorithm Developer Student** — Jerusalem District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/algorithm-developer-student-at-mobileye-4490297224
 
 ---
 ### מצב מקורות
@@ -99,10 +100,10 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 694 משרות
+- LinkedIn (מאגד — כל החברות): 706 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
-- Mobileye (Lever): 68 משרות
+- Mobileye (Lever): 38 משרות
 - NVIDIA (Workday sitemap — חלקי): 0 משרות
 - NVIDIA (jobs.nvidia.com): 330 משרות
 - Qualcomm (Eightfold): 30 משרות
