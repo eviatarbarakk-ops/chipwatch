@@ -1,10 +1,10 @@
 {
- "subject": "⚠️ ChipWatch · אזהרת כיסוי",
- "body": "⏱ מצב מעודכן ל-23.12.2026 22:04\n\n⚡ אין שינוי במשרות מאז הסריקה הקודמת.\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 18\n   📘 סטודנט / חומרה-EE: 23\n   🟠 ג'וניור — משרה מלאה: 15\n   🎓 דורש דוקטורט: 4\n   ⚪ לא מסומן סטודנט: 168\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 8/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (23.12.2026 22:04), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ כיסוי ישיר חלש: 8/21 מקורות ישירים פעילים (יעד מינימום: 10)\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, Micron, NXP, Renesas\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs\n   - ⚠️ מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero_streak=96, weak_streak=96); Marvell (Workday) (count=0, zero_streak=96, weak_streak=96)\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
+ "subject": "🔔 ChipWatch · משרה חדשה אחת",
+ "body": "⏱ מצב מעודכן ל-24.12.2026 02:32\n\n⚡ יש שינוי במשרות:\n\n🆕 [Rafael] סטודנט.ית לתואר מתקדם בפיזיקה בבאר-שבע\n     Be'er Sheva · סטודנט — לא תכנון שבבים\n\n📊 תמונת מצב:\n   🎯 מתאים ישירות (סטודנט+שבבים): 17\n   📘 סטודנט / חומרה-EE: 24\n   🟠 ג'וניור — משרה מלאה: 15\n   🎓 דורש דוקטורט: 5\n   ⚪ לא מסומן סטודנט: 165\n\n🎯 בקרת כיסוי:\n   מקורות ישירים פעילים: 8/21 (יעד 10)\n   Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas\n   חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs\n\n📄 הדוח המלא מצורף להודעה הזו — הקש עליה כדי לפתוח אותו.\n   משרות חדשות ברקע ירוק, משרות שנסגרו בתיבה אדומה.\n   הדוח קפוא לשעת הסריקה (24.12.2026 02:32), לא מתרענן לבד.\n\n🚨 אזהרות כיסוי:\n   - ⚠️ כיסוי ישיר חלש: 8/21 מקורות ישירים פעילים (יעד מינימום: 10)\n   - ⚠️ חברות Tier-1 שלא הופיעו בריצה: Infineon, Micron, NXP, Renesas\n   - 🚨 חברות חובה שלא הופיעו בריצה: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs\n   - ⚠️ מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero_streak=97, weak_streak=97); Marvell (Workday) (count=0, zero_streak=97, weak_streak=97)\n\n🔗 עותק קבוע בדפדפן:\nhttps://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "click": "https://eviatarbarakk-ops.github.io/chipwatch/report.html",
  "priority": "4",
- "tags": "warning",
- "run_id": "23-12-2026_2204",
- "created": "23.12.2026 22:04",
+ "tags": "rotating_light",
+ "run_id": "24-12-2026_0232",
+ "created": "24.12.2026 02:32",
  "attach": "report.html"
 }

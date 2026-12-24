@@ -1,18 +1,18 @@
-# ChipWatch — עדכון 23.12.2026 22:04
+# ChipWatch — עדכון 24.12.2026 02:32
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1128 משרות בישראל מ-22 מקורות · A=18 B=23 J=15 P=4 C=168
+נסרקו 1129 משרות בישראל מ-22 מקורות · A=17 B=24 J=15 P=5 C=165
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=96, weak=96); Marvell (Workday) (count=0, zero=96, weak=96)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=97, weak=97); Marvell (Workday) (count=0, zero=97, weak=97)
 
 ### כיסוי פר חברה
-- AWS Annapurna: סה"כ 25 · ישיר 0 · LinkedIn 25
+- AWS Annapurna: סה"כ 24 · ישיר 0 · LinkedIn 24
 - Altair Semiconductor: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Altera: סה"כ 10 · ישיר 0 · LinkedIn 10
 - Amazon Science: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -38,12 +38,13 @@
 - Google: סה"כ 11 · ישיר 0 · LinkedIn 11
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 1 · ישיר 0 · LinkedIn 1
+- IBM: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Intel: סה"כ 8 · ישיר 0 · LinkedIn 8
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Marvell: סה"כ 6 · ישיר 0 · LinkedIn 6
-- MatX: סה"כ 2 · ישיר 0 · LinkedIn 2
+- Marvell: סה"כ 3 · ישיר 0 · LinkedIn 3
+- MatX: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mego Afek AC Ltd.: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Mentee Robotics: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Microsoft: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -53,11 +54,11 @@
 - Nisha - נישה: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Qualcomm: סה"כ 11 · ישיר 7 · LinkedIn 4
-- QualityAI: סה"כ 1 · ישיר 0 · LinkedIn 1
+- QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Art: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Quantum Machines: סה"כ 4 · ישיר 0 · LinkedIn 4
 - RAD: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Rafael: סה"כ 5 · ישיר 0 · LinkedIn 5
+- Rafael: סה"כ 6 · ישיר 0 · LinkedIn 6
 - Regulus: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Retym, Inc: סה"כ 3 · ישיר 0 · LinkedIn 3
 - SIG SAUER, Inc.: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -74,8 +75,10 @@
 - Xsight Labs: סה"כ 2 · ישיר 0 · LinkedIn 2
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
+## 🆕 1 משרות סטודנט חדשות
 
+- **[Rafael] סטודנט.ית לתואר מתקדם בפיזיקה בבאר-שבע** — Be'er Sheva, South District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
+  https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%9E%D7%AA%D7%A7%D7%93%D7%9D-%D7%91%D7%A4%D7%99%D7%96%D7%99%D7%A7%D7%94-%D7%91%D7%91%D7%90%D7%A8-%D7%A9%D7%91%D7%A2-at-rafael-advanced-defense-systems-4505162131
 
 ---
 ### מצב מקורות
@@ -93,7 +96,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 706 משרות
+- LinkedIn (מאגד — כל החברות): 704 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
 - Mobileye (Lever): 83 משרות
