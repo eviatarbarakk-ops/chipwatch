@@ -8725,5 +8725,54 @@
   "company": "Rafael",
   "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%9C%D7%AA%D7%95%D7%90%D7%A8-%D7%9E%D7%AA%D7%A7%D7%93%D7%9D-%D7%91%D7%A4%D7%99%D7%96%D7%99%D7%A7%D7%94-%D7%91%D7%91%D7%90%D7%A8-%D7%A9%D7%91%D7%A2-at-rafael-advanced-defense-systems-4505162131",
   "tier": "B"
+ },
+ "LI|4506144920": {
+  "first_seen": "24.12.2026 16:29",
+  "title": "Physical Design Engineer",
+  "company": "Samsung Semiconductor",
+  "url": "https://il.linkedin.com/jobs/view/physical-design-engineer-at-samsung-semiconductor-4506144920",
+  "tier": "C"
+ },
+ "LI|4504945350": {
+  "first_seen": "24.12.2026 16:29",
+  "title": "Superconducting Qubit Design Engineer (Quantum Processor)",
+  "company": "Anyon Systems Inc.",
+  "url": "https://il.linkedin.com/jobs/view/superconducting-qubit-design-engineer-quantum-processor-at-anyon-systems-inc-4504945350",
+  "tier": "C"
+ },
+ "LI|4506154697": {
+  "first_seen": "24.12.2026 16:29",
+  "title": "PCB Layout Designer",
+  "company": "Allpha Innovation",
+  "url": "https://il.linkedin.com/jobs/view/pcb-layout-designer-at-allpha-innovation-4506154697",
+  "tier": "C"
+ },
+ "LI|4506159584": {
+  "first_seen": "24.12.2026 16:29",
+  "title": "PCB Layout Designer",
+  "company": "Yael Korentec Technologies",
+  "url": "https://il.linkedin.com/jobs/view/pcb-layout-designer-at-yael-korentec-technologies-4506159584",
+  "tier": "C"
+ },
+ "LI|4494118955": {
+  "first_seen": "24.12.2026 16:29",
+  "title": "Mixed Signal Verification Engineer",
+  "company": "Retym, Inc",
+  "url": "https://il.linkedin.com/jobs/view/mixed-signal-verification-engineer-at-retym-inc-4494118955",
+  "tier": "C"
+ },
+ "LI|4490297224": {
+  "first_seen": "24.12.2026 16:29",
+  "title": "Algorithm Developer Student",
+  "company": "Mobileye",
+  "url": "https://il.linkedin.com/jobs/view/algorithm-developer-student-at-mobileye-4490297224",
+  "tier": "B"
+ },
+ "LI|4506165409": {
+  "first_seen": "24.12.2026 16:29",
+  "title": "Tier 1 SOC Analyst (38555)",
+  "company": "מרטנס | Mertens – מקבוצת מלם תים",
+  "url": "https://il.linkedin.com/jobs/view/tier-1-soc-analyst-38555-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4506165409",
+  "tier": "C"
  }
 }
