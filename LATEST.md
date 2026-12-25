@@ -1,15 +1,15 @@
-# ChipWatch — עדכון 25.12.2026 16:22
+# ChipWatch — עדכון 25.12.2026 21:57
 
 **דוח חי:** https://eviatarbarakk-ops.github.io/chipwatch/report.html
 
-נסרקו 1080 משרות בישראל מ-22 מקורות · A=18 B=23 J=12 P=5 C=170
+נסרקו 1085 משרות בישראל מ-22 מקורות · A=18 B=23 J=12 P=5 C=172
 
 ## 🎯 בקרת כיסוי
 
 - מקורות ישירים פעילים: 8/21 (יעד 10)
 - Tier-1 שלא הופיעו: Infineon, Micron, NXP, Renesas
 - חברות חובה שלא הופיעו: AMD, Analog Devices, Hailo, Infineon, MediaTek, Micron, NXP, NextSilicon, Renesas, Vayyar, WesternDigital, proteanTecs
-- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=103, weak=103); Marvell (Workday) (count=0, zero=103, weak=103)
+- מקורות קריטיים חלשים/ריקים ברצף: Intel (Workday) (count=0, zero=104, weak=104); Marvell (Workday) (count=0, zero=104, weak=104)
 
 ### כיסוי פר חברה
 - AWS Annapurna: סה"כ 27 · ישיר 0 · LinkedIn 27
@@ -41,7 +41,7 @@
 - Gotfriends: סה"כ 2 · ישיר 0 · LinkedIn 2
 - IAI: סה"כ 1 · ישיר 0 · LinkedIn 1
 - IBM: סה"כ 1 · ישיר 0 · LinkedIn 1
-- Intel: סה"כ 8 · ישיר 0 · LinkedIn 8
+- Intel: סה"כ 9 · ישיר 0 · LinkedIn 9
 - Johnson & Johnson MedTech: סה"כ 2 · ישיר 0 · LinkedIn 2
 - KLA: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Keysight Technologies: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -55,6 +55,7 @@
 - Ness Technologies | נס טכנולוגיות: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nisha - נישה: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Nuvoton Technology Israel Ltd: סה"כ 2 · ישיר 0 · LinkedIn 2
+- OpticSolution: סה"כ 1 · ישיר 0 · LinkedIn 1
 - Qualcomm: סה"כ 11 · ישיר 7 · LinkedIn 4
 - QualityAI: סה"כ 2 · ישיר 0 · LinkedIn 2
 - Quantum Art: סה"כ 1 · ישיר 0 · LinkedIn 1
@@ -80,10 +81,8 @@
 - abra: סה"כ 1 · ישיר 0 · LinkedIn 1
 - מרטנס | Mertens – מקבוצת מלם תים: סה"כ 1 · ישיר 0 · LinkedIn 1
 
-## 🆕 1 משרות סטודנט חדשות
+## ✅ אין משרות סטודנט חדשות מאז הסריקה הקודמת
 
-- **[Synopsys] Application Engineering Internship** — Raanana, Center District, ישראל · סטודנט — לא תכנון שבבים · 🔗 לא אומת מול ה-ATS
-  https://il.linkedin.com/jobs/view/application-engineering-internship-at-synopsys-inc-4506342652
 
 ---
 ### מצב מקורות
@@ -101,7 +100,7 @@
 - Greenhouse (lattice): 0 משרות
 - Greenhouse (tenstorrent): 0 משרות
 - Intel (Workday): 0 משרות
-- LinkedIn (מאגד — כל החברות): 699 משרות
+- LinkedIn (מאגד — כל החברות): 704 משרות
 - Marvell (Workday): 0 משרות
 - Micron (Eightfold): 3 משרות
 - Mobileye (Lever): 38 משרות
