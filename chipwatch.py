@@ -1213,6 +1213,8 @@ def collect(cfg, verbose=False):
             name = futs[fut]
             res = fut.result()
             status[name] = len(res)
+            for j in res:
+                j["_src"] = name
             jobs += res
             if verbose:
                 print(f"  · {name}: {len(res)} משרות בישראל")
@@ -1348,7 +1350,7 @@ def main():
         or bool(cov_audit["critical_issues"])
     )
     if closure_guard:
-        print("  🛡️ השהיית סגירת משרות: איכות כיסוי לא יציבה בסריקה הזו")
+        print("  ⚠️ איכות כיסוי חלקית: מקורות שלא החזירו כלום לא יסגרו משרות")
 
     # pipeline detection (only for Cisco — expensive, cached)
     for j in jobs:
@@ -1367,10 +1369,13 @@ def main():
     for j in jobs:
         if j["tier"] == "D":
             continue
+        if j["key"] in db:
+            db[j["key"]]["src"] = j.get("_src")
         if j["key"] not in db:
             new.append(j)
             db[j["key"]] = {"first_seen": now, "title": j["title"],
-                            "company": j["company"], "url": j["url"], "tier": j["tier"]}
+                            "company": j["company"], "url": j["url"], "tier": j["tier"],
+                            "src": j.get("_src")}
         elif db[j["key"]].get("closed_notified"):
             # came back after being declared closed — re-arm so a later closure re-alerts
             db[j["key"]].update(miss_count=0, closed_notified=False, closed_at=None)
@@ -1380,17 +1385,23 @@ def main():
             if meta.get("miss_count"):
                 db[k]["miss_count"] = 0
             continue
-        if closure_guard:
-            # Coverage is degraded (missing Tier-1 / weak critical source / direct-source
-            # target missed). Avoid declaring closures from partial visibility.
+        # Guard per source, not globally: one broken source must not stop every
+        # other source from closing jobs.
+        src = meta.get("src")
+        if src and not status.get(src):
             continue
+        # LinkedIn returns a partial sample, so require many more misses.
+        # Entries saved before "src" existed get the same caution.
+        grace = CLOSE_GRACE if src and not src.startswith("LinkedIn") else max(CLOSE_GRACE, 10)
         # Some feeds are rolling windows (Apple shows only the 20 newest jobs), so a
         # job can vanish for one scan and come back. Require CLOSE_GRACE consecutive
         # misses before declaring it closed — avoids spurious "job closed" alerts.
         misses = meta.get("miss_count", 0) + 1
         db[k]["miss_count"] = misses
-        if misses >= CLOSE_GRACE and not meta.get("closed_notified"):
-            closed.append((k, meta))
+        if misses >= grace and not meta.get("closed_notified"):
+            # Old entries close silently, to avoid one huge backlog alert.
+            if src:
+                closed.append((k, meta))
             db[k]["closed_notified"] = True
             db[k]["closed_at"] = now
 
