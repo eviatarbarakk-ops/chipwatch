@@ -2,8 +2,8 @@ name: ChipWatch — watchdog
 
 on:
   schedule:
-    # בדיקה כל 10 דקות אם ה-scheduler פספס את workflow הסריקה.
-    - cron: '*/10 * * * *'
+    # בדיקה כל 4 שעות אם ה-scheduler פספס את workflow הסריקה.
+    - cron: '45 */4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -21,7 +21,7 @@ jobs:
             const owner = context.repo.owner;
             const repo = context.repo.repo;
             const workflow_id = "chipwatch.yml";
-            const staleMinutes = 70;
+            const staleMinutes = 180;
 
             const { data } = await github.rest.actions.listWorkflowRuns({
               owner,
