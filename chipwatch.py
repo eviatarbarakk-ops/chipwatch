@@ -69,13 +69,16 @@ def now_il():
 IL_CITIES = (r"(\bisrael\b|\bhaifa\b|\btel[- ]aviv\b|\byokneam\b|\byoqneam\b|\bjerusalem\b|"
              r"\bpetah\b|\bra'?anana\b|\bbeer[- ]sheva\b|\bhod[- ]hasharon\b|\bcaesarea\b|"
              r"\bkesariya\b|\bkfar\b|\bnetanya\b|\bherzliyya\b|\bherzliya\b|\bramat[- ]gan\b|"
+             r"\bkiryat\b|\bqiryat\b|\byavne\b|\bness?[- ]ziona\b|\brosh[- ]ha[' -]?ayin\b|\bairport city\b|"
+             r"\bmodi'?in\b|\bholon\b|\bbnei[- ]brak\b|\bramat[- ]ha[- ]?sharon\b|\bor[- ]yehuda\b|"
+             r"\byakum\b|\bashdod\b|\bashkelon\b|\bkarmiel\b|"
              r"\bgivatayim\b|\bmigdal\b|\brehovot\b|\blod\b|\bomer\b|\btefen\b|\bnetter\b)")
 
 # Part-time-compatible markers ONLY. Deliberately excludes junior/graduate/new-grad:
 # those are full-time post-degree roles and the user can only work part-time.
 STUDENT_RE = re.compile(r"\b(student|students|intern|interns|internship|co-?op|trainee|" \
-                        r"university|campus)\b|" \
-                        r"סטודנט|התמחות|משרת סטודנט", re.I)
+                        r"university|campus|part[- ]time)\b|" \
+                        r"סטודנט|התמחות|משרת סטודנט|משרה חלקית", re.I)
 # Full-time but entry-level: worth showing, worth alerting separately, but the
 # user asked to keep "needs a completed degree / full-time" roles OUT of Tier A.
 JUNIOR_RE = re.compile(r"\b(junior|jr\.?|graduate|graduates|new[- ]grad|entry[- ]level|" \
@@ -493,7 +496,7 @@ def src_cisco_sitemap():
         except Exception:
             continue
         for loc in re.findall(r"<loc>(.*?)</loc>", xml):
-            if not re.search(r"israel|caesarea|tel-aviv|netanya|herzliya|petah", loc, re.I):
+            if not re.search(IL_CITIES, loc, re.I):
                 continue
             slug = loc.rstrip("/").split("/")[-1]
             jobs.append({
