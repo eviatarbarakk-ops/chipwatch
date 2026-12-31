@@ -9,7 +9,7 @@
 
   "notify": {
     "_howto": "ntfy: התקן אפליקציית ntfy באנדרואיד/iOS, הירשם ל-topic (בחר מחרוזת סודית אקראית), וכתוב אותה כאן. הקישור: https://ntfy.sh/<topic>",
-    "ntfy_topic": "chipwatch-israel-8f3a21",
+    "ntfy_topic": "",
     "telegram_token": "",
     "telegram_chat": "",
     "discord_webhook": "",
