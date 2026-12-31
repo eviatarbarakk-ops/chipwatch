@@ -79,7 +79,7 @@ python3 chipwatch.py -v           # פירוט לפי מקור
 
 ### 1. ntfy.sh — הכי פשוט, חינם, 2 דקות (פוש לנייד)
 1. התקן את אפליקציית **ntfy** (Android / iOS / Web: https://ntfy.sh/app)
-2. הירשם ל-topic: **`chipwatch-israel-8f3a21`** (או שנה לטופיק סודי משלך ב-`config.json`)
+2. הירשם ל-topic: **`<your-secret-topic>`** (או שנה לטופיק סודי משלך ב-`config.json`)
 3. סיימת. כל משרה חדשה תצוץ כפוש בטלפון.
 
 לבדיקה: `python3 chipwatch.py --test-notify`
